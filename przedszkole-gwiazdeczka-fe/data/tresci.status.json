@@ -1,0 +1,1072 @@
+{
+  "podsumowanie": {
+    "wygenerowano": "2026-07-24T14:09:01.568Z",
+    "wierszy": 646,
+    "fakty": 312,
+    "doUzupelnienia": 4,
+    "przykladowe": 208,
+    "gotowe": 100
+  },
+  "doPoprawy": [
+    {
+      "klucz": "dane.administratorDanych.dane",
+      "etykieta": "dane",
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.administratorDanych.iod",
+      "etykieta": "iod",
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.administratorDanych.okresPrzechowywania",
+      "etykieta": "okresPrzechowywania",
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.administratorDanych.cookies",
+      "etykieta": "cookies",
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.cennikPrzedszkole.kartaPodtytul",
+      "etykieta": "kartaPodtytul",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikPrzedszkole.pozycje.0.kwota",
+      "etykieta": "Kwota (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikPrzedszkole.pozycje.1.kwota",
+      "etykieta": "Kwota (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikPrzedszkole.pozycje.2.kwota",
+      "etykieta": "Kwota (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikPrzedszkole.znizka",
+      "etykieta": "Zniżka",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikPrzedszkole.uwaga",
+      "etykieta": "Uwaga",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikZlobek.kartaPodtytul",
+      "etykieta": "kartaPodtytul",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikZlobek.pozycje.0.kwota",
+      "etykieta": "Kwota (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikZlobek.pozycje.1.kwota",
+      "etykieta": "Kwota (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikZlobek.pozycje.2.kwota",
+      "etykieta": "Kwota (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.cennikZlobek.uwaga",
+      "etykieta": "Uwaga",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.daneFirmy.nazwa",
+      "etykieta": "Nazwa",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.daneFirmy.nip",
+      "etykieta": "NIP",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.daneFirmy.adresSiedziby.0",
+      "etykieta": "adresSiedziby #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.daneFirmy.adresSiedziby.1",
+      "etykieta": "adresSiedziby #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.dofinansowania.opis",
+      "etykieta": "Opis",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.dofinansowania.lista.0",
+      "etykieta": "lista #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.dofinansowania.lista.1",
+      "etykieta": "lista #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.dyzurTelefoniczny",
+      "etykieta": "dyzurTelefoniczny",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.emailGlowny",
+      "etykieta": "emailGlowny",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqPrzedszkole.0.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqPrzedszkole.1.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqPrzedszkole.2.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqPrzedszkole.3.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqPrzedszkole.4.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqRekrutacja.0.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqRekrutacja.1.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqRekrutacja.2.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqRekrutacja.3.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqZlobek.0.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqZlobek.1.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqZlobek.2.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqZlobek.3.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqZlobek.4.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.faqZlobek.5.odpowiedz",
+      "etykieta": "Odpowiedź (FAQ) (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.grupyZlobek",
+      "etykieta": "grupyZlobek",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.komunikatSukcesuKontakt",
+      "etykieta": "komunikatSukcesuKontakt",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.komunikatSukcesuRekrutacja",
+      "etykieta": "komunikatSukcesuRekrutacja",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.0.tytul",
+      "etykieta": "Nagłówek (tytuł) (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.0.opis",
+      "etykieta": "Opis (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.1.tytul",
+      "etykieta": "Nagłówek (tytuł) (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.1.opis",
+      "etykieta": "Opis (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.2.tytul",
+      "etykieta": "Nagłówek (tytuł) (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.2.opis",
+      "etykieta": "Opis (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.3.tytul",
+      "etykieta": "Nagłówek (tytuł) (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiAdaptacji.3.opis",
+      "etykieta": "Opis (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiRekrutacji.0",
+      "etykieta": "krokiRekrutacji #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiRekrutacji.1",
+      "etykieta": "krokiRekrutacji #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiRekrutacji.2",
+      "etykieta": "krokiRekrutacji #3",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.krokiRekrutacji.3",
+      "etykieta": "krokiRekrutacji #4",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.odznakaNaboru",
+      "etykieta": "odznakaNaboru",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.osOtwarcia.0.rok",
+      "etykieta": "Rok (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.osOtwarcia.1.rok",
+      "etykieta": "Rok (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.osOtwarcia.2.rok",
+      "etykieta": "Rok (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.osOtwarcia.3.rok",
+      "etykieta": "Rok (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.slug",
+      "etykieta": "Slug (URL) (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.typ",
+      "etykieta": "Typ placówki (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.telefon",
+      "etykieta": "Telefon (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.email",
+      "etykieta": "E-mail (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.godzinyOtwarcia",
+      "etykieta": "Godziny otwarcia (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.rokOtwarcia",
+      "etykieta": "Rok otwarcia (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.liczbaGrup",
+      "etykieta": "Liczba grup (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.opis.0",
+      "etykieta": "Opis #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.opis.1",
+      "etykieta": "Opis #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.opis.2",
+      "etykieta": "Opis #3",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.wyroznikiLokalne.0",
+      "etykieta": "wyroznikiLokalne #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.wyroznikiLokalne.1",
+      "etykieta": "wyroznikiLokalne #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.dojazd",
+      "etykieta": "Dojazd (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.zdjecia.budynek",
+      "etykieta": "Zdjęcie: budynek (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.0.zdjecia.wnetrze",
+      "etykieta": "Zdjęcie: wnętrze (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.typ",
+      "etykieta": "Typ placówki (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.telefon",
+      "etykieta": "Telefon (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.email",
+      "etykieta": "E-mail (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.godzinyOtwarcia",
+      "etykieta": "Godziny otwarcia (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.rokOtwarcia",
+      "etykieta": "Rok otwarcia (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.liczbaGrup",
+      "etykieta": "Liczba grup (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.opis.0",
+      "etykieta": "Opis #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.opis.1",
+      "etykieta": "Opis #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.opis.2",
+      "etykieta": "Opis #3",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.wyroznikiLokalne.0",
+      "etykieta": "wyroznikiLokalne #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.wyroznikiLokalne.1",
+      "etykieta": "wyroznikiLokalne #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.dojazd",
+      "etykieta": "Dojazd (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.zdjecia.karta",
+      "etykieta": "Zdjęcie: kafelek (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.zdjecia.budynek",
+      "etykieta": "Zdjęcie: budynek (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.1.zdjecia.wnetrze",
+      "etykieta": "Zdjęcie: wnętrze (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.typ",
+      "etykieta": "Typ placówki (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.telefon",
+      "etykieta": "Telefon (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.email",
+      "etykieta": "E-mail (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.godzinyOtwarcia",
+      "etykieta": "Godziny otwarcia (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.rokOtwarcia",
+      "etykieta": "Rok otwarcia (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.liczbaGrup",
+      "etykieta": "Liczba grup (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.opis.0",
+      "etykieta": "Opis #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.opis.1",
+      "etykieta": "Opis #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.opis.2",
+      "etykieta": "Opis #3",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.wyroznikiLokalne.0",
+      "etykieta": "wyroznikiLokalne #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.wyroznikiLokalne.1",
+      "etykieta": "wyroznikiLokalne #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.dojazd",
+      "etykieta": "Dojazd (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.zdjecia.karta",
+      "etykieta": "Zdjęcie: kafelek (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.zdjecia.budynek",
+      "etykieta": "Zdjęcie: budynek (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.2.zdjecia.wnetrze",
+      "etykieta": "Zdjęcie: wnętrze (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.typ",
+      "etykieta": "Typ placówki (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.telefon",
+      "etykieta": "Telefon (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.email",
+      "etykieta": "E-mail (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.godzinyOtwarcia",
+      "etykieta": "Godziny otwarcia (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.rokOtwarcia",
+      "etykieta": "Rok otwarcia (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.liczbaGrup",
+      "etykieta": "Liczba grup (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.opis.0",
+      "etykieta": "Opis #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.opis.1",
+      "etykieta": "Opis #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.opis.2",
+      "etykieta": "Opis #3",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.wyroznikiLokalne.0",
+      "etykieta": "wyroznikiLokalne #1",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.wyroznikiLokalne.1",
+      "etykieta": "wyroznikiLokalne #2",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.dojazd",
+      "etykieta": "Dojazd (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.zdjecia.karta",
+      "etykieta": "Zdjęcie: kafelek (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.zdjecia.budynek",
+      "etykieta": "Zdjęcie: budynek (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.placowki.3.zdjecia.wnetrze",
+      "etykieta": "Zdjęcie: wnętrze (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.0.godzina",
+      "etykieta": "Godzina (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.0.opis",
+      "etykieta": "Opis (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.1.godzina",
+      "etykieta": "Godzina (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.1.opis",
+      "etykieta": "Opis (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.2.godzina",
+      "etykieta": "Godzina (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.2.opis",
+      "etykieta": "Opis (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.3.godzina",
+      "etykieta": "Godzina (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.3.opis",
+      "etykieta": "Opis (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.4.godzina",
+      "etykieta": "Godzina (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.4.opis",
+      "etykieta": "Opis (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.5.godzina",
+      "etykieta": "Godzina (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.5.opis",
+      "etykieta": "Opis (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.6.godzina",
+      "etykieta": "Godzina (#7)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.6.opis",
+      "etykieta": "Opis (#7)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.7.godzina",
+      "etykieta": "Godzina (#8)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaPrzedszkole.7.opis",
+      "etykieta": "Opis (#8)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.0.godzina",
+      "etykieta": "Godzina (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.0.opis",
+      "etykieta": "Opis (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.1.godzina",
+      "etykieta": "Godzina (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.1.opis",
+      "etykieta": "Opis (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.2.godzina",
+      "etykieta": "Godzina (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.2.opis",
+      "etykieta": "Opis (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.3.godzina",
+      "etykieta": "Godzina (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.3.opis",
+      "etykieta": "Opis (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.4.godzina",
+      "etykieta": "Godzina (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.4.opis",
+      "etykieta": "Opis (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.5.godzina",
+      "etykieta": "Godzina (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.5.opis",
+      "etykieta": "Opis (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.6.godzina",
+      "etykieta": "Godzina (#7)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.6.opis",
+      "etykieta": "Opis (#7)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.7.godzina",
+      "etykieta": "Godzina (#8)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.planDniaZlobek.7.opis",
+      "etykieta": "Opis (#8)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.przedszkoleWiekIGodziny",
+      "etykieta": "przedszkoleWiekIGodziny",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.raportDnia",
+      "etykieta": "raportDnia",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.slugPlacowkiGlownej",
+      "etykieta": "slugPlacowkiGlownej",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.statystyki.odRoku",
+      "etykieta": "odRoku",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.statystyki.liczbaPlacowek",
+      "etykieta": "liczbaPlacowek",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.statystyki.liczbaWychowankow",
+      "etykieta": "liczbaWychowankow",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.statystyki.liczbaOpiekunow",
+      "etykieta": "liczbaOpiekunow",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.telefonGlowny",
+      "etykieta": "telefonGlowny",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.wyzywieniePrzedszkole",
+      "etykieta": "wyzywieniePrzedszkole",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.wyzywienieZlobek",
+      "etykieta": "wyzywienieZlobek",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.0.nazwa",
+      "etykieta": "Nazwa (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.0.wCzesnym",
+      "etykieta": "wCzesnym (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.1.nazwa",
+      "etykieta": "Nazwa (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.1.wCzesnym",
+      "etykieta": "wCzesnym (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.2.nazwa",
+      "etykieta": "Nazwa (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.2.wCzesnym",
+      "etykieta": "wCzesnym (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.3.nazwa",
+      "etykieta": "Nazwa (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.3.wCzesnym",
+      "etykieta": "wCzesnym (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.4.nazwa",
+      "etykieta": "Nazwa (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.4.wCzesnym",
+      "etykieta": "wCzesnym (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.5.nazwa",
+      "etykieta": "Nazwa (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zajeciaDodatkowe.5.wCzesnym",
+      "etykieta": "wCzesnym (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zasadyNaboru",
+      "etykieta": "zasadyNaboru",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.0.placowka",
+      "etykieta": "placowka (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.0.src",
+      "etykieta": "Ścieżka zdjęcia (#1)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.1.placowka",
+      "etykieta": "placowka (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.1.src",
+      "etykieta": "Ścieżka zdjęcia (#2)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.2.placowka",
+      "etykieta": "placowka (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.2.src",
+      "etykieta": "Ścieżka zdjęcia (#3)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.3.placowka",
+      "etykieta": "placowka (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.3.src",
+      "etykieta": "Ścieżka zdjęcia (#4)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.4.placowka",
+      "etykieta": "placowka (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.4.src",
+      "etykieta": "Ścieżka zdjęcia (#5)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.5.placowka",
+      "etykieta": "placowka (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.5.src",
+      "etykieta": "Ścieżka zdjęcia (#6)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.6.src",
+      "etykieta": "Ścieżka zdjęcia (#7)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.7.src",
+      "etykieta": "Ścieżka zdjęcia (#8)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.8.src",
+      "etykieta": "Ścieżka zdjęcia (#9)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.9.src",
+      "etykieta": "Ścieżka zdjęcia (#10)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.10.src",
+      "etykieta": "Ścieżka zdjęcia (#11)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.11.src",
+      "etykieta": "Ścieżka zdjęcia (#12)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.12.src",
+      "etykieta": "Ścieżka zdjęcia (#13)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.13.src",
+      "etykieta": "Ścieżka zdjęcia (#14)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.14.src",
+      "etykieta": "Ścieżka zdjęcia (#15)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.15.src",
+      "etykieta": "Ścieżka zdjęcia (#16)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.16.src",
+      "etykieta": "Ścieżka zdjęcia (#17)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.17.src",
+      "etykieta": "Ścieżka zdjęcia (#18)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.18.src",
+      "etykieta": "Ścieżka zdjęcia (#19)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.19.src",
+      "etykieta": "Ścieżka zdjęcia (#20)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.20.src",
+      "etykieta": "Ścieżka zdjęcia (#21)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.21.src",
+      "etykieta": "Ścieżka zdjęcia (#22)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.22.src",
+      "etykieta": "Ścieżka zdjęcia (#23)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.23.src",
+      "etykieta": "Ścieżka zdjęcia (#24)",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.oNasHistoria",
+      "etykieta": "oNasHistoria",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.oNasKadra",
+      "etykieta": "oNasKadra",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.przedszkoleHero",
+      "etykieta": "przedszkoleHero",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.przedszkolePlanDnia",
+      "etykieta": "przedszkolePlanDnia",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.zlobekHero",
+      "etykieta": "zlobekHero",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.zlobekPlanDnia",
+      "etykieta": "zlobekPlanDnia",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.rekrutacja",
+      "etykieta": "rekrutacja",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.zlobekWiekIGodziny",
+      "etykieta": "zlobekWiekIGodziny",
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    }
+  ]
+}

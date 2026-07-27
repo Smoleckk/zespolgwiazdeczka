@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+
+<html lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Żłobek Gwiazdeczka - Oferta</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#fff9ef",
+                    "outline-variant": "#d7c3ae",
+                    "on-tertiary-fixed-variant": "#005049",
+                    "on-surface": "#1e1b14",
+                    "secondary-container": "#b6d0fd",
+                    "on-tertiary-container": "#00514a",
+                    "background": "#fff9ef",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1e1b14",
+                    "on-secondary-fixed": "#001c3b",
+                    "primary": "#835500",
+                    "on-tertiary-fixed": "#00201d",
+                    "surface-dim": "#e0d9ce",
+                    "primary-fixed": "#ffddb4",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-highest": "#e8e2d6",
+                    "secondary-fixed-dim": "#aec8f4",
+                    "primary-container": "#f5a623",
+                    "on-secondary-fixed-variant": "#2d476d",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#2EC4B6",
+                    "tertiary-container": "#38cabc",
+                    "outline": "#857462",
+                    "tertiary-fixed-dim": "#4fdbcc",
+                    "inverse-surface": "#333028",
+                    "surface-bright": "#fff9ef",
+                    "secondary": "#1F3A5F",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#eee7dc",
+                    "on-primary-container": "#644000",
+                    "primary-fixed-dim": "#ffb955",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#3f5980",
+                    "inverse-primary": "#ffb955",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#835500",
+                    "surface-container-low": "#faf3e7",
+                    "on-surface-variant": "#524534",
+                    "surface-container": "#f4ede1",
+                    "secondary-fixed": "#d5e3ff",
+                    "tertiary-fixed": "#70f8e8",
+                    "on-primary-fixed": "#291800",
+                    "on-primary-fixed-variant": "#633f00",
+                    "surface-variant": "#e8e2d6",
+                    "inverse-on-surface": "#f7f0e4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "component-gap": "16px",
+                    "section-padding": "80px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "max-width": "1200px"
+            },
+            "fontFamily": {
+                    "label-md": ["Plus Jakarta Sans"],
+                    "display": ["Nunito Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Nunito Sans"],
+                    "headline-lg": ["Nunito Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #fff9ef; color: #1e1b14; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .wave-container { position: relative; width: 100%; line-height: 0; }
+        .soft-shadow { shadow-[0_4px_20px_rgba(31,58,95,0.05)]; }
+        .timeline-dot::after { content: ''; position: absolute; left: 50%; bottom: -100%; width: 2px; height: 100%; background: #d7c3ae; transform: translateX(-50%); }
+        .timeline-item:last-child .timeline-dot::after { display: none; }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 shadow-[0_4px_20px_rgba(0,0,0,0.05)] bg-background">
+<nav class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-4">
+<a class="font-headline-md text-headline-md text-primary tracking-tight" href="#">Gwiazdeczka</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">O nas</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Oferta</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">Placówki</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">Rekrutacja</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">Kontakt</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-lg font-label-md hover:scale-105 transition-transform duration-200 active:scale-95">Zapisz dziecko</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Compact Hero Section -->
+<section class="bg-surface py-12 px-margin-mobile md:px-gutter">
+<div class="max-w-[1200px] mx-auto">
+<nav class="mb-6 flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
+<span>Strona główna</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Oferta</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-bold">Żłobek</span>
+</nav>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-8">
+<div class="max-w-2xl">
+<h1 class="font-display text-display text-secondary mb-4">Żłobek Gwiazdeczka</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            Bezpieczna przystań dla maluszków od 1 do 3 lat. Zapewniamy czułą opiekę, stymulujące zajęcia i domową atmosferę w godzinach 6:30–17:00.
+                        </p>
+</div>
+<div class="relative w-full md:w-[400px] h-[300px] rounded-xl overflow-hidden shadow-xl">
+<img class="w-full h-full object-cover" data-alt="A warm and bright interior of a modern nursery room in Gwiazdeczka kindergarten. Soft wooden furniture, colorful sensory rugs, and large windows bringing in natural morning light. The room is decorated in soft amber, navy, and teal accents with cozy reading corners and safe wooden toys." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKYPqrmjLXmxPCjAeA8RRoxmGjJkjSJPQ9cllR9kE_hFOu8aqjCUPqPmhZtLZXcUitUhHb0XaLCGchCRqUDP3nvJEIFS-FIC-kVWLVKR_rksnnngMTRMQTI7vXUN3for7a9MnJaKI57nxYNitZVWFKlNCUPcSF4CBjyRaAK-CVu9J-fCzVlon_Q9VI6k42_sq4eAMkzTmLE19Hltf68FJXcpaMjNnN-VL0MIaoXeK5RDuZuHgSEKY9Ng"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Wave Divider -->
+<div class="wave-container bg-surface">
+<svg class="w-full" fill="none" viewbox="0 0 1440 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 48H1440V0C1440 0 1140 48 720 48C300 48 0 0 0 0V48Z" fill="#ffffff"></path>
+</svg>
+</div>
+<!-- Co oferujemy Section -->
+<section class="bg-white py-section-padding px-margin-mobile md:px-gutter">
+<div class="max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-4">Co oferujemy maluszkom?</h2>
+<div class="w-24 h-1 bg-primary-container mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Tile 1 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-tertiary transition-all duration-300 group">
+<div class="w-12 h-12 bg-tertiary text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Małe grupy</h3>
+<p class="text-on-surface-variant">Kameralne zespoły pozwalają na indywidualne podejście i szybkie nawiązywanie więzi z opiekunami.</p>
+</div>
+<!-- Tile 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-tertiary transition-all duration-300 group">
+<div class="w-12 h-12 bg-tertiary text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Zajęcia sensoryczne</h3>
+<p class="text-on-surface-variant">Poznawanie świata wszystkimi zmysłami poprzez zabawę z różnorodnymi fakturami, kolorami i dźwiękami.</p>
+</div>
+<!-- Tile 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-tertiary transition-all duration-300 group">
+<div class="w-12 h-12 bg-tertiary text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Muzyka i czytanie</h3>
+<p class="text-on-surface-variant">Codzienne głośne czytanie bajek oraz zajęcia rytmiczne wspierające rozwój mowy i słuchu.</p>
+</div>
+<!-- Tile 4 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-tertiary transition-all duration-300 group">
+<div class="w-12 h-12 bg-tertiary text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">nature_people</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Spacery</h3>
+<p class="text-on-surface-variant">Świeże powietrze to podstawa odporności. Korzystamy z własnego, bezpiecznego ogrodu zabaw.</p>
+</div>
+<!-- Tile 5 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-tertiary transition-all duration-300 group">
+<div class="w-12 h-12 bg-tertiary text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Wyżywienie</h3>
+<p class="text-on-surface-variant">Zbilansowane posiłki dostosowane do potrzeb żywieniowych najmłodszych, również dla alergików.</p>
+</div>
+<!-- Tile 6 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-transparent hover:border-tertiary transition-all duration-300 group">
+<div class="w-12 h-12 bg-tertiary text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">assignment</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Raport dnia</h3>
+<p class="text-on-surface-variant">Codzienne informacje dla rodziców o drzemkach, posiłkach i humorze malucha w aplikacji.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Wave Divider reverse -->
+<div class="wave-container bg-white">
+<svg class="w-full rotate-180" fill="none" viewbox="0 0 1440 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 48H1440V0C1440 0 1140 48 720 48C300 48 0 0 0 0V48Z" fill="#fff9ef"></path>
+</svg>
+</div>
+<!-- Adaptacja Section -->
+<section class="bg-surface py-section-padding px-margin-mobile md:px-gutter overflow-hidden">
+<div class="max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-4">Adaptacja krok po kroku</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">Wiemy, jak ważne są pierwsze chwile. Nasz proces adaptacji minimalizuje stres dziecka i rodziców.</p>
+</div>
+<div class="relative">
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-primary-container -translate-y-1/2 -z-10"></div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="bg-white p-6 rounded-xl shadow-sm text-center">
+<div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">1</div>
+<h4 class="font-headline-md text-secondary mb-2">Wizyta z rodzicem</h4>
+<p class="text-body-md text-on-surface-variant">Poznanie opiekunów i sali w obecności mamy lub taty.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm text-center">
+<div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2</div>
+<h4 class="font-headline-md text-secondary mb-2">Krótkie pobyty</h4>
+<p class="text-body-md text-on-surface-variant">Samodzielna zabawa przez 1-2 godziny pod czujnym okiem cioci.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm text-center">
+<div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">3</div>
+<h4 class="font-headline-md text-secondary mb-2">Pierwsze dni</h4>
+<p class="text-body-md text-on-surface-variant">Wydłużenie czasu pobytu do pory obiadowej i wspólny posiłek.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm text-center">
+<div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">4</div>
+<h4 class="font-headline-md text-secondary mb-2">Pełny dzień</h4>
+<p class="text-body-md text-on-surface-variant">Dziecko czuje się już pewnie i bezpiecznie w nowym otoczeniu.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Plan Dnia Section (Timeline) -->
+<section class="bg-white py-section-padding px-margin-mobile md:px-gutter">
+<div class="max-width mx-auto flex flex-col md:flex-row gap-12">
+<div class="md:w-1/3">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-6 sticky top-32">Nasz rytm dnia</h2>
+<p class="text-on-surface-variant mb-8">Stały harmonogram daje maluszkom poczucie bezpieczeństwa i przewidywalności.</p>
+<img class="rounded-xl shadow-lg w-full" data-alt="A candid lifestyle photo of young toddlers sitting around a circular wooden table in a nursery, having a healthy breakfast. The atmosphere is calm and joyful. Soft sunlight filters through sheer curtains. The background features a clean, organized educational shelf with wooden blocks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlcWs5aYVvZlmxkz8I0bdf_58ksYW_1WnMbMPoLIGVLNnikWbdSEbt2womW3y_nDDjz99xDabqSdf3fRXZ42Emf_GQiHD5kwls3-KjvALXlf_sAWv24XvilrHFzZeX9wFAqngBlQ-avs6sCbw2jJStu5-EQlghcFpi38taKa2uGVqqkNCXUODjRBZpLXa9F8RFb3hz8VefQf94v7FwNJmAL5f32ejqR7PAmI-UcDjlJJcCp-6pQp7RIQ"/>
+</div>
+<div class="md:w-2/3 space-y-0">
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">06:30 – 08:30</span>
+<h4 class="font-headline-md text-secondary mb-1">Powitanie i zabawy swobodne</h4>
+<p class="text-on-surface-variant">Czas na spokojne wejście w dzień i pierwsze wspólne zabawy.</p>
+</div>
+</div>
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">08:30 – 09:15</span>
+<h4 class="font-headline-md text-secondary mb-1">Pyszne śniadanie</h4>
+<p class="text-on-surface-variant">Wspólny posiłek uczący samodzielności i dobrych manier.</p>
+</div>
+</div>
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">09:15 – 10:30</span>
+<h4 class="font-headline-md text-secondary mb-1">Zabawy sensoryczne i muzyczne</h4>
+<p class="text-on-surface-variant">Zorganizowane zajęcia rozwijające małą motorykę i kreatywność.</p>
+</div>
+</div>
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">10:30 – 11:30</span>
+<h4 class="font-headline-md text-secondary mb-1">Spacer lub ogród</h4>
+<p class="text-on-surface-variant">Aktywność na zewnątrz, o ile pogoda na to pozwala.</p>
+</div>
+</div>
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">11:30 – 12:15</span>
+<h4 class="font-headline-md text-secondary mb-1">Domowy obiad</h4>
+<p class="text-on-surface-variant">Pożywna zupa i drugie danie dla głodnych odkrywców.</p>
+</div>
+</div>
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">12:15 – 14:15</span>
+<h4 class="font-headline-md text-secondary mb-1">Drzemka i odpoczynek</h4>
+<p class="text-on-surface-variant">Regeneracja sił przy kojącej muzyce i czytaniu bajek.</p>
+</div>
+</div>
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">14:15 – 15:00</span>
+<h4 class="font-headline-md text-secondary mb-1">Podwieczorek</h4>
+<p class="text-on-surface-variant">Lekka przekąska, owoce lub zdrowe ciasteczka własnego wypieku.</p>
+</div>
+</div>
+<div class="timeline-item flex gap-6 pb-8 relative">
+<div class="timeline-dot relative w-4 h-4 rounded-full bg-primary-container shrink-0 mt-2 z-10"></div>
+<div>
+<span class="font-label-md text-primary block mb-1">15:00 – 17:00</span>
+<h4 class="font-headline-md text-secondary mb-1">Zabawy integracyjne i odbiór dzieci</h4>
+<p class="text-on-surface-variant">Czas na swobodną interakcję z rówieśnikami i spotkanie z rodzicami.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="bg-surface py-section-padding px-margin-mobile md:px-gutter">
+<div class="max-width mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-4">Cennik</h2>
+<p class="text-on-surface-variant">Przejrzyste zasady i brak ukrytych kosztów.</p>
+</div>
+<div class="flex flex-col lg:flex-row gap-8 items-start">
+<div class="w-full lg:w-1/2 bg-white p-10 rounded-xl shadow-sm border-t-4 border-primary">
+<h3 class="font-headline-md text-secondary mb-8">Koszty miesięczne</h3>
+<div class="space-y-6">
+<div class="flex justify-between items-center border-b border-surface-container-highest pb-4">
+<span class="font-body-lg text-on-surface">Czesne stałe</span>
+<span class="font-headline-md text-primary">900 zł / mies.</span>
+</div>
+<div class="flex justify-between items-center border-b border-surface-container-highest pb-4">
+<div>
+<span class="font-body-lg text-on-surface block">Dzienne wyżywienie</span>
+<span class="text-sm text-on-surface-variant">Pełne 4 posiłki + napoje</span>
+</div>
+<span class="font-headline-md text-primary">14 zł / dzień</span>
+</div>
+<div class="flex justify-between items-center border-b border-surface-container-highest pb-4">
+<span class="font-body-lg text-on-surface">Opłata wpisowa</span>
+<span class="font-headline-md text-primary">300 zł (jednorazowo)</span>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 space-y-6">
+<div class="bg-tertiary text-white p-10 rounded-xl shadow-lg relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-headline-md mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined">payments</span>
+                                    Dofinansowanie
+                                </h3>
+<p class="font-body-lg mb-6">Sprawdź, ile możesz otrzymać wsparcia z programów rządowych i lokalnych.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>400 zł dofinansowania z ZUS (tzw. "żłobkowe")</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>Dofinansowanie z budżetu Gminy dla mieszkańców</span>
+</li>
+</ul>
+<button class="bg-white text-tertiary px-6 py-3 rounded-lg font-bold hover:scale-105 transition-transform">Dowiedz się więcej</button>
+</div>
+<!-- Subtle wave accent -->
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-white/10 rounded-full blur-3xl"></div>
+</div>
+<div class="p-6 border-2 border-dashed border-outline-variant rounded-xl bg-surface-container-low">
+<p class="text-sm text-on-surface-variant leading-relaxed">
+<strong>Uwaga:</strong> Kwota czesnego nie obejmuje zajęć dodatkowych fakultatywnych (np. dogoterapia, basen). Opłata wpisowa przeznaczana jest na ubezpieczenie dziecka oraz wyprawkę plastyczną.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-white py-section-padding px-margin-mobile md:px-gutter">
+<div class="max-width mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-4">Często zadawane pytania</h2>
+<p class="text-on-surface-variant">Odpowiadamy na najczęstsze obawy rodziców.</p>
+</div>
+<div class="max-w-3xl mx-auto space-y-4">
+<!-- FAQ 1 (Active) -->
+<div class="border border-outline-variant rounded-xl overflow-hidden shadow-sm transition-all duration-300">
+<button class="w-full flex justify-between items-center p-6 text-left bg-surface-container-low hover:bg-surface-container transition-colors" onclick="toggleFaq(this)">
+<span class="font-headline-md text-secondary">Co gdy dziecko płacze przy rozstaniu?</span>
+<span class="material-symbols-outlined transition-transform duration-300 rotate-180 text-primary">expand_more</span>
+</button>
+<div class="p-6 border-t border-outline-variant bg-white faq-content block">
+<p class="text-on-surface-variant leading-relaxed">
+                                To naturalna reakcja na nowe otoczenie. Nasze opiekunki mają wieloletnie doświadczenie w uspokajaniu maluszków. Stosujemy sprawdzone metody odwracania uwagi, przytulania i szybkiego wciągania w zabawę. Zazwyczaj płacz ustępuje już kilka minut po wyjściu rodzica, o czym informujemy Państwa wiadomością lub zdjęciem w aplikacji.
+                            </p>
+</div>
+</div>
+<!-- FAQ 2 -->
+<div class="border border-outline-variant rounded-xl overflow-hidden shadow-sm transition-all duration-300">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="toggleFaq(this)">
+<span class="font-headline-md text-secondary">Jakie są wymogi dotyczące pieluchowania?</span>
+<span class="material-symbols-outlined transition-transform duration-300 text-on-surface-variant">expand_more</span>
+</button>
+<div class="p-0 border-t-0 bg-white faq-content hidden">
+<div class="p-6 border-t border-outline-variant">
+<p class="text-on-surface-variant leading-relaxed">
+                                    Przyjmujemy dzieci z pieluszkami. Rodzice dostarczają zapas pieluch i chusteczek, a my dbamy o higienę malucha. Wspieramy również proces odpieluchowania (trening czystości) we współpracy z rodzicami, gdy dziecko wykazuje gotowość.
+                                </p>
+</div>
+</div>
+</div>
+<!-- FAQ 3 -->
+<div class="border border-outline-variant rounded-xl overflow-hidden shadow-sm transition-all duration-300">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="toggleFaq(this)">
+<span class="font-headline-md text-secondary">Czy mogę wejść do sali z dzieckiem?</span>
+<span class="material-symbols-outlined transition-transform duration-300 text-on-surface-variant">expand_more</span>
+</button>
+<div class="p-0 border-t-0 bg-white faq-content hidden">
+<div class="p-6 border-t border-outline-variant">
+<p class="text-on-surface-variant leading-relaxed">
+                                    W okresie adaptacji (pierwszy tydzień) zachęcamy do wspólnego przebywania w sali. Docelowo jednak, ze względów sanitarnych i organizacyjnych, rodzice żegnają się z dziećmi w szatni, aby nie rozpraszać pozostałych maluchów.
+                                </p>
+</div>
+</div>
+</div>
+<!-- FAQ 4 -->
+<div class="border border-outline-variant rounded-xl overflow-hidden shadow-sm transition-all duration-300">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="toggleFaq(this)">
+<span class="font-headline-md text-secondary">Ile dzieci przypada na jedną opiekunkę?</span>
+<span class="material-symbols-outlined transition-transform duration-300 text-on-surface-variant">expand_more</span>
+</button>
+<div class="p-0 border-t-0 bg-white faq-content hidden">
+<div class="p-6 border-t border-outline-variant">
+<p class="text-on-surface-variant leading-relaxed">
+                                    Stosujemy standardy ustawowe, ale w praktyce w naszym żłobku na jedną opiekunkę przypada zazwyczaj od 5 do 8 dzieci, co gwarantuje pełne bezpieczeństwo i możliwość indywidualnej opieki nad każdym podopiecznym.
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="bg-secondary py-16 px-margin-mobile md:px-gutter relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<div class="absolute top-0 left-0 w-64 h-64 border-8 border-white rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 border-8 border-white rounded-full translate-x-1/3 translate-y-1/3"></div>
+</div>
+<div class="max-width mx-auto flex flex-col md:flex-row items-center justify-between relative z-10 gap-8">
+<div class="text-center md:text-left">
+<h2 class="font-display text-white text-[32px] leading-tight mb-4">Chcesz zapisać dziecko lub zobaczyć placówkę?</h2>
+<p class="text-secondary-fixed text-body-lg">Umów się na niezobowiązujące spotkanie i zobacz nasz żłobek na żywo.</p>
+</div>
+<button class="bg-primary-container text-on-primary-container px-10 py-5 rounded-full font-headline-md text-headline-md hover:scale-105 active:scale-95 transition-all shadow-xl">
+                    Skontaktuj się z nami
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-secondary text-on-secondary w-full rounded-t-xl mt-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-component-gap max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-section-padding">
+<div class="flex flex-col gap-4">
+<h3 class="font-headline-md text-headline-md text-secondary-fixed">Gwiazdeczka</h3>
+<p class="font-body-md text-body-md text-secondary-fixed opacity-80">Drugi dom dla Twojego dziecka. Wspieramy harmonijny rozwój i radosne dzieciństwo.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md uppercase tracking-wider">Informacje</h4>
+<div class="flex flex-col gap-2">
+<a class="text-secondary-fixed-dim hover:text-tertiary-fixed hover:underline transition-all" href="#">Polityka prywatności</a>
+<a class="text-secondary-fixed-dim hover:text-tertiary-fixed hover:underline transition-all" href="#">Statut</a>
+<a class="text-secondary-fixed-dim hover:text-tertiary-fixed hover:underline transition-all" href="#">RODO</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md uppercase tracking-wider">Kontakt</h4>
+<p class="text-secondary-fixed-dim">ul. Gwiezdna 15, 00-001 Warszawa</p>
+<p class="text-secondary-fixed-dim">tel: +48 123 456 789</p>
+<p class="text-secondary-fixed-dim">email: kontakt@gwiazdeczka.edu.pl</p>
+</div>
+</div>
+<div class="border-t border-white/10 py-8 text-center text-secondary-fixed-dim opacity-60 font-body-md">
+            © 2024 Przedszkole Gwiazdeczka. Wszystkie prawa zastrzeżone.
+        </div>
+</footer>
+<script>
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('.material-symbols-outlined');
+            const parent = button.parentElement;
+
+            // Close all others
+            document.querySelectorAll('.faq-content').forEach(el => {
+                if (el !== content) {
+                    el.classList.add('hidden');
+                    el.previousElementSibling.classList.remove('bg-surface-container-low');
+                    el.previousElementSibling.querySelector('.material-symbols-outlined').classList.remove('rotate-180');
+                }
+            });
+
+            // Toggle current
+            const isHidden = content.classList.contains('hidden');
+            if (isHidden) {
+                content.classList.remove('hidden');
+                button.classList.add('bg-surface-container-low');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                button.classList.remove('bg-surface-container-low');
+                icon.classList.remove('rotate-180');
+            }
+        }
+    </script>
+</body></html>

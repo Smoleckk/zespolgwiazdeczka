@@ -1,0 +1,14 @@
+# Lokalne ustawienia Claude Code (uprawnienia per maszyna — nie dla zespołu)
+.claude/settings.local.json
+
+# Zależności i buildy
+node_modules/
+.next/
+out/
+
+# Pliki tymczasowe Excela (blokady otwartego arkusza)
+~$*.xlsx
+
+# System
+Thumbs.db
+.DS_Store

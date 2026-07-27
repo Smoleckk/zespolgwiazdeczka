@@ -1,0 +1,1174 @@
+{
+  "dane": {
+    "DO_UZUPELNIENIA": "[DO UZUPEŁNIENIA]",
+    "administratorDanych": {
+      "dane": "[DO UZUPEŁNIENIA]",
+      "iod": "[DO UZUPEŁNIENIA]",
+      "okresPrzechowywania": "[DO UZUPEŁNIENIA]",
+      "cookies": "[DO UZUPEŁNIENIA]"
+    },
+    "cennikPrzedszkole": {
+      "kartaPodtytul": "Opłaty obowiązujące w roku szkolnym 2025/2026",
+      "pozycje": [
+        {
+          "etykieta": "Czesne",
+          "kwota": "850",
+          "jednostka": "zł/mies."
+        },
+        {
+          "etykieta": "Wpisowe",
+          "kwota": "200",
+          "jednostka": "zł"
+        },
+        {
+          "etykieta": "Wyżywienie",
+          "kwota": "15",
+          "jednostka": "zł/dzień"
+        }
+      ],
+      "znizka": "Zniżka 10% na rodzeństwo",
+      "uwaga": "Wpisowe jest opłatą jednorazową i bezzwrotną."
+    },
+    "cennikZlobek": {
+      "kartaPodtytul": "Opłaty obowiązujące w roku 2025/2026",
+      "pozycje": [
+        {
+          "etykieta": "Czesne",
+          "kwota": "900",
+          "jednostka": "zł/mies."
+        },
+        {
+          "etykieta": "Wpisowe",
+          "kwota": "300",
+          "jednostka": "zł"
+        },
+        {
+          "etykieta": "Wyżywienie",
+          "kwota": "14",
+          "jednostka": "zł/dzień"
+        }
+      ],
+      "uwaga": "Wpisowe jest opłatą jednorazową i bezzwrotną. Stawki są takie same we wszystkich placówkach ze żłobkiem."
+    },
+    "daneFirmy": {
+      "nazwa": "Przedszkole i Żłobek Gwiazdeczka",
+      "nip": "1234567890",
+      "adresSiedziby": [
+        "ul. Gwiezdna 12",
+        "23-200 Kraśnik"
+      ]
+    },
+    "dofinansowania": {
+      "opis": "Czesne w żłobku możesz obniżyć, korzystając z rządowych programów wsparcia rodziców.",
+      "lista": [
+        "800 zł dofinansowania z ZUS (tzw. „żłobkowe”) w ramach programu „Aktywny Rodzic”",
+        "Dofinansowanie z budżetu gminy do pobytu dziecka w żłobku niepublicznym"
+      ]
+    },
+    "dyzurTelefoniczny": "Zadzwoń lub napisz — jesteśmy do dyspozycji od 6:30 do 17:00. Chętnie odpowiemy na wszystkie Twoje pytania dotyczące opieki nad maluszkiem.",
+    "emailGlowny": "kontakt@example.com",
+    "faqPrzedszkole": [
+      {
+        "pytanie": "Jak wygląda adaptacja dziecka?",
+        "odpowiedz": "Adaptacja trwa zwykle 1–2 tygodnie. W pierwszych dniach zapraszamy rodziców do wspólnej zabawy, stopniowo wydłużając czas samodzielnego pobytu dziecka w grupie. Każdy maluch ma swojego dedykowanego opiekuna — dzięki temu pierwsze dni są spokojniejsze."
+      },
+      {
+        "pytanie": "Co zabrać do wyprawki?",
+        "odpowiedz": "Wygodne obuwie na zmianę, komplet ubrań na przebranie, piżamę dla dzieci zostających na leżakowanie oraz ulubioną przytulankę. Materiały plastyczne i pościel zapewniamy my."
+      },
+      {
+        "pytanie": "Czy dziecko może odebrać ktoś inny niż rodzic?",
+        "odpowiedz": "Tak — wystarczy pisemne upoważnienie złożone w placówce. Osoba odbierająca musi mieć przy sobie dokument tożsamości; bez upoważnienia nie wydamy dziecka nikomu."
+      },
+      {
+        "pytanie": "Czy prowadzicie zajęcia w wakacje?",
+        "odpowiedz": "Tak, przedszkole pracuje przez cały rok. W lipcu i sierpniu prowadzimy dyżur wakacyjny z programem opartym na zabawach na świeżym powietrzu — chęć udziału zgłasza się w czerwcu."
+      },
+      {
+        "pytanie": "Jak rozliczane są nieobecności dziecka?",
+        "odpowiedz": "Czesne jest stałe niezależnie od nieobecności, natomiast stawka za wyżywienie jest odliczana za każdy zgłoszony dzień. Nieobecność wystarczy zgłosić do godziny 8:00 danego dnia."
+      }
+    ],
+    "faqRekrutacja": [
+      {
+        "pytanie": "Czy jest wpisowe?",
+        "odpowiedz": "Tak, jednorazowa opłata wpisowa pokrywa ubezpieczenie dziecka oraz pakiet powitalny. Dokładną kwotę podamy podczas wizyty w placówce."
+      },
+      {
+        "pytanie": "Czy jest zniżka na rodzeństwo?",
+        "odpowiedz": "Tak — na drugie i każde kolejne dziecko z tej samej rodziny obowiązuje zniżka 10% na czesne."
+      },
+      {
+        "pytanie": "Czy można przyjść zobaczyć placówkę przed zapisem?",
+        "odpowiedz": "Oczywiście. Zadzwoń do wybranej placówki, aby umówić dogodny termin wizyty i poznać naszą kadrę."
+      },
+      {
+        "pytanie": "Czy żłobek oferuje dofinansowanie?",
+        "odpowiedz": "Nasz żłobek jest wpisany do rejestru żłobków i klubów dziecięcych, dzięki czemu możesz ubiegać się o dofinansowanie z programu „Aktywny rodzic”. Pomożemy Ci skompletować dokumenty."
+      }
+    ],
+    "faqZlobek": [
+      {
+        "pytanie": "Co gdy dziecko płacze przy rozstaniu?",
+        "odpowiedz": "To naturalna reakcja na nową sytuację i najczęściej mija po kilku minutach. Opiekunka bierze malucha na ręce, proponuje ulubioną zabawę i zostaje z nim tak długo, jak potrzebuje. Jeśli płacz się przedłuża, dzwonimy do Ciebie — nigdy nie zostawiamy Cię bez informacji."
+      },
+      {
+        "pytanie": "Jaka jest wyprawka do żłobka?",
+        "odpowiedz": "Pieluchy, chusteczki nawilżane, krem do pupy, dwa komplety ubrań na przebranie, kapcie lub antypoślizgowe skarpetki, śliniak i ulubiona przytulanka do spania. Pościel i leżaczek zapewniamy my."
+      },
+      {
+        "pytanie": "Czy dziecko musi być odpieluchowane?",
+        "odpowiedz": "Nie. Przyjmujemy maluchy w pieluszkach i wspieramy naukę korzystania z nocnika, gdy tylko dziecko jest na to gotowe — zawsze w porozumieniu z Tobą i bez pośpiechu."
+      },
+      {
+        "pytanie": "Ile dzieci przypada na jedną opiekunkę?",
+        "odpowiedz": "W grupie żłobkowej na jedną opiekunkę przypada maksymalnie ośmioro dzieci, a przy najmłodszych maluszkach — pięcioro. Przy posiłkach i wyjściach na spacer w sali jest zawsze druga osoba."
+      },
+      {
+        "pytanie": "Co gdy maluch zachoruje?",
+        "odpowiedz": "Dzwonimy do Ciebie od razu, gdy zauważymy gorączkę lub niepokojące objawy, i opiekujemy się dzieckiem osobno do czasu odbioru. Do żłobka wracamy po ustąpieniu objawów — nie wymagamy zaświadczenia od lekarza."
+      },
+      {
+        "pytanie": "Czy odliczacie nieobecności?",
+        "odpowiedz": "Czesne jest stałe, natomiast stawka za wyżywienie jest odliczana za każdy zgłoszony dzień nieobecności. Wystarczy dać znać do godziny 8:00."
+      }
+    ],
+    "grupyZlobek": "Kameralne zespoły pozwalają na indywidualne podejście i szybkie reagowanie na potrzeby maluszka.",
+    "komunikatSukcesuKontakt": "Dziękujemy za wiadomość! Odpowiemy najszybciej, jak to możliwe.",
+    "komunikatSukcesuRekrutacja": "Dziękujemy za zgłoszenie! Odezwiemy się w ciągu 2 dni roboczych.",
+    "krokiAdaptacji": [
+      {
+        "tytul": "Wizyta z rodzicem",
+        "opis": "Poznajemy się na wspólnej zabawie w sali — dziecko oswaja się z nowym miejscem, będąc przy Tobie."
+      },
+      {
+        "tytul": "Krótkie pobyty",
+        "opis": "Samodzielna zabawa przez 1–2 godziny pod okiem opiekunki, z którą maluch zdążył się już zaprzyjaźnić."
+      },
+      {
+        "tytul": "Pierwszy pełny dzień",
+        "opis": "Wydłużamy pobyt o posiłek i drzemkę — dziecko zostaje na cały dzień w znanym już rytmie."
+      },
+      {
+        "tytul": "Pełny start",
+        "opis": "Maluch czuje się pewnie i bezpiecznie w nowym otoczeniu, a Ty dostajesz codzienny raport dnia."
+      }
+    ],
+    "krokiRekrutacji": [
+      "Wyślij formularz lub zadzwoń",
+      "Umów wizytę w placówce",
+      "Podpisz umowę",
+      "Adaptacja i pierwszy dzień"
+    ],
+    "odznakaNaboru": "Nabór otwarty",
+    "osOtwarcia": [
+      {
+        "rok": "2016",
+        "miejsce": "Pierwsza placówka w Kraśniku"
+      },
+      {
+        "rok": "2014",
+        "miejsce": "Kraśnik Fabryczny"
+      },
+      {
+        "rok": "2020",
+        "miejsce": "Janów Lubelski"
+      },
+      {
+        "rok": "2022",
+        "miejsce": "Wierzbica"
+      }
+    ],
+    "placowki": [
+      {
+        "slug": "krasnik",
+        "nazwa": "Gwiazdeczka Kraśnik",
+        "miasto": "Kraśnik",
+        "typ": "przedszkole-i-zlobek",
+        "adres": "ul. Mieszka I 16, 23-200 Kraśnik",
+        "telefon": "+48 123 456 789",
+        "email": "krasnik@example.com",
+        "godzinyOtwarcia": "Pon–Pt: 6:30–17:00",
+        "rokOtwarcia": "2016",
+        "liczbaGrup": "4",
+        "geo": null,
+        "opis": [
+          "Kraśnik to placówka, od której zaczęła się Gwiazdeczka — otworzyliśmy ją w 2010 roku i do dziś pozostaje naszym największym domem. Zajmujemy parter budynku przy ulicy Mieszka I, kilka minut spacerem od centrum.",
+          "Dzieci mają do dyspozycji cztery przestronne sale z osobnym kącikiem do wyciszenia, salę do rytmiki oraz własną kuchnię, w której codziennie gotujemy świeże posiłki. Za budynkiem znajduje się ogrodzony plac zabaw z bezpieczną nawierzchnią i starymi kasztanowcami, które latem dają cień.",
+          "Okolica jest cicha i dobrze skomunikowana — w pobliżu przystanek autobusowy, park miejski i przychodnia. Rodzice najczęściej trafiają do nas z całego Kraśnika i okolicznych miejscowości."
+        ],
+        "wyroznikiLokalne": [
+          "Własna kuchnia",
+          "Monitoring"
+        ],
+        "dojazd": "Placówka mieści się w cichej części ulicy Mieszka I. Wjazd od strony podwórza jest oznaczony naszym logo — przed budynkiem są dwa miejsca postojowe dla rodziców odprowadzających dzieci.",
+        "zdjecia": {
+          "karta": "/placowki/krasnik-karta.jpg",
+          "budynek": "/placowki/krasnik-budynek.jpg",
+          "wnetrze": "/placowki/krasnik-wnetrze.jpg"
+        }
+      },
+      {
+        "slug": "krasnik-fabryczny",
+        "nazwa": "Gwiazdeczka Kraśnik Fabryczny",
+        "miasto": "Kraśnik Fabryczny",
+        "typ": "przedszkole-i-zlobek",
+        "adres": "ul. Grunwaldzka 4A, 23-204 Kraśnik",
+        "telefon": "+48 987 654 321",
+        "email": "krasnik-fabryczny@example.com",
+        "godzinyOtwarcia": "Pon–Pt: 6:30–17:00",
+        "rokOtwarcia": "2016",
+        "liczbaGrup": "4",
+        "geo": null,
+        "opis": [
+          "Gwiazdeczka Kraśnik Fabryczny powstała jako odpowiedź na potrzeby rodziców z osiedli po fabrycznej stronie miasta. Mieścimy się w wolnostojącym, parterowym budynku przy ulicy Grunwaldzkiej — bez schodów, w całości dostępnym dla najmłodszych.",
+          "Największym atutem tej lokalizacji jest przestrzeń na zewnątrz: mamy duży ogród z warzywnikiem, o który dzieci dbają razem z opiekunkami, oraz osobną strefę zabaw dla żłobkowiczów, oddzieloną od części przedszkolnej.",
+          "Do placówki łatwo podjechać po drodze do pracy. Przed budynkiem jest własny parking, na którym zawsze znajdzie się miejsce na poranne pożegnanie bez pośpiechu."
+        ],
+        "wyroznikiLokalne": [
+          "Duży ogród",
+          "Własny parking"
+        ],
+        "dojazd": "Jesteśmy przy ulicy Grunwaldzkiej w Kraśniku Fabrycznym — dojazd autobusami linii miejskich w stronę osiedla Fabryczna. Parking przed budynkiem jest bezpłatny i przeznaczony wyłącznie dla rodziców.",
+        "zdjecia": {
+          "karta": "/placowki/krasnik-fabryczny-karta.jpg",
+          "budynek": "/placowki/krasnik-fabryczny-budynek.jpg",
+          "wnetrze": "/placowki/krasnik-fabryczny-wnetrze.jpg"
+        }
+      },
+      {
+        "slug": "janow-lubelski",
+        "nazwa": "Gwiazdeczka Janów Lubelski",
+        "miasto": "Janów Lubelski",
+        "typ": "przedszkole-i-zlobek",
+        "adres": "ul. Wesoła 2, 23-300 Janów Lubelski",
+        "telefon": "+48 555 444 333",
+        "email": "janow-lubelski@example.com",
+        "godzinyOtwarcia": "Pon–Pt: 6:30–17:00",
+        "rokOtwarcia": "2016",
+        "liczbaGrup": "4",
+        "geo": null,
+        "opis": [
+          "Janów Lubelski to nasza najbardziej „zielona” placówka. Budynek przy ulicy Wesołej ma blisko do terenów rekreacyjnych nad zalewem, więc spacery i zajęcia na świeżym powietrzu wpisaliśmy tu na stałe w plan dnia.",
+          "Wnętrza urządziliśmy w naturalnych materiałach — drewniane meble, dużo światła i sala doświadczania świata, w której prowadzimy zajęcia sensoryczne dla maluchów. Dzieci starsze mają osobną pracownię plastyczną.",
+          "Grupy są tu kameralne, a kadrę tworzą osoby związane z Janowem od lat — wiele z nich zna rodziny naszych podopiecznych z sąsiedztwa. To sprawia, że adaptacja przebiega wyjątkowo spokojnie."
+        ],
+        "wyroznikiLokalne": [
+          "Sala sensoryczna",
+          "Blisko zalewu"
+        ],
+        "dojazd": "Ulica Wesoła leży kilka minut od centrum Janowa Lubelskiego. Przy budynku wyznaczyliśmy zatoczkę do krótkiego postoju, a większy parking jest po drugiej stronie ulicy.",
+        "zdjecia": {
+          "karta": "/placowki/janow-lubelski-karta.jpg",
+          "budynek": "/placowki/janow-lubelski-budynek.jpg",
+          "wnetrze": "/placowki/janow-lubelski-wnetrze.jpg"
+        }
+      },
+      {
+        "slug": "wierzbica",
+        "nazwa": "Gwiazdeczka Wierzbica",
+        "miasto": "Wierzbica",
+        "typ": "przedszkole-i-zlobek",
+        "adres": "Wierzbica-Kolonia 39, 23-250",
+        "telefon": "+48 111 222 333",
+        "email": "wierzbica@example.com",
+        "godzinyOtwarcia": "Pon–Pt: 6:30–17:00",
+        "rokOtwarcia": "2016",
+        "liczbaGrup": "4",
+        "geo": null,
+        "opis": [
+          "Wierzbica jest naszą najmniejszą i najbardziej kameralną placówką — i taka miała pozostać. Działamy w wyremontowanym budynku w Wierzbicy-Kolonii, z dala od ruchliwych ulic.",
+          "Kameralność oznacza tu realnie mniejsze grupy: opiekunka zna każde dziecko po imieniu od pierwszego dnia, a rodzice odbierają codzienną relację z tego, co maluch robił, jadł i czego się nauczył.",
+          "Dzieci korzystają z własnego placu zabaw od strony ogrodu, gdzie starszaki mają zajęcia ruchowe. Do lasu, w który chodzimy na jesienne wyprawy, jest stąd kilkanaście minut piechotą."
+        ],
+        "wyroznikiLokalne": [
+          "Kameralne grupy",
+          "Centrum miejscowości"
+        ],
+        "dojazd": "Jesteśmy w Wierzbicy-Kolonii pod numerem 39 — dojazd od strony Wierzbicy zajmuje kilka minut. Samochód zostawisz na placu przed budynkiem.",
+        "zdjecia": {
+          "karta": "/placowki/wierzbica-karta.jpg",
+          "budynek": "/placowki/wierzbica-budynek.jpg",
+          "wnetrze": "/placowki/wierzbica-wnetrze.jpg"
+        }
+      }
+    ],
+    "planDniaPrzedszkole": [
+      {
+        "godzina": "6:30 – 8:30",
+        "opis": "Przyjście dzieci i zabawa swobodna"
+      },
+      {
+        "godzina": "8:30",
+        "opis": "Śniadanie"
+      },
+      {
+        "godzina": "9:00",
+        "opis": "Zajęcia edukacyjne"
+      },
+      {
+        "godzina": "10:30",
+        "opis": "Spacer i zabawa na dworze"
+      },
+      {
+        "godzina": "12:00",
+        "opis": "Obiad"
+      },
+      {
+        "godzina": "13:00",
+        "opis": "Odpoczynek / bajkoterapia"
+      },
+      {
+        "godzina": "14:30",
+        "opis": "Zabawa swobodna i zajęcia dodatkowe"
+      },
+      {
+        "godzina": "16:00 – 17:00",
+        "opis": "Odbiór dzieci"
+      }
+    ],
+    "planDniaZlobek": [
+      {
+        "godzina": "6:30 – 8:30",
+        "opis": "Powitanie i zabawa swobodna"
+      },
+      {
+        "godzina": "8:30 – 9:15",
+        "opis": "Pierwsze śniadanie"
+      },
+      {
+        "godzina": "9:15 – 10:30",
+        "opis": "Zabawy sensoryczne i ruchowe"
+      },
+      {
+        "godzina": "10:30 – 11:30",
+        "opis": "Spacer lub ogród"
+      },
+      {
+        "godzina": "11:30 – 12:15",
+        "opis": "Domowy obiad"
+      },
+      {
+        "godzina": "12:15 – 14:15",
+        "opis": "Drzemka i odpoczynek"
+      },
+      {
+        "godzina": "14:15 – 15:00",
+        "opis": "Podwieczorek"
+      },
+      {
+        "godzina": "15:00 – 17:00",
+        "opis": "Zabawa integracyjna i odbiór dzieci"
+      }
+    ],
+    "profileSpolecznosciowe": [
+      {
+        "klucz": "facebook",
+        "nazwa": "Facebook",
+        "url": "https://www.facebook.com/p/Zesp%C3%B3%C5%82-Przedszkoli-i-%C5%BB%C5%82obk%C3%B3w-Gwiazdeczka-100057186982371/?locale=pl_PL"
+      },
+      {
+        "klucz": "instagram",
+        "nazwa": "Instagram",
+        "url": null
+      }
+    ],
+    "przedszkoleWiekIGodziny": "Dla dzieci w wieku 2,5–6 lat. Zapewniamy profesjonalną opiekę i edukację w godzinach 6:30–17:00, tworząc bezpieczną przestrzeń do odkrywania świata.",
+    "raportDnia": "Codzienna informacja o tym, jak minął dzień: posiłki, drzemki, humor i nastrój malucha.",
+    "slugPlacowkiGlownej": "krasnik",
+    "statystyki": {
+      "odRoku": "2016",
+      "liczbaPlacowek": "4",
+      "liczbaWychowankow": "500+",
+      "liczbaOpiekunow": "30+"
+    },
+    "telefonGlowny": "+48 123 456 789",
+    "wyzywieniePrzedszkole": "Cztery posiłki dziennie przygotowywane na miejscu, we własnej kuchni, z sezonowych produktów. Uwzględniamy diety eliminacyjne i alergie — wystarczy zgłosić je przy zapisie.",
+    "wyzywienieZlobek": "Zbilansowane posiłki dostosowane do wieku i możliwości maluszka, przygotowywane na miejscu. Uwzględniamy alergie i diety eliminacyjne.",
+    "zajeciaDodatkowe": [
+      {
+        "nazwa": "Zajęcia taneczne",
+        "wCzesnym": false
+      },
+      {
+        "nazwa": "Karate dla przedszkolaków",
+        "wCzesnym": false
+      },
+      {
+        "nazwa": "Warsztaty kulinarne",
+        "wCzesnym": true
+      },
+      {
+        "nazwa": "Robotyka i klocki konstrukcyjne",
+        "wCzesnym": false
+      },
+      {
+        "nazwa": "Dogoterapia",
+        "wCzesnym": true
+      },
+      {
+        "nazwa": "Basen (starszaki)",
+        "wCzesnym": false
+      }
+    ],
+    "zasadyNaboru": "Rekrutacja trwa cały rok — zgłoś się, a oddzwonimy i wspólnie zaplanujemy ścieżkę edukacyjną Twojego malucha.",
+    "zdjeciaGalerii": [
+      {
+        "placowka": "krasnik",
+        "opis": "Sala zajęć z kącikiem do wyciszenia w Kraśniku",
+        "src": "/galeria/krasnik-1.jpg"
+      },
+      {
+        "placowka": "krasnik",
+        "opis": "Sala do rytmiki w placówce w Kraśniku",
+        "src": "/galeria/krasnik-2.jpg"
+      },
+      {
+        "placowka": "krasnik",
+        "opis": "Własna kuchnia, w której gotujemy posiłki w Kraśniku",
+        "src": "/galeria/krasnik-3.jpg"
+      },
+      {
+        "placowka": "krasnik",
+        "opis": "Plac zabaw pod kasztanowcami za budynkiem w Kraśniku",
+        "src": "/galeria/krasnik-4.jpg"
+      },
+      {
+        "placowka": "krasnik",
+        "opis": "Jadalnia przedszkolaków w Kraśniku",
+        "src": "/galeria/krasnik-5.jpg"
+      },
+      {
+        "placowka": "krasnik",
+        "opis": "Szatnia z indywidualnymi półkami w Kraśniku",
+        "src": "/galeria/krasnik-6.jpg"
+      },
+      {
+        "placowka": "krasnik-fabryczny",
+        "opis": "Parterowa sala bez progów w Kraśniku Fabrycznym",
+        "src": "/galeria/krasnik-fabryczny-1.jpg"
+      },
+      {
+        "placowka": "krasnik-fabryczny",
+        "opis": "Strefa zabaw dla żłobkowiczów w Kraśniku Fabrycznym",
+        "src": "/galeria/krasnik-fabryczny-2.jpg"
+      },
+      {
+        "placowka": "krasnik-fabryczny",
+        "opis": "Ogród z warzywnikiem, o który dbają dzieci",
+        "src": "/galeria/krasnik-fabryczny-3.jpg"
+      },
+      {
+        "placowka": "krasnik-fabryczny",
+        "opis": "Kącik czytelniczy w Kraśniku Fabrycznym",
+        "src": "/galeria/krasnik-fabryczny-4.jpg"
+      },
+      {
+        "placowka": "krasnik-fabryczny",
+        "opis": "Sypialnia z leżaczkami w Kraśniku Fabrycznym",
+        "src": "/galeria/krasnik-fabryczny-5.jpg"
+      },
+      {
+        "placowka": "krasnik-fabryczny",
+        "opis": "Wejście do budynku i parking dla rodziców",
+        "src": "/galeria/krasnik-fabryczny-6.jpg"
+      },
+      {
+        "placowka": "janow-lubelski",
+        "opis": "Sala z drewnianymi meblami w Janowie Lubelskim",
+        "src": "/galeria/janow-lubelski-1.jpg"
+      },
+      {
+        "placowka": "janow-lubelski",
+        "opis": "Sala doświadczania świata do zajęć sensorycznych",
+        "src": "/galeria/janow-lubelski-2.jpg"
+      },
+      {
+        "placowka": "janow-lubelski",
+        "opis": "Pracownia plastyczna starszaków w Janowie Lubelskim",
+        "src": "/galeria/janow-lubelski-3.jpg"
+      },
+      {
+        "placowka": "janow-lubelski",
+        "opis": "Spacer w stronę terenów rekreacyjnych nad zalewem",
+        "src": "/galeria/janow-lubelski-4.jpg"
+      },
+      {
+        "placowka": "janow-lubelski",
+        "opis": "Kącik zabaw tematycznych w Janowie Lubelskim",
+        "src": "/galeria/janow-lubelski-5.jpg"
+      },
+      {
+        "placowka": "janow-lubelski",
+        "opis": "Ogród placówki w Janowie Lubelskim",
+        "src": "/galeria/janow-lubelski-6.jpg"
+      },
+      {
+        "placowka": "wierzbica",
+        "opis": "Kameralna sala zajęć w Wierzbicy",
+        "src": "/galeria/wierzbica-1.jpg"
+      },
+      {
+        "placowka": "wierzbica",
+        "opis": "Plac zabaw od strony ogrodu w Wierzbicy",
+        "src": "/galeria/wierzbica-2.jpg"
+      },
+      {
+        "placowka": "wierzbica",
+        "opis": "Kącik do zabaw ruchowych starszaków w Wierzbicy",
+        "src": "/galeria/wierzbica-3.jpg"
+      },
+      {
+        "placowka": "wierzbica",
+        "opis": "Jesienna wyprawa do pobliskiego lasu",
+        "src": "/galeria/wierzbica-4.jpg"
+      },
+      {
+        "placowka": "wierzbica",
+        "opis": "Jadalnia w wyremontowanym budynku w Wierzbicy",
+        "src": "/galeria/wierzbica-5.jpg"
+      },
+      {
+        "placowka": "wierzbica",
+        "opis": "Szatnia i wejście do placówki w Wierzbicy",
+        "src": "/galeria/wierzbica-6.jpg"
+      }
+    ],
+    "zdjeciaStron": {
+      "homeHero": "/strony/home-hero.png",
+      "oNasHistoria": "/strony/o-nas-historia.jpg",
+      "oNasKadra": "/strony/o-nas-kadra.jpg",
+      "przedszkoleHero": "/strony/przedszkole-hero.jpg",
+      "przedszkolePlanDnia": "/strony/przedszkole-plan-dnia.jpg",
+      "zlobekHero": "/strony/zlobek-hero.jpg",
+      "zlobekPlanDnia": "/strony/zlobek-plan-dnia.jpg",
+      "rekrutacja": "/strony/rekrutacja.jpg"
+    },
+    "zlobekWiekIGodziny": "Bezpieczna przystań dla maluszków od 1 do 3 lat. Zapewniamy czułą opiekę, stymulujące zajęcia i domową atmosferę w godzinach 6:30–17:00."
+  },
+  "tresci": {
+    "stopka": {
+      "opis": "Prywatne przedszkola i żłobki na Lubelszczyźnie od 2016 r."
+    },
+    "ctaKoncowe": {
+      "naglowek": "Chcesz zapisać dziecko lub zobaczyć placówkę?",
+      "opis": "Zadzwoń albo napisz — umów się na wizytę, poznaj nasze panie i obejrzyj sale."
+    },
+    "formularzKomunikaty": {
+      "walidacja": {
+        "imieNazwisko": "Podaj imię i nazwisko (min. 2 znaki).",
+        "telefon": "Podaj poprawny numer telefonu, np. +48 123 456 789.",
+        "email": "Podaj poprawny adres e-mail, np. anna@przyklad.pl.",
+        "kontakt": "Podaj adres e-mail lub numer telefonu, żebyśmy mogli odpisać.",
+        "placowka": "Wybierz placówkę z listy.",
+        "rodzaj": "Zaznacz, czy chodzi o żłobek, czy o przedszkole.",
+        "wiadomosc": "Napisz wiadomość (min. 5 znaków).",
+        "zgodaRodo": "Bez zgody na przetwarzanie danych nie możemy się z Tobą skontaktować.",
+        "zaDlugie": "Ta wartość jest za długa."
+      },
+      "stan": {
+        "wysylanie": "Wysyłanie…",
+        "bledyWalidacji": "Popraw zaznaczone pola i spróbuj ponownie.",
+        "bladWysylki": "Nie udało się wysłać wiadomości. Spróbuj ponownie za chwilę lub zadzwoń do nas.",
+        "bladKonfiguracji": "Formularz jest chwilowo niedostępny z przyczyn technicznych. Zadzwoń do nas — chętnie porozmawiamy.",
+        "odrzucono": "Nie udało się zweryfikować formularza. Odśwież stronę i spróbuj ponownie."
+      }
+    },
+    "galeria": {
+      "okruszki": {
+        "start": "Strona główna",
+        "biezaca": "Galeria"
+      },
+      "hero": {
+        "tytul": "Galeria",
+        "podtytul": "Zobacz nasze sale, place zabaw i codzienne życie Gwiazdeczki. Zapraszamy do wirtualnego spaceru po naszych placówkach."
+      },
+      "filtry": {
+        "etykieta": "Filtruj zdjęcia według placówki",
+        "wszystkie": "Wszystkie"
+      },
+      "siatka": {
+        "krok": 12,
+        "pokazWiecej": "Pokaż więcej",
+        "zwin": "Pokaż mniej",
+        "brakZdjec": "Dla tej placówki nie mamy jeszcze zdjęć."
+      },
+      "lightbox": {
+        "otworz": "Powiększ zdjęcie",
+        "zamknij": "Zamknij powiększenie",
+        "poprzednie": "Poprzednie zdjęcie",
+        "nastepne": "Następne zdjęcie"
+      }
+    },
+    "kontakt": {
+      "okruszki": {
+        "start": "Strona główna",
+        "biezaca": "Kontakt"
+      },
+      "hero": {
+        "tytul": "Kontakt"
+      },
+      "karty": {
+        "naglowek": "Nasze placówki",
+        "odznakaGlowna": "Placówka główna",
+        "opisMapy": "Pokaż na mapie",
+        "linkPlacowki": "Zobacz placówkę"
+      },
+      "daneFirmy": {
+        "naglowek": "Dane firmy",
+        "etykietaNazwa": "Pełna nazwa",
+        "etykietaNip": "NIP",
+        "etykietaAdres": "Adres siedziby"
+      },
+      "social": {
+        "naglowek": "Znajdź nas w sieci",
+        "opis": "Bądź na bieżąco z życiem naszych przedszkolaków!"
+      },
+      "formularz": {
+        "naglowek": "Napisz do nas",
+        "pola": {
+          "imieNazwisko": "Imię i nazwisko",
+          "kontakt": "E-mail lub telefon",
+          "placowka": "Placówka (opcjonalnie)",
+          "wiadomosc": "Wiadomość"
+        },
+        "placeholdery": {
+          "imieNazwisko": "np. Anna Kowalska",
+          "kontakt": "kontakt@domena.pl",
+          "wybierzPlacowke": "Wybierz placówkę",
+          "wiadomosc": "W czym możemy pomóc?"
+        },
+        "zgodaRodo": "Wyrażam zgodę na przetwarzanie moich danych osobowych zgodnie z polityką prywatności w celu obsługi zapytania.",
+        "zgodaRodoLink": "Polityka prywatności",
+        "przycisk": "Wyślij wiadomość"
+      }
+    },
+    "oNas": {
+      "hero": {
+        "tytul": "Poznaj Gwiazdeczkę",
+        "podtytul": "Naszą misją jest wspieranie naturalnego potencjału każdego dziecka, pomagając mu lśnić własnym blaskiem w bezpiecznym i radosnym otoczeniu."
+      },
+      "historia": {
+        "naglowek": "Nasza historia",
+        "akapity": [
+          "Przedszkole Gwiazdeczka narodziło się z marzenia o stworzeniu miejsca, w którym edukacja spotyka się z domowym ciepłem. Rozpoczęliśmy naszą podróż w 2016 roku, otwierając pierwsze drzwi dla małych odkrywców w Kraśniku.",
+          "Przez lata dojrzewaliśmy wraz z naszymi podopiecznymi, rozwijając autorskie programy i otwierając kolejne placówki, aby być bliżej rodzin, które nam zaufały. Dziś jesteśmy dumni z bycia częścią lokalnych społeczności w czterech lokalizacjach."
+        ],
+        "opisZdjecia": "Założyciele Gwiazdeczki przed pierwszą placówką"
+      },
+      "wartosci": {
+        "naglowek": "To, co dla nas najważniejsze",
+        "lista": [
+          {
+            "klucz": "bezpieczenstwo",
+            "tytul": "Bezpieczeństwo",
+            "opis": "Priorytetem jest dla nas fizyczny i emocjonalny spokój Twojego dziecka."
+          },
+          {
+            "klucz": "indywidualnosc",
+            "tytul": "Indywidualność",
+            "opis": "Dostrzegamy i wspieramy unikalne talenty każdego malucha."
+          },
+          {
+            "klucz": "rozwoj",
+            "tytul": "Rozwój",
+            "opis": "Inspirujemy do nauki poprzez zabawę i codzienne odkrycia."
+          },
+          {
+            "klucz": "partnerstwo",
+            "tytul": "Partnerstwo",
+            "opis": "Współpracujemy z rodzicami, budując atmosferę pełną zaufania."
+          }
+        ]
+      },
+      "kadra": {
+        "naglowek": "Nasza kadra",
+        "akapit": "Gwiazdeczka to przede wszystkim ludzie. Nasz zespół tworzą wykwalifikowani pedagodzy, logopedzi i pasjonaci pracy z dziećmi. Każdego dnia z ogromnym zaangażowaniem dbamy o to, by placówka była drugim domem dla naszych podopiecznych. Regularnie podnosimy nasze kompetencje, aby oferować najnowsze i najskuteczniejsze metody wsparcia rozwoju.",
+        "odznaka": "Certyfikowani specjaliści edukacji przedszkolnej",
+        "opisZdjecia": "Zespół opiekunek i nauczycielek Gwiazdeczki"
+      },
+      "placowkiNaglowek": "Nasze lokalizacje",
+      "okruszki": {
+        "start": "Strona główna",
+        "biezaca": "O nas"
+      }
+    },
+    "ofertaPrzedszkole": {
+      "okruszki": {
+        "start": "Strona główna",
+        "oferta": "Oferta",
+        "biezaca": "Przedszkole"
+      },
+      "hero": {
+        "tytul": "Przedszkole Gwiazdeczka",
+        "opisZdjecia": "Dzieci przy stoliku w sali przedszkolnej Gwiazdeczka"
+      },
+      "oferta": {
+        "naglowek": "Co oferujemy?",
+        "opis": "Nasze przedszkole to nie tylko opieka, ale przede wszystkim wszechstronny rozwój Twojego dziecka poprzez zabawę i profesjonalne zajęcia dodatkowe.",
+        "lista": [
+          {
+            "klucz": "podstawa",
+            "tytul": "Podstawa programowa",
+            "opis": "Realizujemy pełny program MEN w oparciu o nowoczesne metody pedagogiczne."
+          },
+          {
+            "klucz": "angielski",
+            "tytul": "Język angielski",
+            "opis": "Codzienne obcowanie z językiem poprzez piosenki, gry i naturalne sytuacje."
+          },
+          {
+            "klucz": "rytmika",
+            "tytul": "Rytmika",
+            "opis": "Zajęcia muzyczno-ruchowe rozwijające poczucie rytmu i wrażliwość estetyczną."
+          },
+          {
+            "klucz": "plastyka",
+            "tytul": "Zajęcia plastyczne i sensoryczne",
+            "opis": "Kreatywne warsztaty z wykorzystaniem różnorodnych technik i materiałów."
+          },
+          {
+            "klucz": "gimnastyka",
+            "tytul": "Gimnastyka korekcyjna",
+            "opis": "Zabawy ogólnorozwojowe dbające o prawidłową postawę i sprawność fizyczną."
+          },
+          {
+            "klucz": "specjalisci",
+            "tytul": "Opieka logopedy i psychologa",
+            "opis": "Przesiewowe badania i indywidualne wsparcie rozwoju mowy oraz emocji dziecka."
+          }
+        ],
+        "wyzywienie": {
+          "klucz": "wyzywienie",
+          "tytul": "Wyżywienie"
+        }
+      },
+      "planDnia": {
+        "naglowek": "Plan dnia",
+        "opis": "Harmonogram dnia w Gwiazdeczce jest tak skonstruowany, aby zapewnić dzieciom balans między aktywną nauką, zabawą a niezbędnym odpoczynkiem.",
+        "opisZdjecia": "Dzieci podczas porannego kręgu z panią w sali"
+      },
+      "zajeciaDodatkowe": {
+        "naglowek": "Zajęcia dodatkowe",
+        "opis": "Ponad ofertę podstawową proponujemy zajęcia, na które zapisujesz dziecko dobrowolnie — prowadzą je zaproszeni instruktorzy na terenie placówki.",
+        "etykietaWCzesnym": "w czesnym",
+        "etykietaPlatne": "płatne dodatkowo"
+      },
+      "cennik": {
+        "naglowek": "Cennik",
+        "kartaTytul": "Przedszkole Gwiazdeczka",
+        "uwagaPlacowki": "Stawki są takie same we wszystkich czterech placówkach."
+      },
+      "faq": {
+        "naglowek": "Często zadawane pytania"
+      }
+    },
+    "ofertaZlobek": {
+      "okruszki": {
+        "start": "Strona główna",
+        "oferta": "Oferta",
+        "biezaca": "Żłobek"
+      },
+      "hero": {
+        "tytul": "Żłobek Gwiazdeczka",
+        "placowkiPrefiks": "Żłobek prowadzimy w placówkach:",
+        "opisZdjecia": "Maluszki bawiące się na dywanie w sali żłobkowej Gwiazdeczka"
+      },
+      "oferta": {
+        "naglowek": "Co oferujemy maluszkom?",
+        "opis": "Pierwsze lata to czas największych zmian. Otaczamy je opieką dopasowaną do rytmu dziecka — bez pośpiechu, za to z uważnością na każdy drobiazg.",
+        "lista": [
+          {
+            "klucz": "grupy",
+            "tytul": "Małe grupy"
+          },
+          {
+            "klucz": "sensoryka",
+            "tytul": "Zajęcia sensoryczne",
+            "opis": "Poznawanie świata wszystkimi zmysłami — kolory, faktury, dźwięki i bezpieczne eksperymenty."
+          },
+          {
+            "klucz": "muzyka",
+            "tytul": "Muzyka i czytanie",
+            "opis": "Codzienne głośne czytanie bajek oraz zabawy rytmiczne wspierające rozwój mowy i słuchu."
+          },
+          {
+            "klucz": "spacery",
+            "tytul": "Spacery",
+            "opis": "Świeże powietrze to podstawa odporności — codziennie wychodzimy na ogrodzony plac zabaw."
+          },
+          {
+            "klucz": "wyzywienie",
+            "tytul": "Wyżywienie"
+          },
+          {
+            "klucz": "raport",
+            "tytul": "Raport dnia"
+          }
+        ]
+      },
+      "adaptacja": {
+        "naglowek": "Adaptacja krok po kroku",
+        "opis": "Wiemy, jak ważne są pierwsze chwile. Nasz proces adaptacji minimalizuje stres dziecka i rodzica — tempo zawsze dostosowujemy do malucha."
+      },
+      "planDnia": {
+        "naglowek": "Nasz rytm dnia",
+        "opis": "Stały, powtarzalny rytm daje maluszkowi poczucie bezpieczeństwa i przewidywalności. Zostawiamy w nim dużo miejsca na drzemki i przytulanie.",
+        "opisZdjecia": "Maluszki przy stoliku podczas posiłku w żłobku Gwiazdeczka"
+      },
+      "cennik": {
+        "naglowek": "Cennik",
+        "opis": "Przejrzyste zasady — bez ukrytych kosztów.",
+        "kartaTytul": "Żłobek Gwiazdeczka",
+        "dofinansowania": {
+          "naglowek": "Dofinansowania",
+          "uwaga": "Pomożemy Ci skompletować dokumenty — powiedz o tym przy zapisie, a przeprowadzimy Cię przez wniosek krok po kroku.",
+          "cta": "Zapytaj o dofinansowanie"
+        }
+      },
+      "faq": {
+        "naglowek": "Często zadawane pytania",
+        "opis": "Odpowiadamy na najczęstsze obawy rodziców."
+      }
+    },
+    "placowkaStrona": {
+      "okruszki": {
+        "start": "Strona główna",
+        "placowki": "Placówki"
+      },
+      "paskInfo": {
+        "wiek": "Wiek",
+        "godziny": "Godziny",
+        "grupy": "Liczba grup",
+        "telefon": "Telefon"
+      },
+      "oPlacowce": {
+        "naglowek": "O naszej placówce",
+        "opisZdjecia": "Sala i plac zabaw placówki"
+      },
+      "galeria": {
+        "naglowek": "Galeria placówki",
+        "podtytul": "Zobacz, jak wyglądają nasze sale i ogród."
+      },
+      "oferta": {
+        "naglowek": "Oferta w tej placówce",
+        "przedszkole": {
+          "tytul": "Przedszkole",
+          "opis": "Program edukacyjny dopasowany do wieku dziecka, przygotowujący do startu w szkole. Duży nacisk na rozwój społeczny i kreatywność.",
+          "href": "/oferta/przedszkole"
+        },
+        "zlobek": {
+          "tytul": "Żłobek",
+          "opis": "Czuła i profesjonalna opieka dla najmłodszych. Zapewniamy bezpieczeństwo, zdrowy rytm dnia oraz zajęcia ogólnorozwojowe.",
+          "href": "/oferta/zlobek"
+        },
+        "link": "Dowiedz się więcej"
+      },
+      "dojazd": {
+        "naglowek": "Jak do nas trafić?",
+        "opisMapy": "Mapa dojazdu do placówki"
+      }
+    },
+    "placowkiLista": {
+      "okruszki": {
+        "start": "Strona główna",
+        "biezaca": "Placówki"
+      },
+      "hero": {
+        "tytul": "Nasze placówki",
+        "podtytul": "4 placówki blisko siebie — znajdź Gwiazdeczkę najbliżej Ciebie. Zapewniamy profesjonalną opiekę i ciepłą, rodzinną atmosferę w każdej z naszych lokalizacji."
+      },
+      "mapa": {
+        "naglowek": "Mapa lokalizacji",
+        "opis": "Wszystkie nasze placówki na jednej mapie."
+      },
+      "linkPlacowki": "Zobacz placówkę"
+    },
+    "politykaPrywatnosci": {
+      "okruszki": {
+        "start": "Strona główna",
+        "biezaca": "Polityka prywatności"
+      },
+      "hero": {
+        "tytul": "Polityka prywatności",
+        "podtytul": "Wyjaśniamy, kto przetwarza Twoje dane, w jakim celu i jakie masz prawa."
+      },
+      "ostrzezenie": "Dokument roboczy — treść do zatwierdzenia przez administratora danych. {DO_UZUPELNIENIA}",
+      "sekcje": [
+        {
+          "naglowek": "Administrator danych",
+          "akapity": [
+            "Administratorem Twoich danych osobowych jest {administrator.dane} — dane administratora: pełna nazwa podmiotu, adres siedziby, NIP, adres e-mail i numer telefonu do kontaktu w sprawach danych osobowych.",
+            "Dane kontaktowe inspektora ochrony danych (jeśli został wyznaczony): {administrator.iod}."
+          ]
+        },
+        {
+          "naglowek": "Jakie dane zbieramy",
+          "akapity": [
+            "Za pośrednictwem formularzy na stronie zbieramy wyłącznie dane, które sam nam podasz: imię i nazwisko, numer telefonu, adres e-mail, wybraną placówkę oraz treść wiadomości (w formularzu rekrutacyjnym dodatkowo rodzaj placówki i orientacyjny wiek dziecka).",
+            "Nie zbieramy danych dziecka poza tym, co dobrowolnie wpiszesz w treści wiadomości. Prosimy, żeby nie podawać w formularzu danych szczególnych kategorii (np. informacji o zdrowiu) — te omówimy bezpośrednio przy zapisie."
+          ]
+        },
+        {
+          "naglowek": "Cel i podstawa prawna przetwarzania",
+          "akapity": [
+            "Twoje dane przetwarzamy wyłącznie po to, żeby odpowiedzieć na Twoje zapytanie lub obsłużyć zgłoszenie rekrutacyjne.",
+            "Podstawą prawną jest Twoja zgoda (art. 6 ust. 1 lit. a RODO) oraz — na etapie ustalania warunków zapisu dziecka — działania podejmowane na Twoje żądanie przed zawarciem umowy (art. 6 ust. 1 lit. b RODO)."
+          ]
+        },
+        {
+          "naglowek": "Jak długo przechowujemy dane",
+          "akapity": [
+            "Dane ze zgłoszeń przechowujemy przez okres {administrator.okresPrzechowywania} — czas przechowywania zgłoszeń do ustalenia z administratorem, a następnie je usuwamy, chyba że dojdzie do zawarcia umowy."
+          ]
+        },
+        {
+          "naglowek": "Komu przekazujemy dane",
+          "akapity": [
+            "Wiadomości z formularza trafiają na naszą skrzynkę e-mail. W procesie wysyłki korzystamy z usługi Resend (Resend, Inc.) jako dostawcy poczty transakcyjnej oraz z hostingu Vercel Inc. — podmioty te przetwarzają dane wyłącznie w naszym imieniu.",
+            "Nie sprzedajemy Twoich danych i nie przekazujemy ich w celach marketingowych."
+          ]
+        },
+        {
+          "naglowek": "Twoje prawa",
+          "akapity": [
+            "Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania, prawo do przenoszenia danych oraz prawo sprzeciwu wobec przetwarzania.",
+            "Zgodę możesz wycofać w każdej chwili — wycofanie nie wpływa na zgodność z prawem przetwarzania sprzed wycofania. Wystarczy napisać do nas na adres podany wyżej.",
+            "Przysługuje Ci też skarga do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa)."
+          ]
+        },
+        {
+          "naglowek": "Pliki cookies",
+          "akapity": [
+            "Strona używa wyłącznie plików niezbędnych do jej działania. Jeżeli zostanie na niej uruchomiona analityka lub mapy zewnętrznego dostawcy, uzupełnimy tę sekcję o szczegóły: {administrator.cookies}."
+          ]
+        }
+      ]
+    },
+    "rekrutacja": {
+      "hero": {
+        "tytul": "Zapisz dziecko do Gwiazdeczki",
+        "wiekInfo": "Przyjmujemy dzieci od 1. roku życia (żłobek) do 6 lat (przedszkole) — aktualną liczbę wolnych miejsc sprawdzisz, dzwoniąc do wybranej placówki.",
+        "cta": "Wypełnij formularz"
+      },
+      "kroki": {
+        "naglowek": "Jak wygląda zapisanie dziecka?"
+      },
+      "formularz": {
+        "naglowek": "Formularz zgłoszeniowy",
+        "pola": {
+          "imieNazwisko": "Imię i nazwisko rodzica",
+          "telefon": "Numer telefonu",
+          "email": "Adres e-mail",
+          "placowka": "Wybierz placówkę",
+          "rodzaj": "Rodzaj placówki",
+          "rodzajZlobek": "Żłobek",
+          "rodzajPrzedszkole": "Przedszkole",
+          "wiek": "Wiek dziecka / planowany start",
+          "wiadomosc": "Wiadomość (opcjonalnie)"
+        },
+        "placeholdery": {
+          "wybierzPlacowke": "Wybierz placówkę",
+          "imieNazwisko": "np. Anna Kowalska",
+          "telefon": "+48 000 000 000",
+          "email": "email@przyklad.pl",
+          "wiek": "np. 3 lata",
+          "wiadomosc": "Czy Twoje dziecko ma specjalne potrzeby lub diety?"
+        },
+        "zgodaRodo": "Wyrażam zgodę na przetwarzanie moich danych osobowych w celu kontaktu w sprawie rekrutacji.",
+        "zgodaRodoLink": "Polityka prywatności",
+        "przycisk": "Wyślij zgłoszenie"
+      },
+      "kontaktBezposredni": {
+        "naglowek": "Wolisz porozmawiać?",
+        "opis": "Zadzwoń bezpośrednio do wybranej placówki — odpowiemy na wszystkie pytania od ręki."
+      },
+      "pomoc": {
+        "naglowek": "Potrzebujesz pomocy?",
+        "opis": "Przygotowaliśmy listę najczęściej zadawanych pytań, aby ułatwić Ci proces decyzji.",
+        "link": "Przejdź do FAQ"
+      },
+      "opisZdjecia": "Wnętrze placówki Gwiazdeczka",
+      "faq": {
+        "naglowek": "Najczęstsze pytania"
+      },
+      "okruszki": {
+        "start": "Strona główna",
+        "biezaca": "Rekrutacja"
+      }
+    },
+    "stronaGlowna": {
+      "hero": {
+        "tytul": "Przedszkole i żłobek, w którym Twoje dziecko rozbłyśnie",
+        "podtytul": "Prywatne przedszkola i żłobki w Kraśniku, Janowie Lubelskim i Wierzbicy. Od 2016 roku.",
+        "opisZdjecia": "Uśmiechnięte dzieci w sali Gwiazdeczki"
+      },
+      "paskZaufania": [
+        {
+          "etykieta": "Od 2016 roku"
+        },
+        {
+          "etykieta": "Placówki"
+        },
+        {
+          "etykieta": "Wychowanków"
+        },
+        {
+          "etykieta": "Opiekunów"
+        }
+      ],
+      "placowkiNaglowek": "Znajdź Gwiazdeczkę blisko siebie",
+      "oferta": {
+        "zlobek": {
+          "tytul": "Żłobek (1–3 lata)",
+          "opis": "Troskliwa opieka w bezpiecznym otoczeniu — wspieramy pierwsze kroki w rozwoju Twojego dziecka.",
+          "href": "/oferta/zlobek"
+        },
+        "przedszkole": {
+          "tytul": "Przedszkole (2,5–6 lat)",
+          "opis": "Przygotowujemy dzieci do szkoły przez zabawę, naukę i odkrywanie świata pełnego gwiazdek.",
+          "href": "/oferta/przedszkole"
+        }
+      },
+      "dlaczegoNaglowek": "Dlaczego Gwiazdeczka",
+      "wyrozniki": [
+        {
+          "klucz": "grupy",
+          "tytul": "Małe grupy",
+          "opis": "Indywidualne podejście do każdego malucha dzięki kameralnym grupom."
+        },
+        {
+          "klucz": "kadra",
+          "tytul": "Doświadczona kadra",
+          "opis": "Nasze opiekunki i nauczycielki to pasjonatki pracy z dziećmi."
+        },
+        {
+          "klucz": "atmosfera",
+          "tytul": "Domowa atmosfera",
+          "opis": "Ciepłe, przytulne wnętrza, w których dziecko czuje się jak w domu."
+        },
+        {
+          "klucz": "zajecia",
+          "tytul": "Zajęcia dodatkowe",
+          "opis": "Język angielski, rytmika i zajęcia sportowe w naszej ofercie."
+        }
+      ]
+    },
+    "seo": {
+      "layout": {
+        "tytulDomyslny": "Przedszkole i Żłobek Gwiazdeczka — Kraśnik, Janów Lubelski, Wierzbica",
+        "tytulSzablon": "%s | Gwiazdeczka",
+        "opis": "Prywatne przedszkola i żłobki Gwiazdeczka — 4 placówki na Lubelszczyźnie: Kraśnik, Kraśnik Fabryczny, Janów Lubelski i Wierzbica. Działamy od 2016 roku. Zapisz dziecko!"
+      },
+      "galeria": {
+        "tytul": "Galeria — Przedszkole i Żłobek Gwiazdeczka",
+        "opis": "Zobacz nasze sale, place zabaw i codzienne życie w placówkach Gwiazdeczki."
+      },
+      "kontakt": {
+        "tytul": "Kontakt — Przedszkole i Żłobek Gwiazdeczka | Kraśnik, Janów Lubelski, Wierzbica",
+        "opis": "Skontaktuj się z Gwiazdeczką — telefony, adresy i godziny otwarcia wszystkich 4 placówek: Kraśnik, Kraśnik Fabryczny, Janów Lubelski, Wierzbica."
+      },
+      "oNas": {
+        "tytul": "O nas — Od 2016 roku",
+        "opis": "Poznaj Gwiazdeczkę — sieć prywatnych przedszkoli i żłobków na Lubelszczyźnie. Działamy od 2016 roku w 4 placówkach. Nasza historia, misja i kadra."
+      },
+      "ofertaPrzedszkole": {
+        "tytul": "Przedszkole — oferta",
+        "opis": "Prywatne przedszkole Gwiazdeczka — zajęcia edukacyjne, język angielski, rytmika, małe grupy i domowa atmosfera. Sprawdź ofertę i plan dnia."
+      },
+      "ofertaZlobek": {
+        "tytul": "Żłobek — oferta",
+        "opis": "Prywatny żłobek Gwiazdeczka — troskliwa opieka nad maluszkami, program adaptacji, małe grupy. Placówki w Kraśniku, Janowie Lubelskim i Wierzbicy."
+      },
+      "placowkiLista": {
+        "tytul": "Nasze placówki — Kraśnik, Kraśnik Fabryczny, Janów Lubelski, Wierzbica",
+        "opis": "4 placówki Gwiazdeczki na Lubelszczyźnie — znajdź przedszkole lub żłobek najbliżej siebie: Kraśnik, Kraśnik Fabryczny, Janów Lubelski, Wierzbica."
+      },
+      "placowka": {
+        "tytulSzablon": "{typ} {miasto} — {ulica}",
+        "opisSzablon": "Prywatne {typOpisowy} Gwiazdeczka, {adres}. Godziny {godziny}, małe grupy, domowa atmosfera. Zadzwoń: {telefon} lub zapisz dziecko online."
+      },
+      "politykaPrywatnosci": {
+        "tytul": "Polityka prywatności — Przedszkole i Żłobek Gwiazdeczka",
+        "opis": "Jak Gwiazdeczka przetwarza dane osobowe przesłane przez formularz kontaktowy i rekrutacyjny — cel, podstawa prawna, okres przechowywania i Twoje prawa."
+      },
+      "rekrutacja": {
+        "tytul": "Zapisy do przedszkola i żłobka — Rekrutacja",
+        "opis": "Zapisz dziecko do przedszkola lub żłobka Gwiazdeczka — Kraśnik, Janów Lubelski, Wierzbica. Rekrutacja trwa cały rok. Wypełnij formularz online!"
+      },
+      "organizacja": {
+        "nazwa": "Gwiazdeczka"
+      }
+    },
+    "ui": {
+      "marka": "Gwiazdeczka",
+      "okruszkiAria": "Okruszki",
+      "nawigacja": {
+        "ariaGlowna": "Nawigacja główna",
+        "ariaMobilna": "Nawigacja mobilna",
+        "otworzMenu": "Otwórz menu",
+        "zamknijMenu": "Zamknij menu",
+        "grupaOferta": "Oferta",
+        "grupaPlacowki": "Placówki",
+        "wszystkiePlacowki": "Wszystkie placówki"
+      },
+      "linki": {
+        "oNas": "O nas",
+        "przedszkole": "Przedszkole",
+        "zlobek": "Żłobek",
+        "ofertaPrzedszkola": "Oferta przedszkola",
+        "ofertaZlobka": "Oferta żłobka",
+        "rekrutacja": "Rekrutacja",
+        "galeria": "Galeria",
+        "kontakt": "Kontakt",
+        "politykaPrywatnosci": "Polityka prywatności"
+      },
+      "przyciski": {
+        "zapiszDziecko": "Zapisz dziecko",
+        "naszePlacowki": "Nasze placówki",
+        "skontaktuj": "Skontaktuj się z nami"
+      },
+      "stopka": {
+        "naSkroty": "Na skróty",
+        "emailLabel": "E-mail:",
+        "prawa": "Wszystkie prawa zastrzeżone."
+      },
+      "mapa": {
+        "placowek": "Mapa placówek Gwiazdeczki",
+        "dojazd": "Mapa dojazdu",
+        "wspolrzedne": "współrzędne"
+      },
+      "kartaKontakt": {
+        "adres": "Adres",
+        "email": "E-mail",
+        "godziny": "Godziny otwarcia"
+      },
+      "formularz": {
+        "honeypot": "Nie wypełniaj tego pola"
+      },
+      "placeholderZdjecia": "zdjęcie",
+      "najwazniejszeInfo": "Najważniejsze informacje",
+      "sekcje": {
+        "galeriaZdjecia": "Zdjęcia naszych placówek",
+        "listaPlacowek": "Lista placówek"
+      }
+    }
+  },
+  "funkcje": {
+    "etykietaTypu": {
+      "przedszkole": "Przedszkole",
+      "zlobek": "Żłobek",
+      "przedszkole-i-zlobek": "Przedszkole + Żłobek"
+    },
+    "etykietaTypuOpisowa": {
+      "przedszkole": "przedszkole",
+      "zlobek": "żłobek",
+      "przedszkole-i-zlobek": "przedszkole i żłobek"
+    },
+    "zakresWieku": {
+      "przedszkole": "2,5–6 lat",
+      "zlobek": "1–3 lata",
+      "przedszkole-i-zlobek": "1–6 lat"
+    }
+  }
+}

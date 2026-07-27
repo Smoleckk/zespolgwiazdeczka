@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+
+<html lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nasze Placówki | Gwiazdeczka</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Nunito+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#00514a",
+                      "surface": "#fff9ef",
+                      "on-secondary-fixed-variant": "#2d476d",
+                      "primary-fixed-dim": "#ffb955",
+                      "on-error-container": "#93000a",
+                      "surface-container-low": "#faf3e7",
+                      "surface-container-high": "#eee7dc",
+                      "secondary-fixed": "#d5e3ff",
+                      "outline-variant": "#d7c3ae",
+                      "on-tertiary": "#ffffff",
+                      "surface-tint": "#835500",
+                      "on-background": "#1e1b14",
+                      "background": "#fff9ef",
+                      "inverse-primary": "#ffb955",
+                      "secondary": "#465f86",
+                      "primary-container": "#f5a623",
+                      "on-secondary": "#ffffff",
+                      "surface-container": "#f4ede1",
+                      "error-container": "#ffdad6",
+                      "on-error": "#ffffff",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#38cabc",
+                      "surface-container-highest": "#e8e2d6",
+                      "on-surface-variant": "#524534",
+                      "on-secondary-fixed": "#001c3b",
+                      "inverse-surface": "#333028",
+                      "primary-fixed": "#ffddb4",
+                      "tertiary-fixed": "#70f8e8",
+                      "on-secondary-container": "#3f5980",
+                      "on-primary-container": "#644000",
+                      "surface-dim": "#e0d9ce",
+                      "on-primary-fixed-variant": "#633f00",
+                      "on-primary-fixed": "#291800",
+                      "secondary-container": "#b6d0fd",
+                      "on-surface": "#1e1b14",
+                      "surface-bright": "#fff9ef",
+                      "on-primary": "#ffffff",
+                      "primary": "#835500",
+                      "on-tertiary-fixed-variant": "#005049",
+                      "tertiary-fixed-dim": "#4fdbcc",
+                      "secondary-fixed-dim": "#aec8f4",
+                      "on-tertiary-fixed": "#00201d",
+                      "tertiary": "#006a62",
+                      "surface-variant": "#e8e2d6",
+                      "outline": "#857462",
+                      "inverse-on-surface": "#f7f0e4"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "1rem",
+                      "xl": "1.5rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "section-padding": "80px",
+                      "max-width": "1200px",
+                      "component-gap": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-md": ["Plus Jakarta Sans"],
+                      "headline-lg": ["Nunito Sans"],
+                      "headline-md": ["Nunito Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "headline-lg-mobile": ["Nunito Sans"],
+                      "display": ["Nunito Sans"],
+                      "label-md": ["Plus Jakarta Sans"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                      "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-shadow {
+            box-shadow: 0 4px 20px rgba(31, 58, 95, 0.05);
+        }
+        .wave-top {
+            width: 100%;
+            height: 40px;
+            background-color: transparent;
+            mask: radial-gradient(35.53px at 50% 48px,#000 99%,#0000 101%) calc(50% - 60px) 0/120px 100%,
+                  radial-gradient(35.53px at 50% -28px,#0000 99%,#000 101%) 50% 20px/120px 100% repeat-x;
+            -webkit-mask: radial-gradient(35.53px at 50% 48px,#000 99%,#0000 101%) calc(50% - 60px) 0/120px 100%,
+                          radial-gradient(35.53px at 50% -28px,#0000 99%,#000 101%) 50% 20px/120px 100% repeat-x;
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- Header / TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-background h-20 transition-all duration-300">
+<nav class="max-w-[1200px] mx-auto px-gutter flex justify-between items-center h-full">
+<div class="font-display text-headline-md text-primary">
+                Gwiazdeczka
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Nasze Placówki</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Oferta</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">O nas</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary-container transition-colors duration-200" href="#">Kontakt</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-label-md active:scale-95 transition-all">
+                    Zapisz Dziecko
+                </button>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Compact Hero -->
+<section class="bg-background py-16">
+<div class="max-w-[1200px] mx-auto px-gutter">
+<nav class="flex mb-6 text-on-surface-variant font-label-md text-label-md space-x-2">
+<a class="hover:text-primary transition-colors" href="#">Strona główna</a>
+<span>/</span>
+<span class="text-primary font-bold">Placówki</span>
+</nav>
+<h1 class="font-display text-display text-on-surface mb-4">Nasze placówki</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    4 placówki blisko siebie — znajdź Gwiazdeczkę najbliżej Ciebie. Zapewniamy profesjonalną opiekę i ciepłą, rodzinną atmosferę w każdej z naszych lokalizacji.
+                </p>
+</div>
+</section>
+<!-- Interactive Map Section -->
+<section class="w-full relative h-[450px] overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-high flex items-center justify-center">
+<!-- Map Placeholder Representation -->
+<div class="w-full h-full relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale-[0.5] opacity-80" data-alt="A stylized, clean vector map of eastern Poland specifically showing Lublin Voivodeship area. The map uses a soft cream and light teal color scheme with 4 distinct rounded navy and amber pins marking location points. The style is professional yet friendly, matching a modern nursery school aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxSrPUcOHbwzltbyb-PC7lT_OtrOCDQi1KmW94yzsn05KvMty9dRWNUg8Jj_IyfBzBYIuNf4WdXjtyct5uFNq_ImDj3mHw7R_tlmjefyDpQeCKU8ECGjoqs1U3ntFt83tobd7NyePBRbL0ZOznfB8tV-_eY8wWkjT-1h4w014-EClqimHs-oNpWOZrpqCG3zKo9TDQJHiHrfX7zo-mxh56FHqlf7kmt4c8gczmYUZsRzFmDfiorifVAQ"/>
+<!-- Decorative Pins -->
+<div class="absolute top-1/4 left-1/3 animate-float">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="absolute top-1/2 left-[45%] animate-float" style="animation-delay: 1s">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="absolute bottom-1/4 right-1/3 animate-float" style="animation-delay: 0.5s">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="absolute top-1/3 right-1/4 animate-float" style="animation-delay: 1.5s">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Wave Divider -->
+<div class="bg-surface relative h-20 -mt-10 z-10 rounded-t-[40px]"></div>
+<!-- Location List -->
+<section class="bg-surface pb-section-padding">
+<div class="max-w-[1200px] mx-auto px-gutter space-y-8">
+<!-- Card 1: Kraśnik -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden soft-shadow flex flex-col md:flex-row hover:translate-y-[-4px] transition-transform duration-300">
+<div class="md:w-5/12 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Warm and bright photograph of a modern, eco-friendly kindergarten building in Kraśnik. The exterior features light wood accents and large windows. The playground in the foreground has colorful, safe equipment and lush green grass under soft morning sunlight, evoking a sense of safety and joy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGfjOYVKOH8FCB5lvcI1PNj715lF2SNYOrFHIc5qGVMeQfbGOPdy7yORBo3ByZQxM4tUL1Wj_uvnjj_nw3yjxd9o2QjpVLYCFQbC17KsU8l9pp-QI61qX9jvRXDk8Ok87Vzn_tfgslhUMgOIHBlY-eoA907aYLj1rOY9xSOxwUrO7sgzBE5qH8aQ8hlUPJOFF9thZ0E7IqZG3KE6SE7pSW1rN8vAO86srYN8HAwDhMIwnVtS1Y6LQRGA"/>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-secondary-fixed-variant">Gwiazdeczka Kraśnik</h2>
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-label-md font-label-md">Przedszkole + Żłobek</span>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Lubelska 12, 23-200 Kraśnik</p>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Otwarte: 6:30 – 17:00</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<button class="bg-primary-container text-on-primary-container px-6 py-3 rounded-lg font-label-md flex items-center gap-2 hover:brightness-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">call</span>
+                                +48 123 456 789
+                            </button>
+<a class="text-on-secondary-fixed-variant font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: Kraśnik Fabryczny -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden soft-shadow flex flex-col md:flex-row hover:translate-y-[-4px] transition-transform duration-300">
+<div class="md:w-5/12 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Inside a sunlit, spacious classroom in Gwiazdeczka Kraśnik Fabryczny. The room is designed with soft pastel colors, organic wooden furniture, and comfortable reading nooks. Soft teal and amber accents are scattered through educational wall art. High-quality professional interior photography for a children's education center." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB50t35sEc7STu6zwJ5JF--tx2k2f_oHQoaQW9twhTs_jTBRWnlMJ_tQeIp8TH9hPNJo4VTsavBis08TnUoVWuIQLv6nHRWB-menZQr5jMxiG05nOKq9lXvGFyClsrOP6zrZ29PkGUqMg2XI-RX-QooIkBzXDru75nTBOXcVH1VY8f1YofvSqVUED8C34JzT9fbykTRk3O1r21mSyViHOeP7KNzYYXKLFbIbXeDVOfMaROiQD8A_kkyLg"/>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-secondary-fixed-variant">Gwiazdeczka Kraśnik Fabryczny</h2>
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-label-md font-label-md">Przedszkole + Żłobek</span>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Fabryczna 5, 23-210 Kraśnik</p>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Otwarte: 6:30 – 17:00</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<button class="bg-primary-container text-on-primary-container px-6 py-3 rounded-lg font-label-md flex items-center gap-2 hover:brightness-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">call</span>
+                                +48 123 456 788
+                            </button>
+<a class="text-on-secondary-fixed-variant font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3: Janów Lubelski -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden soft-shadow flex flex-col md:flex-row hover:translate-y-[-4px] transition-transform duration-300">
+<div class="md:w-5/12 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A bright and cheerful entrance hall of Gwiazdeczka Janów Lubelski. The space is inviting with soft seating areas for parents and low-level cubbies for children. The walls are decorated with subtle star motifs and professional photographs of student activities. The atmosphere is warm, professional, and welcoming." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBshwvohdDF3n_61Lo-5Co-3Jplm97_rEN0TbMhP0i_NXAqahA20cVsDzjGPix5PnnuEgl6v571cH0LHPDkRP2rYSCPzl3V_WynCxnjUGo4fPfCK1ap4kqefcI0_BwdyAws4-3k-4aI4iZ5rPOL4Gu1PUcT8DnGRHI9Nm7uDI-BBNg0XXWmljc-3yuQGXtK_66hYiCunteRglwGtIjqdwsOf6fbCxjnmI2JO-U0qeyR3s4qJGTvP_9I2g"/>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-secondary-fixed-variant">Gwiazdeczka Janów Lubelski</h2>
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-label-md font-label-md">Przedszkole + Żłobek</span>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Janowska 22, 23-300 Janów Lubelski</p>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Otwarte: 6:30 – 17:00</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<button class="bg-primary-container text-on-primary-container px-6 py-3 rounded-lg font-label-md flex items-center gap-2 hover:brightness-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">call</span>
+                                +48 123 456 787
+                            </button>
+<a class="text-on-secondary-fixed-variant font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 4: Wierzbica -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden soft-shadow flex flex-col md:flex-row hover:translate-y-[-4px] transition-transform duration-300">
+<div class="md:w-5/12 h-64 md:h-auto overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="The outdoor play area of Gwiazdeczka Wierzbica nursery school. Featured are wooden climbing structures, a small vegetable garden for children to learn about nature, and safety-surfaced play zones. The scene is full of life and greenery, capturing the school's commitment to active and nature-based learning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQlUyjnCwBxA65ITg1f_JGqyyApgqOC0BY67fdLBmcVVQ0qKEBbZHeVdCpI_f-pI9JY-vTeo-SlVELSDh5BqFY2zBlX_fjX3E8VIrSejW-1yr3r5E8Cxa5kJNhgviEYjMBiNg2iZXG8UsKy__Cx2qWEno5pxAiq5cDgPIDEmpVENk2xBQgqPleauCchFTCR8Kw32Eqk_Pg5YmQxJG-8p-dyM0FzmuFNR610AaXdtkqeybfeEa6puWWQA"/>
+</div>
+<div class="md:w-7/12 p-8 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-secondary-fixed-variant">Gwiazdeczka Wierzbica</h2>
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-label-md font-label-md">Przedszkole + Żłobek</span>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Szkolna 1, 22-150 Wierzbica</p>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Otwarte: 6:30 – 17:00</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<button class="bg-primary-container text-on-primary-container px-6 py-3 rounded-lg font-label-md flex items-center gap-2 hover:brightness-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">call</span>
+                                +48 123 456 786
+                            </button>
+<a class="text-on-secondary-fixed-variant font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="bg-on-secondary-fixed text-white py-20 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<div class="absolute top-10 right-20 w-64 h-64 bg-primary rounded-full blur-3xl"></div>
+<div class="absolute bottom-10 left-20 w-64 h-64 bg-tertiary-fixed rounded-full blur-3xl"></div>
+</div>
+<div class="max-w-[1200px] mx-auto px-gutter relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+<h2 class="font-display text-headline-lg text-white text-center md:text-left max-w-xl">
+                    Chcesz zapisać dziecko lub zobaczyć placówkę?
+                </h2>
+<button class="bg-primary-container text-on-primary-container px-10 py-4 rounded-lg font-headline-md hover:scale-105 transition-transform">
+                    Skontaktuj się z nami
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest w-full pt-section-padding pb-gutter">
+<div class="max-w-[1200px] mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-component-gap">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display text-headline-md text-primary mb-6">Gwiazdeczka</div>
+<p class="text-on-surface-variant font-body-md">
+                    Miejsce, w którym każde dziecko może rozbłysnąć własnym blaskiem.
+                </p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-6">Szybkie linki</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:underline" href="#">O nas</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:underline" href="#">Oferta</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:underline" href="#">Kariera</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:underline" href="#">Kontakt</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-6">Informacje</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:underline" href="#">Polityka Prywatności</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:underline" href="#">Regulamin</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:underline" href="#">Częste pytania</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-6">Nasze lokalizacje</h4>
+<ul class="space-y-4">
+<li class="text-on-surface-variant">Kraśnik</li>
+<li class="text-on-surface-variant">Kraśnik Fabryczny</li>
+<li class="text-on-surface-variant">Janów Lubelski</li>
+<li class="text-on-surface-variant">Wierzbica</li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-gutter mt-16 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant font-body-md">
+                © 2024 Gwiazdeczka. Wszystkie prawa zastrzeżone.
+            </p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">face_nod</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple header scroll interaction
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('soft-shadow');
+                header.classList.add('bg-white');
+            } else {
+                header.classList.remove('soft-shadow');
+                header.classList.remove('bg-white');
+            }
+        });
+    </script>
+</body></html>

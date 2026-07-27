@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* Tokeny designu wg docs/makiety/ZATWIERDZONE.md (strona tylko jasna) */
+@theme {
+  --color-primary: #f5a623;
+  --color-primary-dark: #835500;
+  --color-secondary: #1f3a5f;
+  --color-accent: #2ec4b6;
+  --color-bg-soft: #fff9ef;
+  /* Najmocniejszy odcień piaskowego — stopka (makieta: surface-container-highest) */
+  --color-bg-sand: #e8e2d6;
+  /* Delikatna linia na piaskowym tle (makieta: outline-variant) */
+  --color-outline: #d7c3ae;
+  --color-surface: #ffffff;
+  --color-text: #1e1b14;
+  --color-text-muted: #524534;
+
+  /* Promienie: inputy 8 px · karty/przyciski 16 px · hero/duże bloki 24 px */
+  --radius-input: 0.5rem;
+  --radius-card: 1rem;
+  --radius-hero: 1.5rem;
+
+  /* Miękki cień kart z odcieniem granatu (y:4 blur:20 opacity:0.05) */
+  --shadow-card: 0 4px 20px rgb(31 58 95 / 0.05);
+  --shadow-card-hover: 0 10px 28px rgb(31 58 95 / 0.09);
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-nunito-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    color: var(--color-secondary);
+    font-weight: 700;
+  }
+}
+
+@layer components {
+  /* Kontener treści: max 1200 px, gutter 24 px (mobile 16 px) */
+  .container-content {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+
+  @media (min-width: 48rem) {
+    .container-content {
+      padding-inline: 1.5rem;
+    }
+  }
+}

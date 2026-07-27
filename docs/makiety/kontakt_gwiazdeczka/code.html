@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kontakt - Gwiazdeczka</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Nunito+Sans:wght@700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#2d476d",
+                    "on-tertiary-fixed-variant": "#005049",
+                    "inverse-surface": "#333028",
+                    "surface-container-low": "#faf3e7",
+                    "secondary-fixed": "#d5e3ff",
+                    "on-tertiary-container": "#00514a",
+                    "surface-tint": "#835500",
+                    "on-secondary-fixed": "#001c3b",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#e0d9ce",
+                    "primary-container": "#f5a623",
+                    "on-tertiary-fixed": "#00201d",
+                    "inverse-on-surface": "#f7f0e4",
+                    "surface-container": "#f4ede1",
+                    "surface-variant": "#e8e2d6",
+                    "surface-container-highest": "#e8e2d6",
+                    "secondary": "#465f86",
+                    "outline": "#857462",
+                    "on-secondary-container": "#3f5980",
+                    "surface-bright": "#fff9ef",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#524534",
+                    "on-primary-fixed-variant": "#633f00",
+                    "background": "#fff9ef",
+                    "primary-fixed-dim": "#ffb955",
+                    "outline-variant": "#d7c3ae",
+                    "on-surface": "#1e1b14",
+                    "on-primary-fixed": "#291800",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#eee7dc",
+                    "on-primary-container": "#644000",
+                    "error": "#ba1a1a",
+                    "on-background": "#1e1b14",
+                    "secondary-container": "#b6d0fd",
+                    "surface": "#fff9ef",
+                    "tertiary": "#006a62",
+                    "tertiary-fixed": "#70f8e8",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#aec8f4",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#4fdbcc",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#ffb955",
+                    "tertiary-container": "#38cabc",
+                    "primary": "#835500",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#ffddb4",
+                    "navy-custom": "#1F3A5F"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "component-gap": "16px",
+                    "max-width": "1200px",
+                    "margin-mobile": "16px",
+                    "section-padding": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-md": ["Nunito Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Nunito Sans"],
+                    "display": ["Nunito Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .soft-wave {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+        .soft-wave svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 40px;
+        }
+        .soft-wave .shape-fill {
+            fill: #fff9ef;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 shadow-[0_4px_20px_rgba(0,0,0,0.05)] bg-background">
+<nav class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-4">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-primary">Gwiazdeczka</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">O nas</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">Oferta</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">Placówki</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:scale-105 transition-transform duration-200" href="#">Rekrutacja</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Kontakt</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-label-md text-label-md hover:scale-105 transition-transform duration-200 active:scale-95">
+                Zapisz dziecko
+            </button>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="bg-surface-container-lowest relative py-12 md:py-16">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter">
+<nav class="mb-4">
+<span class="font-label-md text-label-md text-on-surface-variant opacity-70 uppercase tracking-wider">Strona główna / Kontakt</span>
+</nav>
+<h1 class="font-display text-display text-navy-custom mb-4">Kontakt</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Zadzwoń lub napisz — jesteśmy do dyspozycji od 6:30 do 17:00. Chętnie odpowiemy na wszystkie Twoje pytania dotyczące opieki nad maluszkiem.
+                </p>
+</div>
+<div class="soft-wave">
+<svg data-name="Layer 1" preserveaspectratio="none" viewbox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+<path class="shape-fill" d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+</svg>
+</div>
+</section>
+<!-- Locations Grid -->
+<section class="py-section-padding bg-background">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Kraśnik Card -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-8 shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all flex flex-col h-full">
+<div class="flex justify-between items-start mb-6">
+<h3 class="font-headline-md text-headline-md text-navy-custom">Kraśnik</h3>
+<span class="bg-tertiary text-on-tertiary text-[12px] px-3 py-1 rounded-full font-bold uppercase tracking-wide">Placówka główna</span>
+</div>
+<div class="space-y-4 mb-8 flex-grow">
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Słoneczna 15, 23-200 Kraśnik</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">mail</span>
+<p class="font-body-md text-body-md">krasnik@gwiazdeczka.pl</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Pon – Pt: 6:30 – 17:00</p>
+</div>
+</div>
+<div class="mb-6 rounded-lg overflow-hidden h-32 bg-surface-variant relative">
+<img class="w-full h-full object-cover" data-alt="A stylized aerial view map illustration of Krasnik city street showing the sun-filled Sun Street location. The map uses a soft pastel color palette with a minimalist layout, highlighting the kindergarten with a small amber star icon. Modern clean vector style with soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCusLB9lKx9BLgqRSE043UbQlVbRMJN6a7XpQxXbkqZkEBECDyxjWKi7ox78P2ypyYnJ2xJUrMkGl52O0T5YMQr0mtjSGJ-nNR7KHVnbPWuXwf0W5irnjS0vxFlFPaYPZUhdkoIJJFeP0LbhSZk7Jc6OuVlw7PmDt74o4_IU3sImRHbCgkc85P9mtay2Q7ps4NhK_Q-59NvvOCalwdmqipJYrU1dHuEgtW9cAbaRJhCUC1aaUWhv-ct7Q"/>
+</div>
+<div class="flex flex-col gap-4">
+<a class="bg-primary-container text-on-primary-container font-label-md text-label-md py-3 rounded-lg text-center hover:scale-[1.02] transition-transform active:scale-95 flex items-center justify-center gap-2" href="tel:+48123456789">
+<span class="material-symbols-outlined text-[18px]">call</span> +48 123 456 789
+                            </a>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:translate-x-1 transition-transform" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Kraśnik Fabryczny Card -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-8 shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all flex flex-col h-full">
+<h3 class="font-headline-md text-headline-md text-navy-custom mb-6">Kraśnik Fabryczny</h3>
+<div class="space-y-4 mb-8 flex-grow">
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Przemysłowa 42, 23-210 Kraśnik</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">mail</span>
+<p class="font-body-md text-body-md">fabryczny@gwiazdeczka.pl</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Pon – Pt: 6:30 – 17:00</p>
+</div>
+</div>
+<div class="mb-6 rounded-lg overflow-hidden h-32 bg-surface-variant relative">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist architectural map snippet showing Industrial Street in Krasnik Fabryczny. Soft teal and cream color scheme with clear labeling of the kindergarten building. The style is professional yet approachable, featuring simplified geometric buildings and soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL1yWwB7m_bn-zE8-zY4hh0bTdlKW6nDnTtkfsV--Dri4vtkFtwICQl9bJ0FhsQ-VefVdNQRJhkVUtsE9UcbCFYGZjiI_FgMFlfBy0MFJxsctz4dszvi0FvItYm6pU7NTyChjN41dYug2tauf549-cnVZNctgqwfeqEdyb9cApAgp9Pmtd89GfI8ZrXQaw0hott3ORpFkGBhbYFp-bmBp9JD4VXsEkWGBHmQeiFqUCEA54pD5WUD18VA"/>
+</div>
+<div class="flex flex-col gap-4">
+<a class="bg-primary-container text-on-primary-container font-label-md text-label-md py-3 rounded-lg text-center hover:scale-[1.02] transition-transform active:scale-95 flex items-center justify-center gap-2" href="tel:+48987654321">
+<span class="material-symbols-outlined text-[18px]">call</span> +48 987 654 321
+                            </a>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:translate-x-1 transition-transform" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Janów Lubelski Card -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-8 shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all flex flex-col h-full">
+<h3 class="font-headline-md text-headline-md text-navy-custom mb-6">Janów Lubelski</h3>
+<div class="space-y-4 mb-8 flex-grow">
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Leśna 8, 23-300 Janów Lubelski</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">mail</span>
+<p class="font-body-md text-body-md">janow@gwiazdeczka.pl</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Pon – Pt: 6:30 – 17:00</p>
+</div>
+</div>
+<div class="mb-6 rounded-lg overflow-hidden h-32 bg-surface-variant relative">
+<img class="w-full h-full object-cover" data-alt="A soft-focus map rendering for Forest Street in Janow Lubelski. The layout is clean and airy, using the brand's navy and amber colors as markers. Greenery is subtly indicated with soft teal circles to reflect the 'Forest' street name. Modern educational design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBSdetxhj5K1ywimuNxuJYxQBQghiJY6IXVE8TB7ACuNwIzdtb3yNgM1IxotN0_TWyqgtGRQHRImrKWz-RvRRDjA2KDheTDTeQ3otkHhraCvyft6VMg-h7WJCDbmKpnraj17n77SnKRS6pqspzT69LR6zbgv9HOTLIjTsyHu4khG1smI_6wDIQCAdXuQXk-yC__X3eibzSfuDy26nSmrqgDNxLuDP06iqIVINanAWxn98PP6Uon8gJzQ"/>
+</div>
+<div class="flex flex-col gap-4">
+<a class="bg-primary-container text-on-primary-container font-label-md text-label-md py-3 rounded-lg text-center hover:scale-[1.02] transition-transform active:scale-95 flex items-center justify-center gap-2" href="tel:+48555444333">
+<span class="material-symbols-outlined text-[18px]">call</span> +48 555 444 333
+                            </a>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:translate-x-1 transition-transform" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Wierzbica Card -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-8 shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all flex flex-col h-full">
+<h3 class="font-headline-md text-headline-md text-navy-custom mb-6">Wierzbica</h3>
+<div class="space-y-4 mb-8 flex-grow">
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<p class="font-body-md text-body-md">ul. Polna 2, 22-150 Wierzbica</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">mail</span>
+<p class="font-body-md text-body-md">wierzbica@gwiazdeczka.pl</p>
+</div>
+<div class="flex gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<p class="font-body-md text-body-md">Pon – Pt: 6:30 – 17:00</p>
+</div>
+</div>
+<div class="mb-6 rounded-lg overflow-hidden h-32 bg-surface-variant relative">
+<img class="w-full h-full object-cover" data-alt="A minimalist street map of Wierzbica featuring Polna Street. The map uses a light cream background with deep navy lines for roads. A single primary amber star marks the kindergarten entrance. Soft gradients and generous white space make the information easy to read and inviting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArLM4qYx7dY1Uga69D8u_rfQbB-6TrzEWtLUe0mKJNvL2q1yad1Dxenrp9nppV8HxerbiRct5pw-HiUXML36NHs9XZ3swhwWEbRvHn2DwHm-2SKnASKmlMAW9KT4LQRrqpPBCVyerzUPsiwyf_s127gSuSvlJHC2X-xZquUBlHAWe_aldTWS7DwTN64CaFQ8g-OYpJiGzDg_kHP44S1ZfZ6YQ5k_Xj2zp55OiwQX51AC1HGGk4kYkmDA"/>
+</div>
+<div class="flex flex-col gap-4">
+<a class="bg-primary-container text-on-primary-container font-label-md text-label-md py-3 rounded-lg text-center hover:scale-[1.02] transition-transform active:scale-95 flex items-center justify-center gap-2" href="tel:+48666777888">
+<span class="material-symbols-outlined text-[18px]">call</span> +48 666 777 888
+                            </a>
+<a class="text-primary font-label-md text-label-md flex items-center gap-1 hover:translate-x-1 transition-transform" href="#">
+                                Zobacz placówkę <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Form & Info Section -->
+<section class="py-section-padding bg-surface-container">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<!-- Contact Form Card -->
+<div class="bg-surface-container-lowest p-8 md:p-10 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-outline-variant/20">
+<h2 class="font-headline-lg text-headline-lg text-navy-custom mb-8">Napisz do nas</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant ml-1">Imię i nazwisko</label>
+<input class="w-full bg-surface-container-lowest border-2 border-outline-variant rounded-lg p-3 focus:border-tertiary focus:ring-0 transition-colors" placeholder="np. Anna Kowalska" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant ml-1">E-mail lub telefon</label>
+<input class="w-full bg-surface-container-lowest border-2 border-outline-variant rounded-lg p-3 focus:border-tertiary focus:ring-0 transition-colors" placeholder="kontakt@domena.pl" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant ml-1">Placówka (opcjonalnie)</label>
+<select class="w-full bg-surface-container-lowest border-2 border-outline-variant rounded-lg p-3 focus:border-tertiary focus:ring-0 transition-colors">
+<option value="">Wybierz placówkę</option>
+<option>Kraśnik</option>
+<option>Kraśnik Fabryczny</option>
+<option>Janów Lubelski</option>
+<option>Wierzbica</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant ml-1">Wiadomość</label>
+<textarea class="w-full bg-surface-container-lowest border-2 border-outline-variant rounded-lg p-3 focus:border-tertiary focus:ring-0 transition-colors" placeholder="W czym możemy pomóc?" rows="4"></textarea>
+</div>
+<div class="flex items-start gap-3">
+<input class="mt-1 rounded text-primary focus:ring-primary h-5 w-5" id="rodo" type="checkbox"/>
+<label class="font-body-md text-body-md text-on-surface-variant opacity-80 leading-tight" for="rodo">
+                                    Wyrażam zgodę na przetwarzanie moich danych osobowych zgodnie z polityką prywatności w celu obsługi zapytania. (RODO)
+                                </label>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container font-headline-md text-headline-md py-4 rounded-lg hover:scale-[1.01] transition-transform active:scale-95 shadow-lg shadow-primary-container/20" type="submit">
+                                Wyślij wiadomość
+                            </button>
+</form>
+</div>
+<!-- Company Info & Social -->
+<div class="flex flex-col justify-center">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg text-navy-custom mb-6">Dane firmy</h2>
+<div class="space-y-6">
+<div class="p-6 bg-surface-container-low rounded-xl border-l-4 border-primary">
+<h4 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-2">Pełna nazwa</h4>
+<p class="font-headline-md text-headline-md text-navy-custom">Przedszkole i Żłobek Gwiazdeczka</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<h4 class="font-label-md text-label-md text-on-surface-variant opacity-70 mb-1">NIP</h4>
+<p class="font-body-lg text-body-lg font-semibold">1234567890</p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface-variant opacity-70 mb-1">Adres siedziby</h4>
+<p class="font-body-lg text-body-lg font-semibold">ul. Gwiezdna 12<br/>00-001 Warszawa</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-navy-custom mb-4">Znajdź nas w sieci</h2>
+<div class="flex gap-4">
+<a class="w-14 h-14 bg-navy-custom text-white rounded-full flex items-center justify-center hover:bg-primary transition-colors hover:scale-110 transition-transform duration-300" href="#">
+<svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+<path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path>
+</svg>
+</a>
+<div class="flex items-center">
+<p class="font-body-md text-body-md text-on-surface-variant">Bądź na bieżąco z życiem naszych przedszkolaków!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="bg-navy-custom py-16">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter text-center">
+<h2 class="font-display text-[36px] md:text-display text-white mb-10 leading-tight">Chcesz zapisać dziecko lub zobaczyć placówkę?</h2>
+<div class="flex flex-col md:flex-row justify-center gap-6">
+<button class="bg-primary-container text-on-primary-container font-headline-md text-headline-md px-10 py-4 rounded-lg hover:scale-105 transition-transform active:scale-95">
+                        Skontaktuj się z nami
+                    </button>
+<button class="border-2 border-white/30 text-white font-headline-md text-headline-md px-10 py-4 rounded-lg hover:bg-white/10 transition-colors active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">call</span> Zadzwoń teraz
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-secondary dark:bg-secondary-container">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-component-gap max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-section-padding">
+<div class="space-y-6">
+<span class="font-headline-md text-headline-md text-secondary-fixed">Gwiazdeczka</span>
+<p class="font-body-md text-body-md text-secondary-fixed opacity-90 max-w-xs">Drugi dom dla Twojego dziecka, gdzie nauka spotyka się z zabawą w bezpiecznej, ciepłej atmosferze.</p>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-md text-label-md text-tertiary-fixed uppercase tracking-wider">Na skróty</h4>
+<div class="flex flex-col gap-3">
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">O nas</a>
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">Oferta</a>
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">Placówki</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="font-label-md text-label-md text-tertiary-fixed uppercase tracking-wider">Dokumenty</h4>
+<div class="flex flex-col gap-3">
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">Polityka prywatności</a>
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">Statut</a>
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">RODO</a>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 py-6 text-center">
+<p class="font-body-md text-body-md text-secondary-fixed opacity-60">© 2024 Przedszkole Gwiazdeczka. Wszystkie prawa zastrzeżone.</p>
+</div>
+</footer>
+<script>
+        // Simple form interaction
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Wysyłanie...';
+            btn.classList.add('opacity-80');
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.innerText = 'Wysłano pomyślnie!';
+                btn.classList.remove('bg-primary-container');
+                btn.classList.add('bg-tertiary', 'text-white');
+                this.reset();
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.add('bg-primary-container');
+                    btn.classList.remove('bg-tertiary', 'text-white');
+                    btn.classList.remove('opacity-80');
+                    btn.disabled = false;
+                }, 3000);
+            }, 1500);
+        });
+
+        // Sticky header behavior
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const header = document.querySelector('header');
+            if (currentScroll > 50) {
+                header.classList.add('bg-white/95', 'backdrop-blur-md');
+            } else {
+                header.classList.remove('bg-white/95', 'backdrop-blur-md');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>

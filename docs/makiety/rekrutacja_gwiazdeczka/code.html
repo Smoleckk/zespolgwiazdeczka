@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rekrutacja - Przedszkole Gwiazdeczka</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config Execution -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#001c3b",
+                    "surface-container-highest": "#e8e2d6",
+                    "tertiary-fixed": "#70f8e8",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#ffb955",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#ffb955",
+                    "surface-container-high": "#eee7dc",
+                    "on-primary-fixed-variant": "#633f00",
+                    "on-secondary-fixed-variant": "#2d476d",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#006a62",
+                    "surface-bright": "#fff9ef",
+                    "on-tertiary-fixed": "#00201d",
+                    "secondary": "#465f86",
+                    "surface-dim": "#e0d9ce",
+                    "surface": "#fff9ef",
+                    "tertiary-container": "#38cabc",
+                    "outline": "#857462",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#4fdbcc",
+                    "on-surface-variant": "#524534",
+                    "error": "#ba1a1a",
+                    "surface-container": "#f4ede1",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#835500",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e8e2d6",
+                    "on-surface": "#1e1b14",
+                    "outline-variant": "#d7c3ae",
+                    "on-tertiary-container": "#00514a",
+                    "on-secondary-container": "#3f5980",
+                    "surface-container-low": "#faf3e7",
+                    "primary-fixed": "#ffddb4",
+                    "on-background": "#1e1b14",
+                    "on-tertiary-fixed-variant": "#005049",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#291800",
+                    "on-primary-container": "#644000",
+                    "inverse-surface": "#333028",
+                    "secondary-fixed": "#d5e3ff",
+                    "primary-container": "#f5a623",
+                    "primary": "#835500",
+                    "inverse-on-surface": "#f7f0e4",
+                    "secondary-fixed-dim": "#aec8f4",
+                    "secondary-container": "#b6d0fd",
+                    "background": "#fff9ef"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "80px",
+                    "max-width": "1200px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "component-gap": "16px"
+            },
+            "fontFamily": {
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"],
+                    "display": ["Nunito Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Nunito Sans"],
+                    "headline-lg": ["Nunito Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .soft-wave {
+        fill: #fff9ef; /* matches surface/background */
+      }
+      .active-accordion .chevron {
+        transform: rotate(180deg);
+      }
+      .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+      }
+      .active-accordion .accordion-content {
+        max-height: 200px;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 shadow-[0_4px_20px_rgba(0,0,0,0.05)] bg-background">
+<nav class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-4">
+<div class="font-headline-md text-headline-md text-primary tracking-tight">Gwiazdeczka</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">O nas</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Oferta</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Placówki</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1 transition-all" href="#">Rekrutacja</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Kontakt</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-bold hover:scale-105 transition-transform active:scale-95">Zapisz dziecko</button>
+</div>
+<button class="md:hidden material-symbols-outlined">menu</button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="bg-[#FFF8EC] py-section-padding relative overflow-hidden">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter relative z-10">
+<nav class="mb-6">
+<ul class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md">
+<li><a class="hover:text-primary" href="#">Strona główna</a></li>
+<li class="material-symbols-outlined text-[14px]">chevron_right</li>
+<li class="text-primary font-bold">Rekrutacja</li>
+</ul>
+</nav>
+<div class="max-w-2xl">
+<h1 class="font-display text-display text-on-surface mb-4 leading-tight">Zapisz dziecko do Gwiazdeczki</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">Rekrutacja trwa cały rok — zgłoś się, a oddzwonimy i wspólnie zaplanujemy ścieżkę edukacyjną Twojego malucha.</p>
+<div class="flex gap-4">
+<a class="bg-primary-container text-on-primary-container px-8 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform inline-flex items-center gap-2 shadow-lg shadow-primary-container/20" href="#enrollment-form">
+                            Wypełnij formularz
+                            <span class="material-symbols-outlined">arrow_downward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 bg-primary-fixed opacity-20 rounded-full blur-3xl"></div>
+<div class="absolute top-10 right-10 opacity-10">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</section>
+<!-- Wave Transition -->
+<div class="w-full overflow-hidden leading-[0] rotate-180 bg-background">
+<svg class="relative block w-[calc(100%+1.3px)] h-[60px] soft-wave" preserveaspectratio="none" viewbox="0 0 1200 120">
+<path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+</svg>
+</div>
+<!-- Process Section -->
+<section class="py-section-padding bg-background">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter text-center">
+<h2 class="font-headline-lg text-headline-lg mb-12 text-on-surface">Jak wygląda zapisanie dziecka?</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+<!-- Connector line -->
+<div class="hidden md:block absolute top-10 left-0 w-full h-[2px] bg-outline-variant z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center group">
+<div class="w-20 h-20 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center mb-4 shadow-xl shadow-primary-container/20 group-hover:scale-110 transition-transform">
+<span class="font-display text-3xl">1</span>
+</div>
+<p class="font-headline-md text-[18px] text-on-surface leading-tight px-4">Wyślij formularz lub zadzwoń</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center group">
+<div class="w-20 h-20 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center mb-4 shadow-xl shadow-secondary-container/20 group-hover:scale-110 transition-transform">
+<span class="font-display text-3xl">2</span>
+</div>
+<p class="font-headline-md text-[18px] text-on-surface leading-tight px-4">Umów wizytę w placówce</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center group">
+<div class="w-20 h-20 bg-tertiary-container text-on-tertiary-container rounded-full flex items-center justify-center mb-4 shadow-xl shadow-tertiary-container/20 group-hover:scale-110 transition-transform">
+<span class="font-display text-3xl">3</span>
+</div>
+<p class="font-headline-md text-[18px] text-on-surface leading-tight px-4">Podpisz umowę</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center group">
+<div class="w-20 h-20 bg-secondary-fixed text-on-secondary-fixed rounded-full flex items-center justify-center mb-4 shadow-xl shadow-secondary-fixed/20 group-hover:scale-110 transition-transform">
+<span class="font-display text-3xl">4</span>
+</div>
+<p class="font-headline-md text-[18px] text-on-surface leading-tight px-4">Adaptacja i pierwszy dzień</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Enrollment Grid -->
+<section class="py-section-padding bg-surface-container-low" id="enrollment-form">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Left Column (Form) -->
+<div class="lg:col-span-2">
+<div class="bg-white p-8 md:p-10 rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant/50">
+<h3 class="font-headline-lg text-headline-lg mb-8 text-on-surface">Formularz zgłoszeniowy</h3>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Imię i nazwisko rodzica</label>
+<input class="w-full px-4 py-3 rounded-lg border-2 border-outline-variant focus:border-secondary focus:ring-0 transition-colors" placeholder="np. Anna Kowalska" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Numer telefonu</label>
+<input class="w-full px-4 py-3 rounded-lg border-2 border-outline-variant focus:border-secondary focus:ring-0 transition-colors" placeholder="+48 000 000 000" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Adres e-mail</label>
+<input class="w-full px-4 py-3 rounded-lg border-2 border-outline-variant focus:border-secondary focus:ring-0 transition-colors" placeholder="email@przyklad.pl" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Wybierz placówkę</label>
+<select class="w-full px-4 py-3 rounded-lg border-2 border-outline-variant focus:border-secondary focus:ring-0 transition-colors bg-white">
+<option>Kraśnik</option>
+<option>Kraśnik Fabryczny</option>
+<option>Janów Lubelski</option>
+<option>Wierzbica</option>
+</select>
+</div>
+</div>
+<div class="space-y-4">
+<label class="font-label-md text-label-md text-on-surface-variant block">Rodzaj placówki</label>
+<div class="flex gap-6">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="type" type="radio"/>
+<span class="text-body-md text-on-surface">Żłobek</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary/20" name="type" type="radio"/>
+<span class="text-body-md text-on-surface">Przedszkole</span>
+</label>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Wiek dziecka</label>
+<input class="w-full px-4 py-3 rounded-lg border-2 border-outline-variant focus:border-secondary focus:ring-0 transition-colors" placeholder="np. 3 lata" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Wiadomość (opcjonalnie)</label>
+<textarea class="w-full px-4 py-3 rounded-lg border-2 border-outline-variant focus:border-secondary focus:ring-0 transition-colors" placeholder="Czy Twoje dziecko ma specjalne potrzeby lub diety?" rows="4"></textarea>
+</div>
+<div class="flex items-start gap-3">
+<input class="mt-1 w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary/20" type="checkbox"/>
+<p class="text-sm text-on-surface-variant leading-relaxed">Wyrażam zgodę na przetwarzanie moich danych osobowych w celu kontaktu w sprawie rekrutacji. <a class="text-primary hover:underline" href="#">Polityka prywatności</a>.</p>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container py-4 rounded-lg font-bold text-lg hover:shadow-lg transition-all active:scale-95" type="submit">Wyślij zgłoszenie</button>
+</form>
+</div>
+</div>
+<!-- Right Column (Sidebar) -->
+<div class="space-y-8">
+<!-- Contact Sidebar Box -->
+<div class="bg-secondary text-on-secondary p-8 rounded-xl shadow-lg">
+<h4 class="font-headline-md text-headline-md mb-6">Wolisz porozmawiać?</h4>
+<p class="mb-8 opacity-90 text-sm">Zadzwoń bezpośrednio do wybranej placówki — odpowiemy na wszystkie pytania od ręki.</p>
+<ul class="space-y-4">
+<li class="flex items-center justify-between p-3 rounded-lg bg-white/10 hover:bg-white/20 transition-colors cursor-pointer group">
+<div class="flex flex-col">
+<span class="font-bold">Kraśnik</span>
+<span class="text-sm opacity-80">+48 500 100 200</span>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">call</span>
+</li>
+<li class="flex items-center justify-between p-3 rounded-lg bg-white/10 hover:bg-white/20 transition-colors cursor-pointer group">
+<div class="flex flex-col">
+<span class="font-bold">Kraśnik Fabryczny</span>
+<span class="text-sm opacity-80">+48 500 100 300</span>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">call</span>
+</li>
+<li class="flex items-center justify-between p-3 rounded-lg bg-white/10 hover:bg-white/20 transition-colors cursor-pointer group">
+<div class="flex flex-col">
+<span class="font-bold">Janów Lubelski</span>
+<span class="text-sm opacity-80">+48 500 100 400</span>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">call</span>
+</li>
+<li class="flex items-center justify-between p-3 rounded-lg bg-white/10 hover:bg-white/20 transition-colors cursor-pointer group">
+<div class="flex flex-col">
+<span class="font-bold">Wierzbica</span>
+<span class="text-sm opacity-80">+48 500 100 500</span>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">call</span>
+</li>
+</ul>
+</div>
+<!-- FAQ Teaser -->
+<div class="bg-white p-6 rounded-xl border border-surface-variant/50">
+<div class="flex items-center gap-3 mb-4 text-primary">
+<span class="material-symbols-outlined">help</span>
+<h4 class="font-bold">Potrzebujesz pomocy?</h4>
+</div>
+<p class="text-on-surface-variant text-sm mb-4">Przygotowaliśmy listę najczęściej zadawanych pytań, aby ułatwić Ci proces decyzji.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-1 hover:gap-2 transition-all" href="#faq">
+                            Przejdź do FAQ
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Image with prompt -->
+<div class="rounded-xl overflow-hidden shadow-md">
+<img class="w-full h-48 object-cover" data-alt="A warm and inviting interior of a modern childcare facility, specifically a 'Gwiazdeczka' preschool setting. Soft, natural sunlight streams through large windows onto light wood floors and colorful activity stations. Children's crafts are visible on walls, and the atmosphere is cozy, clean, and professional with a palette of cream, soft teal, and amber accents. High-quality photography style with shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuwEZ5z9uHyKHBgRgn6-JW-wy6rYBQEmDYixxTAgg2QvnRe1MFdbmXZs2vKFvFQ_NQoWo1OacSk_hWpQWuMqtnSmOyEb8qJlozWfMeoOtqKhTVW90M2pGhNkwlqhakEO-PaMGtdlTjlLqzpR1Jf8TiVcbbArTe0-2rfKPjGr4VZkJ-Pko0rrDBS6Q0orGzKydrNWZ25VbcWFsViwNWI44v0sv2pud0CXitYZVww0sQlFLHxgqOcXnIyw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-section-padding bg-background" id="faq">
+<div class="max-w-[800px] mx-auto px-margin-mobile md:px-gutter">
+<h2 class="font-headline-lg text-headline-lg mb-12 text-center text-on-surface">Najczęstsze pytania</h2>
+<div class="space-y-4">
+<!-- FAQ 1 -->
+<div class="accordion-item border-2 border-surface-container rounded-xl overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left bg-white hover:bg-surface-container-low transition-colors group" onclick="toggleAccordion(this)">
+<span class="font-headline-md text-[18px] text-on-surface">Czy jest wpisowe?</span>
+<span class="material-symbols-outlined chevron transition-transform duration-300">expand_more</span>
+</button>
+<div class="accordion-content bg-white">
+<div class="p-5 pt-0 text-on-surface-variant text-body-md">
+                                Tak, jednorazowa opłata wpisowa pokrywa ubezpieczenie dziecka oraz pakiet powitalny. Szczegółowe informacje o aktualnych stawkach otrzymasz podczas wizyty w placówce.
+                            </div>
+</div>
+</div>
+<!-- FAQ 2 -->
+<div class="accordion-item border-2 border-surface-container rounded-xl overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left bg-white hover:bg-surface-container-low transition-colors group" onclick="toggleAccordion(this)">
+<span class="font-headline-md text-[18px] text-on-surface">Czy jest zniżka na rodzeństwo?</span>
+<span class="material-symbols-outlined chevron transition-transform duration-300">expand_more</span>
+</button>
+<div class="accordion-content bg-white">
+<div class="p-5 pt-0 text-on-surface-variant text-body-md">
+                                Oczywiście! Bardzo cenimy zaufanie całych rodzin. Oferujemy zniżkę 10% na czesne dla drugiego i każdego kolejnego dziecka uczęszczającego do naszych placówek.
+                            </div>
+</div>
+</div>
+<!-- FAQ 3 -->
+<div class="accordion-item border-2 border-surface-container rounded-xl overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left bg-white hover:bg-surface-container-low transition-colors group" onclick="toggleAccordion(this)">
+<span class="font-headline-md text-[18px] text-on-surface">Czy mogę zobaczyć placówkę przed zapisem?</span>
+<span class="material-symbols-outlined chevron transition-transform duration-300">expand_more</span>
+</button>
+<div class="accordion-content bg-white">
+<div class="p-5 pt-0 text-on-surface-variant text-body-md">
+                                Serdecznie zapraszamy na Dni Otwarte oraz indywidualne spotkania. Prosimy o wcześniejszy kontakt telefoniczny, abyśmy mogli poświęcić Państwu odpowiednią ilość czasu.
+                            </div>
+</div>
+</div>
+<!-- FAQ 4 -->
+<div class="accordion-item border-2 border-surface-container rounded-xl overflow-hidden">
+<button class="w-full flex items-center justify-between p-5 text-left bg-white hover:bg-surface-container-low transition-colors group" onclick="toggleAccordion(this)">
+<span class="font-headline-md text-[18px] text-on-surface">Jakie dokumenty są potrzebne?</span>
+<span class="material-symbols-outlined chevron transition-transform duration-300">expand_more</span>
+</button>
+<div class="accordion-content bg-white">
+<div class="p-5 pt-0 text-on-surface-variant text-body-md">
+                                Podstawowe dokumenty to dowód tożsamości rodzica, odpis aktu urodzenia dziecka oraz karta szczepień (do wglądu). Wszystkie niezbędne formularze otrzymasz na miejscu.
+                            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="bg-on-secondary-fixed py-16">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter text-center">
+<h2 class="font-headline-lg text-headline-lg text-white mb-6">Chcesz zapisać dziecko lub zobaczyć placówkę?</h2>
+<p class="text-white/80 mb-10 text-body-lg">Nasi koordynatorzy są do Twojej dyspozycji od poniedziałku do piątku.</p>
+<div class="flex flex-col md:flex-row justify-center items-center gap-6">
+<button class="bg-primary-container text-on-primary-container px-10 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform flex items-center gap-2">
+<span class="material-symbols-outlined">mail</span>
+                        Skontaktuj się z nami
+                    </button>
+<a class="text-white border-2 border-white/20 hover:bg-white/10 px-10 py-4 rounded-lg font-bold text-lg transition-colors flex items-center gap-2" href="tel:+48500100200">
+<span class="material-symbols-outlined">call</span>
+                        Zadzwoń teraz
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-secondary dark:bg-secondary-container">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-component-gap max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-section-padding">
+<div class="space-y-6">
+<div class="font-headline-md text-headline-md text-secondary-fixed dark:text-secondary-fixed">Gwiazdeczka</div>
+<p class="font-body-md text-body-md text-on-secondary opacity-80 leading-relaxed">Miejsce, gdzie dzieci rozwijają skrzydła pod okiem wykwalifikowanej kadry w atmosferze pełnej miłości i zrozumienia.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-secondary-fixed font-bold">Na skróty</h5>
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">Polityka prywatności</a>
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">Statut</a>
+<a class="font-body-md text-body-md text-secondary-fixed hover:text-tertiary-fixed hover:underline transition-all" href="#">RODO</a>
+</div>
+<div class="space-y-4">
+<h5 class="text-secondary-fixed font-bold">Lokalizacje</h5>
+<p class="text-secondary-fixed-dim text-sm">Kraśnik, Kraśnik Fabryczny, Janów Lubelski, Wierzbica</p>
+<div class="pt-4 flex gap-4">
+<button class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary-container hover:text-on-primary-container transition-all">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-6 border-t border-white/10">
+<p class="text-sm text-secondary-fixed-dim opacity-70">© 2024 Przedszkole Gwiazdeczka. Wszystkie prawa zastrzeżone.</p>
+</div>
+</footer>
+<script>
+        function toggleAccordion(button) {
+            const item = button.parentElement;
+            const isOpen = item.classList.contains('active-accordion');
+            
+            // Close all others
+            document.querySelectorAll('.accordion-item').forEach(el => {
+                el.classList.remove('active-accordion');
+            });
+            
+            if (!isOpen) {
+                item.classList.add('active-accordion');
+            }
+        }
+    </script>
+</body></html>

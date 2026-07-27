@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="pl"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Przedszkole Gwiazdeczka - Oferta</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#4fdbcc",
+                    "secondary-fixed-dim": "#aec8f4",
+                    "surface-tint": "#835500",
+                    "surface-container-highest": "#e8e2d6",
+                    "tertiary-fixed": "#70f8e8",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#00201d",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f7f0e4",
+                    "primary-container": "#f5a623",
+                    "on-primary-fixed": "#291800",
+                    "inverse-surface": "#333028",
+                    "surface-container": "#f4ede1",
+                    "secondary": "#465f86",
+                    "tertiary-container": "#38cabc",
+                    "on-tertiary-container": "#00514a",
+                    "outline-variant": "#d7c3ae",
+                    "surface-dim": "#e0d9ce",
+                    "outline": "#857462",
+                    "on-surface-variant": "#524534",
+                    "primary": "#835500",
+                    "on-primary-fixed-variant": "#633f00",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#d5e3ff",
+                    "primary-fixed-dim": "#ffb955",
+                    "inverse-primary": "#ffb955",
+                    "secondary-container": "#b6d0fd",
+                    "on-primary-container": "#644000",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#faf3e7",
+                    "surface-container-high": "#eee7dc",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1e1b14",
+                    "primary-fixed": "#ffddb4",
+                    "on-secondary-fixed": "#001c3b",
+                    "on-background": "#1e1b14",
+                    "background": "#fff9ef",
+                    "on-tertiary-fixed-variant": "#005049",
+                    "surface-variant": "#e8e2d6",
+                    "surface": "#fff9ef",
+                    "surface-bright": "#fff9ef",
+                    "tertiary": "#006a62",
+                    "on-secondary-fixed-variant": "#2d476d",
+                    "on-secondary-container": "#3f5980"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "component-gap": "16px",
+                    "margin-mobile": "16px",
+                    "section-padding": "80px",
+                    "max-width": "1200px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Nunito Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Nunito Sans"],
+                    "display": ["Nunito Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-wave {
+            shape-outside: ellipse(50% 100% at 50% 100%);
+            clip-path: ellipse(150% 100% at 50% 100%);
+        }
+        .wave-top {
+            mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23000' fill-opacity='1' d='M0,192L48,197.3C96,203,192,213,288,192C384,171,480,117,576,112C672,107,768,149,864,165.3C960,181,1056,171,1152,149.3C1248,128,1344,96,1392,80L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+            mask-repeat: no-repeat;
+            mask-position: bottom;
+            mask-size: cover;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Header (TopNavBar) -->
+<nav class="fixed top-0 w-full z-50 shadow-[0_4px_20px_rgba(0,0,0,0.05)] bg-background">
+<div class="flex justify-between items-center max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-4">
+<a class="font-headline-md text-headline-md text-primary hover:scale-105 transition-transform duration-200" href="#">Gwiazdeczka</a>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">O nas</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Oferta</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Placówki</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Rekrutacja</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Kontakt</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-lg font-label-md text-label-md hover:scale-105 active:scale-95 transition-all shadow-sm">Zapisz dziecko</button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden p-2 text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-24 overflow-x-hidden">
+<!-- Hero Section -->
+<section class="bg-background pb-section-padding pt-8">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter">
+<nav class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md mb-6 opacity-70">
+<a class="hover:text-primary" href="#">Strona główna</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary" href="#">Oferta</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-bold">Przedszkole</span>
+</nav>
+<div class="flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 space-y-6">
+<span class="inline-flex items-center gap-2 bg-tertiary-container text-on-tertiary-container px-4 py-1 rounded-full font-label-md text-label-md">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                            Nabór otwarty
+                        </span>
+<h1 class="font-display text-display text-primary leading-tight">Przedszkole Gwiazdeczka</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                            Dla dzieci w wieku 2,5–6 lat. Zapewniamy profesjonalną opiekę i edukację w godzinach 6:30–17:00, tworząc bezpieczną przestrzeń do odkrywania świata.
+                        </p>
+</div>
+<div class="flex-1 w-full relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 bg-primary-fixed opacity-20 rounded-full blur-2xl"></div>
+<div class="rounded-xl overflow-hidden shadow-xl aspect-[4/3] border-4 border-white">
+<img class="w-full h-full object-cover" data-alt="A warm and joyful scene of a modern, well-lit kindergarten classroom. Soft sunlight streams through large windows onto a clean, light wood floor where colorful educational toys are neatly organized. The walls are painted in a soft cream and teal palette with minimalist star motifs. The environment feels calm, nurturing, and professional, reflecting a high-end childcare institution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsnTMsYXK3dhA1bDprNx6QUw67y2jQMhMaQ2RQbNDah_v1qE233ZASQ4C0G-T6VOwvLZDENxB3kpoeYU-KqTmxEsooM_sAEz6_8XKW0EEIELxEUen0VIO8JSTUyykrzQNB5Gy0vXVCTteg49p-1-OULEDs0iA40dgGsDU8UPZ0FJXRziIGTHVIazWd8FB30q51QD_m8OwacJVG6IHDlsEuG8OYJWNVHv5mlsOvplz6lwhaNccBKl3ISw">
+</div>
+<div class="absolute -bottom-4 -right-4 w-32 h-32 bg-tertiary-fixed opacity-20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Wave Divider -->
+<div class="h-16 w-full bg-background relative z-10">
+<svg class="absolute bottom-0 w-full h-16 fill-surface-container" preserveAspectRatio="none" viewBox="0 0 1440 100">
+<path d="M0,50 C240,100 480,0 720,50 C960,100 1200,0 1440,50 L1440,100 L0,100 Z"></path>
+</svg>
+</div>
+<!-- Section: Co oferujemy -->
+<section class="bg-surface-container py-section-padding">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-4">Co oferujemy?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        Nasze przedszkole to nie tylko opieka, ale przede wszystkim wszechstronny rozwój Twojego dziecka poprzez zabawę i profesjonalne zajęcia dodatkowe.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Cards -->
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-tertiary/10 hover:shadow-lg transition-all group">
+<div class="w-14 h-14 bg-tertiary-container/20 rounded-lg flex items-center justify-center mb-6 text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">menu_book</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Podstawa programowa</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Realizujemy pełny program MEN w oparciu o nowoczesne metody pedagogiczne.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-tertiary/10 hover:shadow-lg transition-all group">
+<div class="w-14 h-14 bg-tertiary-container/20 rounded-lg flex items-center justify-center mb-6 text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">language</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Język angielski</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Codzienne obcowanie z językiem poprzez piosenki, gry i naturalne sytuacje.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-tertiary/10 hover:shadow-lg transition-all group">
+<div class="w-14 h-14 bg-tertiary-container/20 rounded-lg flex items-center justify-center mb-6 text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">music_note</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Rytmika</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Zajęcia muzyczno-ruchowe rozwijające poczucie rytmu i wrażliwość estetyczną.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-tertiary/10 hover:shadow-lg transition-all group">
+<div class="w-14 h-14 bg-tertiary-container/20 rounded-lg flex items-center justify-center mb-6 text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">palette</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Zajęcia plastyczne</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Kreatywne warsztaty z wykorzystaniem różnorodnych technik i materiałów.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-tertiary/10 hover:shadow-lg transition-all group">
+<div class="w-14 h-14 bg-tertiary-container/20 rounded-lg flex items-center justify-center mb-6 text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">fitness_center</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Gimnastyka</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Zabawy korygujące i ogólnorozwojowe dbające o sprawność fizyczną.</p>
+</div>
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-tertiary/10 hover:shadow-lg transition-all group">
+<div class="w-14 h-14 bg-tertiary-container/20 rounded-lg flex items-center justify-center mb-6 text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">Opieka logopedy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Przesiewowe badania i indywidualne wsparcie rozwoju mowy dziecka.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Wave Divider Reverse -->
+<div class="h-16 w-full bg-white relative">
+<svg class="absolute top-0 w-full h-16 fill-surface-container rotate-180" preserveAspectRatio="none" viewBox="0 0 1440 100">
+<path d="M0,50 C240,100 480,0 720,50 C960,100 1200,0 1440,50 L1440,100 L0,100 Z"></path>
+</svg>
+</div>
+<!-- Section: Plan dnia -->
+<section class="bg-white py-section-padding">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter">
+<div class="flex flex-col md:flex-row gap-16">
+<div class="flex-1">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-8">Plan dnia</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-12">
+                            Harmonogram dnia w Gwiazdeczce jest tak skonstruowany, aby zapewnić dzieciom balans między aktywną nauką, zabawą a niezbędnym odpoczynkiem.
+                        </p>
+<div class="rounded-xl overflow-hidden">
+<img class="w-full h-64 object-cover" data-alt="A candid photo of young children sitting in a circle on a soft pastel rug during a storytime session. A friendly teacher is showing a colorful picture book. The lighting is warm and natural, creating an inviting atmosphere that emphasizes community, learning, and the daily rhythm of a high-quality nursery school." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxa3obK62GcUfyaokEach0LHz7fzpuK4VmqrzK1UpGzqeaV5gi-BGn3PBCzKTplX1GhvSAj1PmwkFljvRG1pkB6LfeGmEZVzHJ7jCgQ-tesg3Tv4a3SKa7DTtKqbcGjLwtTHeZboBUeOaRDk-KVQk2OEisxZMcyc0UiJtDhcqjaI9hVNzh-r-rO9fT813032fwzvY4WRwCsySKA5s4p6M-Mn0S_p_3Lo1qFOCNX6CkCiEIiTstiVQDDQ">
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="absolute left-[23px] top-4 bottom-4 w-1 bg-primary-fixed/30 rounded-full"></div>
+<div class="space-y-10 relative">
+<!-- Timeline Items -->
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">sunny</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">6:30 – 8:30</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Przyjście dzieci i zabawa</h4>
+</div>
+</div>
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">restaurant</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">8:30</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Śniadanie</h4>
+</div>
+</div>
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">school</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">9:00</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Zajęcia edukacyjne</h4>
+</div>
+</div>
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">park</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">10:30</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Spacer i zabawa na dworze</h4>
+</div>
+</div>
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">dinner_dining</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">12:00</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Obiad</h4>
+</div>
+</div>
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">bedtime</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">13:00</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Odpoczynek / Bajkoterapia</h4>
+</div>
+</div>
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">toys</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">14:30</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Zabawa swobodna i zajęcia dodatkowe</h4>
+</div>
+</div>
+<div class="flex gap-6 items-start relative">
+<div class="z-10 w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0 shadow-sm border-4 border-white">
+<span class="material-symbols-outlined text-xl">handshake</span>
+</div>
+<div>
+<span class="font-label-md text-label-md text-primary bg-primary-fixed/20 px-3 py-0.5 rounded-full">16:00 – 17:00</span>
+<h4 class="font-headline-md text-[18px] text-secondary mt-1">Odbiór dzieci</h4>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Cennik -->
+<section class="bg-background py-section-padding">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter text-center">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-12">Cennik</h2>
+<div class="max-w-2xl mx-auto bg-white rounded-xl shadow-[0_10px_40px_rgba(31,58,95,0.08)] overflow-hidden border border-secondary/5 relative">
+<div class="absolute top-0 right-0 p-4">
+<span class="material-symbols-outlined text-primary-fixed text-4xl opacity-50">star</span>
+</div>
+<div class="bg-secondary p-8 text-on-secondary">
+<h3 class="font-headline-md text-headline-md mb-2">Przedszkole Gwiazdeczka</h3>
+<p class="font-body-md text-body-md opacity-90">Opłaty obowiązujące w roku szkolnym 2024/2025</p>
+</div>
+<div class="p-8 md:p-12 space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col items-center">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Czesne</span>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-bold text-primary">850</span>
+<span class="text-secondary font-bold">zł/mies.</span>
+</div>
+</div>
+<div class="flex flex-col items-center border-y md:border-y-0 md:border-x border-outline-variant/30 py-6 md:py-0">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Wpisowe</span>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-bold text-primary">200</span>
+<span class="text-secondary font-bold">zł</span>
+</div>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Wyżywienie</span>
+<div class="flex items-baseline gap-1">
+<span class="text-4xl font-bold text-primary">15</span>
+<span class="text-secondary font-bold">zł/dzień</span>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/20 flex flex-col items-center gap-3">
+<div class="inline-flex items-center gap-2 bg-tertiary-container text-on-tertiary-container px-4 py-2 rounded-full font-bold">
+<span class="material-symbols-outlined">redeem</span>
+                                Zniżka 10% na rodzeństwo
+                            </div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+                                * Opłata wpisowa jest jednorazowa i bezzwrotna.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: FAQ (Accordion) -->
+<section class="bg-white py-section-padding">
+<div class="max-w-[800px] mx-auto px-margin-mobile md:px-gutter">
+<h2 class="font-headline-lg text-headline-lg text-secondary mb-12 text-center">Często zadawane pytania</h2>
+<div class="space-y-4">
+<!-- Item 1 (Expanded) -->
+<div class="border border-outline-variant/30 rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.arrow').classList.toggle('rotate-180')">
+<span class="font-headline-md text-[18px] text-secondary">Jak wygląda adaptacja dziecka?</span>
+<span class="material-symbols-outlined arrow transition-transform duration-300">expand_more</span>
+</button>
+<div class="p-6 pt-0 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/10">
+                            Adaptacja trwa zazwyczaj 1-2 tygodnie. W pierwszych dniach zapraszamy rodziców do wspólnej zabawy, stopniowo wydłużając czas samodzielnego pobytu dziecka w grupie. Każdy maluch ma swojego dedykowanego opiekuna-ciocię, która dba o jego poczucie bezpieczeństwa.
+                        </div>
+</div>
+<!-- Item 2 -->
+<div class="border border-outline-variant/30 rounded-xl overflow-hidden bg-surface-container-lowest">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.arrow').classList.toggle('rotate-180')">
+<span class="font-headline-md text-[18px] text-secondary">Co zabrać do wyprawki?</span>
+<span class="material-symbols-outlined arrow transition-transform duration-300">expand_more</span>
+</button>
+<div class="p-6 pt-0 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/10 hidden">
+                            Podstawowa wyprawka to: kapcie z antypoślizgową podeszwą, zapasowy komplet ubranek, szczoteczka i pasta do zębów, mały kocyk oraz poduszka do leżakowania (dla młodszych dzieci).
+                        </div>
+</div>
+<!-- Item 3 -->
+<div class="border border-outline-variant/30 rounded-xl overflow-hidden bg-surface-container-lowest">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.arrow').classList.toggle('rotate-180')">
+<span class="font-headline-md text-[18px] text-secondary">Czy prowadzicie zajęcia w wakacje?</span>
+<span class="material-symbols-outlined arrow transition-transform duration-300">expand_more</span>
+</button>
+<div class="p-6 pt-0 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/10 hidden">
+                            Tak, przedszkole funkcjonuje przez cały rok z wyłączeniem dni ustawowo wolnych oraz krótkiej przerwy technicznej (zwykle ostatnie 2 tygodnie sierpnia). W lipcu i sierpniu realizujemy program "Lato z Gwiazdeczką".
+                        </div>
+</div>
+<!-- Item 4 -->
+<div class="border border-outline-variant/30 rounded-xl overflow-hidden bg-surface-container-lowest">
+<button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface-container-low transition-colors" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.arrow').classList.toggle('rotate-180')">
+<span class="font-headline-md text-[18px] text-secondary">Jakie są godziny posiłków?</span>
+<span class="material-symbols-outlined arrow transition-transform duration-300">expand_more</span>
+</button>
+<div class="p-6 pt-0 font-body-md text-body-md text-on-surface-variant border-t border-outline-variant/10 hidden">
+                            Śniadanie podajemy o 8:30, II śniadanie (owoce) o 10:30, obiad (zupa + drugie danie) o 12:00, a podwieczorek o 14:30. Zapewniamy stały dostęp do wody pitnej przez cały dzień.
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="bg-secondary py-16">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter flex flex-col md:flex-row items-center justify-between gap-10">
+<div class="text-on-secondary text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg mb-2">Masz pytania? Chcesz nas odwiedzić?</h2>
+<p class="font-body-lg text-body-lg opacity-90">Umów się na spotkanie i zobacz jak pracujemy.</p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-6">
+<div class="flex items-center gap-3 text-on-secondary">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="font-label-md text-[12px] opacity-70 uppercase">Zadzwoń do nas</p>
+<p class="font-headline-md text-[20px] font-bold">+48 123 456 789</p>
+</div>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-lg font-bold text-body-md hover:scale-105 active:scale-95 transition-all shadow-lg">Skontaktuj się z nami</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-secondary dark:bg-secondary-container w-full rounded-t-xl mt-[-20px] relative z-20">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-component-gap max-w-[1200px] mx-auto px-margin-mobile md:px-gutter py-section-padding">
+<!-- Col 1 -->
+<div class="space-y-4">
+<h3 class="font-headline-md text-headline-md text-secondary-fixed">Gwiazdeczka</h3>
+<p class="font-body-md text-body-md text-secondary-fixed-dim max-w-xs">Twoje dziecko zasługuje na radosne i bezpieczne dzieciństwo pełne gwiazdorskich odkryć.</p>
+</div>
+<!-- Col 2 -->
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md text-secondary-fixed uppercase tracking-widest">Informacje</h4>
+<ul class="space-y-2">
+<li><a class="font-body-md text-body-md text-secondary-fixed-dim hover:text-tertiary-fixed hover:underline transition-all" href="#">Polityka prywatności</a></li>
+<li><a class="font-body-md text-body-md text-secondary-fixed-dim hover:text-tertiary-fixed hover:underline transition-all" href="#">Statut</a></li>
+<li><a class="font-body-md text-body-md text-secondary-fixed-dim hover:text-tertiary-fixed hover:underline transition-all" href="#">RODO</a></li>
+</ul>
+</div>
+<!-- Col 3 -->
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md text-secondary-fixed uppercase tracking-widest">Kontakt</h4>
+<p class="font-body-md text-body-md text-secondary-fixed-dim">
+                    ul. Gwiezdna 12<br>
+                    00-001 Warszawa<br>
+                    kontakt@przedszkole-gwiazdeczka.pl
+                </p>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-gutter pb-8 pt-4 border-t border-white/10">
+<p class="font-body-md text-[14px] text-secondary-fixed-dim/60 text-center">© 2024 Przedszkole Gwiazdeczka. Wszystkie prawa zastrzeżone.</p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for active nav based on scroll or just hover
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.forEach(l => l.classList.remove('text-primary', 'font-bold', 'border-b-2', 'border-primary', 'pb-1'));
+                link.classList.add('text-primary', 'font-bold', 'border-b-2', 'border-primary', 'pb-1');
+            });
+        });
+    </script>
+</body></html>

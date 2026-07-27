@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Galeria - Gwiazdeczka</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#4fdbcc",
+                    "on-primary-container": "#644000",
+                    "inverse-on-surface": "#f7f0e4",
+                    "primary-fixed-dim": "#ffb955",
+                    "on-error-container": "#93000a",
+                    "surface": "#fff9ef",
+                    "outline-variant": "#d7c3ae",
+                    "surface-tint": "#835500",
+                    "surface-dim": "#e0d9ce",
+                    "surface-bright": "#fff9ef",
+                    "surface-container-high": "#eee7dc",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#633f00",
+                    "secondary": "#465f86",
+                    "on-surface": "#1e1b14",
+                    "on-secondary-fixed": "#001c3b",
+                    "tertiary": "#006a62",
+                    "on-error": "#ffffff",
+                    "primary": "#835500",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e8e2d6",
+                    "on-tertiary-container": "#00514a",
+                    "surface-container": "#f4ede1",
+                    "on-background": "#1e1b14",
+                    "inverse-surface": "#333028",
+                    "surface-variant": "#e8e2d6",
+                    "on-surface-variant": "#524534",
+                    "tertiary-container": "#38cabc",
+                    "secondary-fixed": "#d5e3ff",
+                    "on-secondary-container": "#3f5980",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#faf3e7",
+                    "on-tertiary-fixed-variant": "#005049",
+                    "secondary-container": "#b6d0fd",
+                    "primary-fixed": "#ffddb4",
+                    "on-primary-fixed": "#291800",
+                    "on-tertiary-fixed": "#00201d",
+                    "inverse-primary": "#ffb955",
+                    "tertiary-fixed": "#70f8e8",
+                    "primary-container": "#f5a623",
+                    "on-tertiary": "#ffffff",
+                    "background": "#fff9ef",
+                    "secondary-fixed-dim": "#aec8f4",
+                    "outline": "#857462",
+                    "on-secondary-fixed-variant": "#2d476d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "component-gap": "16px",
+                    "max-width": "1200px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "section-padding": "80px"
+            },
+            "fontFamily": {
+                    "display": ["Nunito Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Nunito Sans"],
+                    "headline-md": ["Nunito Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Nunito Sans"],
+                    "body-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-grid {
+            columns: 1;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid {
+                columns: 2;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                columns: 3;
+            }
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+        .soft-wave {
+            mask-image: url("data:image/svg+xml,%3Csvg width='1200' height='40' viewBox='0 0 1200 40' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 40C300 40 300 0 600 0C900 0 900 40 1200 40V0H0V40Z' fill='black'/%3E%3C/svg%3E");
+            mask-size: 100% 40px;
+            mask-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Header (TopNavBar) -->
+<header class="bg-background dark:bg-background shadow-[0_4px_20px_rgba(31,58,95,0.05)] sticky top-0 z-50">
+<nav class="flex justify-between items-center w-full px-section-padding py-4 max-w-max-width mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">
+                Gwiazdeczka
+            </div>
+<div class="hidden md:flex space-x-8">
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="#">Our Vision</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="#">Curriculum</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="#">Locations</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="#">Admissions</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200 font-body-md text-body-md" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-lg font-bold hover:scale-95 transition-transform duration-200">
+                Enroll Now
+            </button>
+</nav>
+</header>
+<main>
+<!-- Breadcrumbs & Hero Section -->
+<section class="pt-12 pb-12 px-section-padding max-w-max-width mx-auto">
+<nav class="flex items-center space-x-2 text-on-surface-variant opacity-70 mb-6 font-label-md text-label-md">
+<a class="hover:text-primary transition-colors" href="#">Strona główna</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-bold">Galeria</span>
+</nav>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="max-w-2xl">
+<h1 class="font-display text-display text-primary mb-4">Galeria</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Zobacz nasze sale, place zabaw i codzienne życie Gwiazdeczki. Zapraszamy do wirtualnego spaceru po naszych placówkach.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Filters Section -->
+<section class="pb-8 px-section-padding max-w-max-width mx-auto">
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full font-label-md text-label-md bg-primary-container text-on-primary-container font-bold shadow-sm transition-all border-2 border-transparent">
+                    Wszystkie
+                </button>
+<button class="px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-medium transition-all border-2 border-transparent">
+                    Kraśnik
+                </button>
+<button class="px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-medium transition-all border-2 border-transparent">
+                    Kraśnik Fabryczny
+                </button>
+<button class="px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-medium transition-all border-2 border-transparent">
+                    Janów Lubelski
+                </button>
+<button class="px-6 py-2 rounded-full font-label-md text-label-md bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-medium transition-all border-2 border-transparent">
+                    Wierzbica
+                </button>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section class="pb-20 px-section-padding max-w-max-width mx-auto">
+<div class="masonry-grid gap-6">
+<!-- Item 1 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-80 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A bright, sun-drenched Montessori-style kindergarten classroom in Gwiazdeczka. The room features high-quality natural wood furniture, soft cream-colored walls, and organized shelves with educational toys. Large windows let in soft morning light, creating a warm and welcoming atmosphere. The visual style is clean, modern, and minimalist with playful golden accents consistent with the brand's celestial theme." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpo72PjQGygvf6GhdZkGlZ6ifrpPkaOjow4xDz6lG--ucaGTlVHoztEiB5vQZyM1sNPX5fQgOzNrUd-HhUo3YItDC-5sqLwkvGhh9iHqmhBZoh_svl0cEBxwT8EWKWmTNjh114gz1NZTJSQRZrztzHDrLk4-YynIUD8y-S1wtTQiz9gIL32yiVwPo5fYXgHdRGUZahZN66UOMa74X2b7wYsgoc1DQiXxtQk0bWqFZxQJBdZPgZgAn7cA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Sala sensoryczna</p>
+<p class="text-sm opacity-90 font-label-md">Kraśnik Fabryczny</p>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-96 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A joyful playground scene at Gwiazdeczka nursery with safe, modern climbing structures in primary amber and teal colors. Soft rubberized flooring in earthy tones ensures safety. The background shows lush green trees and a clear blue sky. The lighting is golden hour, casting soft long shadows and highlighting the textures of the playground equipment. Professional architectural photography style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuADu707ZK2B4JmWrMu41LMIB-1TbVnBphkJjpFH_yFHAEpjcAZbZby5YTFbqITfXKN6LWI5IOocEocC6j7aUdhSy2sq6O1urGzwdU1PsQmiAT5JMzB5TPdT-IqX36neE3kwZQlUKq_ZNF2rxHAap2pEn_n8C0vF2IMzptSlOwNTexY9gfuClL5iqd7_Hj_pnOTLQftX6lo-LKPtBvEn3Iec1PRmqq4Qc_AkwFcZPbh5aCcN5b986VifkA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Plac zabaw "Pod Gwiazdami"</p>
+<p class="text-sm opacity-90 font-label-md">Janów Lubelski</p>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="An artistic close-up of a child's hands playing with wooden educational blocks in a brightly lit nursery room. The blocks are painted in soft teal and warm amber tones. The background is a soft-focus playroom with neutral cream walls. The image evokes a sense of discovery, learning, and calm professionalism. Minimalist and high-end aesthetic with warm color grading." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAR8yebBauPrRmqO2xv6Mc7Vk6kkfWJvVWgJv2WYRTphb1hP5dTdz4Ij4fnLtSXMXhNJlYLa6qaeG3IGhjayHLFg7VAeQ3GBFYFYr8-yuRw0nnBr6Z1e0xtswx9nzf7utva15JQZ40EJvGYeGl8XHQ3yc2W0hbATR6hKD-RlpV7f_3MaPgwh28mZMWiTYcfvxLQHdd-vGNH4J9k_yfEhmDmuyB_RsQmDDAFLRNruYdvfertdzh99NYJRg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Zajęcia kreatywne</p>
+<p class="text-sm opacity-90 font-label-md">Wszystkie placówki</p>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-72 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A modern, spacious dining area for children at Gwiazdeczka. Small, ergonomic tables and chairs in light wood are neatly arranged. The walls are decorated with subtle star motifs in golden-yellow. Large glass doors lead to a garden. The setting is impeccably clean, bright, and organized, reflecting a high-quality educational environment for young children. Soft, diffused indoor lighting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDyfmyEaQrXKTEUYkB1KAkKLSYgXyrTn_otizbwk3yacbc0rZ1pZmWIpQi9CBTUuII0jPLzKtH6gfhgh5xAMlO7OHKVuwE1EtAdSsa_CKOTUR1zvF9nRidNh-0gvDizLvdTW2eyBpexhVZCndrKfBgysfXkQ1R6CAX4k-NKp166_O-YFVDin4z2jeQAbTKQF3fFjbue-_mgjSxg9e_2SAfkfnRmooCkCAK-E9PYU351nqu0XIYgUoBeeg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Jadalnia</p>
+<p class="text-sm opacity-90 font-label-md">Wierzbica</p>
+</div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-96 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A cozy nap-time area in a modern nursery. Soft, high-quality mattresses with star-patterned bedding are neatly laid out on a clean light-wood floor. The lighting is dimmed and warm, creating a peaceful atmosphere. One wall features a beautiful, subtle hand-painted mural of a night sky with golden stars. High-end interior design for children's spaces. Serene and quiet mood." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtg0ic_2bEavSZQtUt74Wnl76lQnkymx55DPanNcHTBeBo3rpWL477e8hEwEkb7RdMAKuQYI1c7TnphjkkMuLEOjR6eZpFqQIEPfAsHVKmgHqdckg12HIrl5Sxb8vLC_2jH-GXkRKnK93fHAe8wkwYxvOD6uI9z9iZJMpC4IYusa81IhmHQDQrb5L-sAk4_1SWqM4U-6ee6WxrPAb_psBNPwCF7vhQFkFbD3lC9CMyIJaEab5zi_Vv8w')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Strefa odpoczynku</p>
+<p class="text-sm opacity-90 font-label-md">Kraśnik</p>
+</div>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-80 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A wide exterior shot of the modern Gwiazdeczka kindergarten building. The architecture is contemporary with large windows and a combination of white walls and light wood accents. A colorful, safe playground is visible in the foreground. The landscaping is manicured with small trees and flower beds. Bright daylight photography, professional and inviting appearance under a clear sky." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFEZ_JUDw5ECj2GBzNwhhEt2F3HcrP432F7M3IjUdEBrm3eRiZajzpzW_0VxlKIBkmUAIPyoeajeWyUqU1dNPdnonGQMoTnNxhKBCZ9cPIIDC9nRPtOIXDQygiJneKSivZP_y-nHn6_9q8NJH23Cps7YJttYlara4nfVT_4IC1SPx0U6jx95gCckl9CQoyt5Bc7Y2VDutFw4x9ItQYqyrD03QGeeOYdgl6HI7-Xt9rGbRFm62NO4FUog')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Budynek główny</p>
+<p class="text-sm opacity-90 font-label-md">Kraśnik Fabryczny</p>
+</div>
+</div>
+</div>
+<!-- Item 7 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-64 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="An indoor gym for children with soft wall mats, a colorful ball pit, and low climbing walls. Everything is designed with rounded corners and safety in mind. The color palette uses the brand's teal and navy accents on a neutral cream background. Bright, even lighting makes the space look energetic and fun for physical activities. Professional real estate style photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYnpzHaZftonN-y7xvLppVgwkBtB3degIjjD2nFAhT6xpFIFmDtw2O9O7JBapAxAegtnZl5ES6ZFza0Llt2WFmx6l2SA46hpcsum9Jj_eMmBSU14U6hax56xZXdAXhNSqgC5iPBknzoDYXPqPJkmBfZPduzBGr9FRtg1Cukuy75dDe7PFeF9-l46JjxqzJu3rmhL2XhemytZPFkLRa7ICqTad1WpR5gIKBmaNgvHCDEw42FQacLSYoHA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Sala gimnastyczna</p>
+<p class="text-sm opacity-90 font-label-md">Janów Lubelski</p>
+</div>
+</div>
+</div>
+<!-- Item 8 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-80 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A close-up of a child's painting on an easel. Bright splashes of watercolor in shades of amber and teal. In the blurred background, a teacher is interacting with other children in a sun-lit classroom. The image captures the essence of creativity and professional care. High-key lighting, soft textures, and vibrant but controlled colors. Modern documentary style photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDH2Z1_vgBEtGJXcRJeGQnUIGYjI-lTW4xhU0gg1fROCw8wlzMCybFw1YFQM6_9ipgvIr_eUz-qIcfrU_77A_ncEowd9E1v_jQaqhXjgUOhvOflXOMqJxxboppsmfHCGBWPYUt8_R5zjlZgwM_GDkMNyBqNz-WbJ3xQpZydedCbeB-SruTnJEakGUusoaAy6T0RviA-3P5UCEhtKOH1kuVQfN4glXdga_At7wajyo9O-15jM9oDnhFfHg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Mały Artysta</p>
+<p class="text-sm opacity-90 font-label-md">Wszystkie placówki</p>
+</div>
+</div>
+</div>
+<!-- Item 9 -->
+<div class="masonry-item group relative overflow-hidden rounded-xl cursor-pointer shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-outline-variant/30">
+<div class="w-full h-72 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A modern library corner in a kindergarten with low, accessible bookshelves filled with colorful children's books. A soft, plush navy rug is on the floor with oversized amber floor cushions for comfortable reading. The lighting is soft and focused on the reading area. The walls are cream with decorative wooden shelves. A calm, inviting space designed for literacy and quiet time." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA9WiAzqohZQw1WBT6ZL48TZ3IwsTh6DeujTfdo8isAnMnshrKk2ZWJFbR43lMZlC4DenHDF-mreG8Je8vdLwogWpbEtXRx4RK-grs9TNhz5VR9hGvLDsQ2eotmQjCb05PJCFZjifEJCP1riyGMKQkx7IPrbye00APxHhkQXulBUSCViyq2MVfM4dicdVepb9cYDKjtZ3nxuOT4v8BB1kSOvysEm6PhV_4dsC5BnF6qCiYl0lqbZFQoRg')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+<div class="text-white">
+<p class="font-bold font-headline-md text-headline-md mb-1">Kącik czytelniczy</p>
+<p class="text-sm opacity-90 font-label-md">Wierzbica</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More Button -->
+<div class="mt-12 flex justify-center">
+<button class="px-10 py-3 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all duration-300 flex items-center gap-2 group">
+                    Pokaż więcej
+                    <span class="material-symbols-outlined group-hover:rotate-180 transition-transform duration-300">expand_more</span>
+</button>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="bg-secondary text-on-secondary py-16 px-section-padding">
+<div class="max-w-max-width mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="max-w-xl text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg mb-2">Chcesz zapisać dziecko lub zobaczyć placówkę?</h2>
+<p class="font-body-lg text-body-lg opacity-90">Umów się na spotkanie i poznaj naszą kadrę oraz standardy opieki.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-lg font-bold hover:scale-105 transition-transform shadow-lg">
+                        Skontaktuj się z nami
+                    </button>
+<button class="bg-transparent border-2 border-white/40 hover:border-white text-white px-8 py-4 rounded-lg font-bold hover:bg-white/10 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">call</span>
+                        Zadzwoń teraz
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-on-background">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-section-padding py-section-padding max-w-max-width mx-auto">
+<div class="flex flex-col gap-4">
+<div class="font-headline-md text-headline-md font-extrabold text-primary-fixed">Gwiazdeczka</div>
+<p class="text-inverse-on-surface opacity-80 font-body-md text-body-md leading-relaxed">
+                    Miejsce, gdzie Twoje dziecko rozwija swoje skrzydła pod okiem profesjonalistów w ciepłej, rodzinnej atmosferze.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-primary-fixed font-bold">Quick Links</h4>
+<div class="flex flex-col gap-2">
+<a class="text-inverse-on-surface opacity-80 hover:text-tertiary-fixed transition-opacity" href="#">Privacy Policy</a>
+<a class="text-inverse-on-surface opacity-80 hover:text-tertiary-fixed transition-opacity" href="#">Terms of Service</a>
+<a class="text-inverse-on-surface opacity-80 hover:text-tertiary-fixed transition-opacity" href="#">Career</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-primary-fixed font-bold">Help</h4>
+<div class="flex flex-col gap-2">
+<a class="text-inverse-on-surface opacity-80 hover:text-tertiary-fixed transition-opacity" href="#">FAQ</a>
+<a class="text-inverse-on-surface opacity-80 hover:text-tertiary-fixed transition-opacity" href="#">Location Map</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-primary-fixed font-bold">Follow Us</h4>
+<div class="flex flex-col gap-2">
+<a class="text-inverse-on-surface opacity-80 hover:text-tertiary-fixed transition-opacity" href="#">Instagram</a>
+<a class="text-inverse-on-surface opacity-80 hover:text-tertiary-fixed transition-opacity" href="#">Facebook</a>
+</div>
+</div>
+</div>
+<div class="max-w-max-width mx-auto px-section-padding pb-8">
+<div class="h-px bg-white/10 mb-8"></div>
+<p class="text-inverse-on-surface opacity-60 text-sm text-center">
+                © 2024 Gwiazdeczka Kindergarten &amp; Nursery. All rights reserved.
+            </p>
+</div>
+</footer>
+<!-- Interactive Micro-interactions Script -->
+<script>
+        // Simple filter active state toggle
+        const filterButtons = document.querySelectorAll('.flex.flex-wrap button');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-sm');
+                    b.classList.add('bg-surface-container', 'text-on-surface-variant', 'font-medium');
+                });
+                btn.classList.add('bg-primary-container', 'text-on-primary-container', 'font-bold', 'shadow-sm');
+                btn.classList.remove('bg-surface-container', 'text-on-surface-variant', 'font-medium');
+            });
+        });
+
+        // Sticky Header Transparency Shift
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>

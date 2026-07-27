@@ -1,0 +1,5816 @@
+[
+  {
+    "klucz": "dane.DO_UZUPELNIENIA",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "DO_UZUPELNIENIA",
+    "etykieta": "Stała techniczna (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "[DO UZUPEŁNIENIA]"
+  },
+  {
+    "klucz": "dane.administratorDanych.dane",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "administratorDanych",
+    "etykieta": "dane",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
+    "wartosc": "[DO UZUPEŁNIENIA]"
+  },
+  {
+    "klucz": "dane.administratorDanych.iod",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "administratorDanych",
+    "etykieta": "iod",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
+    "wartosc": "[DO UZUPEŁNIENIA]"
+  },
+  {
+    "klucz": "dane.administratorDanych.okresPrzechowywania",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "administratorDanych",
+    "etykieta": "okresPrzechowywania",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
+    "wartosc": "[DO UZUPEŁNIENIA]"
+  },
+  {
+    "klucz": "dane.administratorDanych.cookies",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "administratorDanych",
+    "etykieta": "cookies",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
+    "wartosc": "[DO UZUPEŁNIENIA]"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.kartaPodtytul",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "kartaPodtytul",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Opłaty obowiązujące w roku szkolnym 2025/2026"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.0.etykieta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Etykieta (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czesne"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.0.kwota",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Kwota (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "850"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.0.jednostka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Jednostka (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zł/mies."
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.1.etykieta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Etykieta (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wpisowe"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.1.kwota",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Kwota (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "200"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.1.jednostka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Jednostka (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zł"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.2.etykieta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Etykieta (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyżywienie"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.2.kwota",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Kwota (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "15"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.pozycje.2.jednostka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Jednostka (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zł/dzień"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.znizka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Zniżka",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zniżka 10% na rodzeństwo"
+  },
+  {
+    "klucz": "dane.cennikPrzedszkole.uwaga",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikPrzedszkole",
+    "etykieta": "Uwaga",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wpisowe jest opłatą jednorazową i bezzwrotną."
+  },
+  {
+    "klucz": "dane.cennikZlobek.kartaPodtytul",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "kartaPodtytul",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Opłaty obowiązujące w roku 2025/2026"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.0.etykieta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Etykieta (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czesne"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.0.kwota",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Kwota (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "900"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.0.jednostka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Jednostka (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zł/mies."
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.1.etykieta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Etykieta (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wpisowe"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.1.kwota",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Kwota (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "300"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.1.jednostka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Jednostka (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zł"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.2.etykieta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Etykieta (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyżywienie"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.2.kwota",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Kwota (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "14"
+  },
+  {
+    "klucz": "dane.cennikZlobek.pozycje.2.jednostka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Jednostka (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zł/dzień"
+  },
+  {
+    "klucz": "dane.cennikZlobek.uwaga",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "cennikZlobek",
+    "etykieta": "Uwaga",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wpisowe jest opłatą jednorazową i bezzwrotną. Stawki są takie same we wszystkich placówkach ze żłobkiem."
+  },
+  {
+    "klucz": "dane.daneFirmy.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "daneFirmy",
+    "etykieta": "Nazwa",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Przedszkole i Żłobek Gwiazdeczka"
+  },
+  {
+    "klucz": "dane.daneFirmy.nip",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "daneFirmy",
+    "etykieta": "NIP",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "1234567890"
+  },
+  {
+    "klucz": "dane.daneFirmy.adresSiedziby.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "daneFirmy",
+    "etykieta": "adresSiedziby #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "ul. Gwiezdna 12"
+  },
+  {
+    "klucz": "dane.daneFirmy.adresSiedziby.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "daneFirmy",
+    "etykieta": "adresSiedziby #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "23-200 Kraśnik"
+  },
+  {
+    "klucz": "dane.dofinansowania.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "dofinansowania",
+    "etykieta": "Opis",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Czesne w żłobku możesz obniżyć, korzystając z rządowych programów wsparcia rodziców."
+  },
+  {
+    "klucz": "dane.dofinansowania.lista.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "dofinansowania",
+    "etykieta": "lista #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "800 zł dofinansowania z ZUS (tzw. „żłobkowe”) w ramach programu „Aktywny Rodzic”"
+  },
+  {
+    "klucz": "dane.dofinansowania.lista.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "dofinansowania",
+    "etykieta": "lista #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dofinansowanie z budżetu gminy do pobytu dziecka w żłobku niepublicznym"
+  },
+  {
+    "klucz": "dane.dyzurTelefoniczny",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "dyzurTelefoniczny",
+    "etykieta": "dyzurTelefoniczny",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zadzwoń lub napisz — jesteśmy do dyspozycji od 6:30 do 17:00. Chętnie odpowiemy na wszystkie Twoje pytania dotyczące opieki nad maluszkiem."
+  },
+  {
+    "klucz": "dane.emailGlowny",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "emailGlowny",
+    "etykieta": "emailGlowny",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "kontakt@example.com"
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.0.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Pytanie (FAQ) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jak wygląda adaptacja dziecka?"
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.0.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Odpowiedź (FAQ) (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Adaptacja trwa zwykle 1–2 tygodnie. W pierwszych dniach zapraszamy rodziców do wspólnej zabawy, stopniowo wydłużając czas samodzielnego pobytu dziecka w grupie. Każdy maluch ma swojego dedykowanego opiekuna — dzięki temu pierwsze dni są spokojniejsze."
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.1.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Pytanie (FAQ) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Co zabrać do wyprawki?"
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.1.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Odpowiedź (FAQ) (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wygodne obuwie na zmianę, komplet ubrań na przebranie, piżamę dla dzieci zostających na leżakowanie oraz ulubioną przytulankę. Materiały plastyczne i pościel zapewniamy my."
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.2.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Pytanie (FAQ) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy dziecko może odebrać ktoś inny niż rodzic?"
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.2.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Odpowiedź (FAQ) (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Tak — wystarczy pisemne upoważnienie złożone w placówce. Osoba odbierająca musi mieć przy sobie dokument tożsamości; bez upoważnienia nie wydamy dziecka nikomu."
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.3.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Pytanie (FAQ) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy prowadzicie zajęcia w wakacje?"
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.3.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Odpowiedź (FAQ) (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Tak, przedszkole pracuje przez cały rok. W lipcu i sierpniu prowadzimy dyżur wakacyjny z programem opartym na zabawach na świeżym powietrzu — chęć udziału zgłasza się w czerwcu."
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.4.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Pytanie (FAQ) (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jak rozliczane są nieobecności dziecka?"
+  },
+  {
+    "klucz": "dane.faqPrzedszkole.4.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqPrzedszkole",
+    "etykieta": "Odpowiedź (FAQ) (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Czesne jest stałe niezależnie od nieobecności, natomiast stawka za wyżywienie jest odliczana za każdy zgłoszony dzień. Nieobecność wystarczy zgłosić do godziny 8:00 danego dnia."
+  },
+  {
+    "klucz": "dane.faqRekrutacja.0.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Pytanie (FAQ) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy jest wpisowe?"
+  },
+  {
+    "klucz": "dane.faqRekrutacja.0.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Odpowiedź (FAQ) (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Tak, jednorazowa opłata wpisowa pokrywa ubezpieczenie dziecka oraz pakiet powitalny. Dokładną kwotę podamy podczas wizyty w placówce."
+  },
+  {
+    "klucz": "dane.faqRekrutacja.1.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Pytanie (FAQ) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy jest zniżka na rodzeństwo?"
+  },
+  {
+    "klucz": "dane.faqRekrutacja.1.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Odpowiedź (FAQ) (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Tak — na drugie i każde kolejne dziecko z tej samej rodziny obowiązuje zniżka 10% na czesne."
+  },
+  {
+    "klucz": "dane.faqRekrutacja.2.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Pytanie (FAQ) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy można przyjść zobaczyć placówkę przed zapisem?"
+  },
+  {
+    "klucz": "dane.faqRekrutacja.2.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Odpowiedź (FAQ) (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Oczywiście. Zadzwoń do wybranej placówki, aby umówić dogodny termin wizyty i poznać naszą kadrę."
+  },
+  {
+    "klucz": "dane.faqRekrutacja.3.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Pytanie (FAQ) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy żłobek oferuje dofinansowanie?"
+  },
+  {
+    "klucz": "dane.faqRekrutacja.3.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqRekrutacja",
+    "etykieta": "Odpowiedź (FAQ) (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Nasz żłobek jest wpisany do rejestru żłobków i klubów dziecięcych, dzięki czemu możesz ubiegać się o dofinansowanie z programu „Aktywny rodzic”. Pomożemy Ci skompletować dokumenty."
+  },
+  {
+    "klucz": "dane.faqZlobek.0.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Pytanie (FAQ) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Co gdy dziecko płacze przy rozstaniu?"
+  },
+  {
+    "klucz": "dane.faqZlobek.0.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Odpowiedź (FAQ) (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "To naturalna reakcja na nową sytuację i najczęściej mija po kilku minutach. Opiekunka bierze malucha na ręce, proponuje ulubioną zabawę i zostaje z nim tak długo, jak potrzebuje. Jeśli płacz się przedłuża, dzwonimy do Ciebie — nigdy nie zostawiamy Cię bez informacji."
+  },
+  {
+    "klucz": "dane.faqZlobek.1.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Pytanie (FAQ) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jaka jest wyprawka do żłobka?"
+  },
+  {
+    "klucz": "dane.faqZlobek.1.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Odpowiedź (FAQ) (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pieluchy, chusteczki nawilżane, krem do pupy, dwa komplety ubrań na przebranie, kapcie lub antypoślizgowe skarpetki, śliniak i ulubiona przytulanka do spania. Pościel i leżaczek zapewniamy my."
+  },
+  {
+    "klucz": "dane.faqZlobek.2.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Pytanie (FAQ) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy dziecko musi być odpieluchowane?"
+  },
+  {
+    "klucz": "dane.faqZlobek.2.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Odpowiedź (FAQ) (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Nie. Przyjmujemy maluchy w pieluszkach i wspieramy naukę korzystania z nocnika, gdy tylko dziecko jest na to gotowe — zawsze w porozumieniu z Tobą i bez pośpiechu."
+  },
+  {
+    "klucz": "dane.faqZlobek.3.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Pytanie (FAQ) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ile dzieci przypada na jedną opiekunkę?"
+  },
+  {
+    "klucz": "dane.faqZlobek.3.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Odpowiedź (FAQ) (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "W grupie żłobkowej na jedną opiekunkę przypada maksymalnie ośmioro dzieci, a przy najmłodszych maluszkach — pięcioro. Przy posiłkach i wyjściach na spacer w sali jest zawsze druga osoba."
+  },
+  {
+    "klucz": "dane.faqZlobek.4.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Pytanie (FAQ) (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Co gdy maluch zachoruje?"
+  },
+  {
+    "klucz": "dane.faqZlobek.4.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Odpowiedź (FAQ) (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dzwonimy do Ciebie od razu, gdy zauważymy gorączkę lub niepokojące objawy, i opiekujemy się dzieckiem osobno do czasu odbioru. Do żłobka wracamy po ustąpieniu objawów — nie wymagamy zaświadczenia od lekarza."
+  },
+  {
+    "klucz": "dane.faqZlobek.5.pytanie",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Pytanie (FAQ) (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy odliczacie nieobecności?"
+  },
+  {
+    "klucz": "dane.faqZlobek.5.odpowiedz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "faqZlobek",
+    "etykieta": "Odpowiedź (FAQ) (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Czesne jest stałe, natomiast stawka za wyżywienie jest odliczana za każdy zgłoszony dzień nieobecności. Wystarczy dać znać do godziny 8:00."
+  },
+  {
+    "klucz": "dane.grupyZlobek",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "grupyZlobek",
+    "etykieta": "grupyZlobek",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Kameralne zespoły pozwalają na indywidualne podejście i szybkie reagowanie na potrzeby maluszka."
+  },
+  {
+    "klucz": "dane.komunikatSukcesuKontakt",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "komunikatSukcesuKontakt",
+    "etykieta": "komunikatSukcesuKontakt",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dziękujemy za wiadomość! Odpowiemy najszybciej, jak to możliwe."
+  },
+  {
+    "klucz": "dane.komunikatSukcesuRekrutacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "komunikatSukcesuRekrutacja",
+    "etykieta": "komunikatSukcesuRekrutacja",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dziękujemy za zgłoszenie! Odezwiemy się w ciągu 2 dni roboczych."
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.0.tytul",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Nagłówek (tytuł) (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wizyta z rodzicem"
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.0.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Opis (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Poznajemy się na wspólnej zabawie w sali — dziecko oswaja się z nowym miejscem, będąc przy Tobie."
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.1.tytul",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Nagłówek (tytuł) (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Krótkie pobyty"
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.1.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Opis (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Samodzielna zabawa przez 1–2 godziny pod okiem opiekunki, z którą maluch zdążył się już zaprzyjaźnić."
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.2.tytul",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Nagłówek (tytuł) (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pierwszy pełny dzień"
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.2.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Opis (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wydłużamy pobyt o posiłek i drzemkę — dziecko zostaje na cały dzień w znanym już rytmie."
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.3.tytul",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Nagłówek (tytuł) (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pełny start"
+  },
+  {
+    "klucz": "dane.krokiAdaptacji.3.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiAdaptacji",
+    "etykieta": "Opis (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Maluch czuje się pewnie i bezpiecznie w nowym otoczeniu, a Ty dostajesz codzienny raport dnia."
+  },
+  {
+    "klucz": "dane.krokiRekrutacji.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiRekrutacji",
+    "etykieta": "krokiRekrutacji #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wyślij formularz lub zadzwoń"
+  },
+  {
+    "klucz": "dane.krokiRekrutacji.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiRekrutacji",
+    "etykieta": "krokiRekrutacji #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Umów wizytę w placówce"
+  },
+  {
+    "klucz": "dane.krokiRekrutacji.2",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiRekrutacji",
+    "etykieta": "krokiRekrutacji #3",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Podpisz umowę"
+  },
+  {
+    "klucz": "dane.krokiRekrutacji.3",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "krokiRekrutacji",
+    "etykieta": "krokiRekrutacji #4",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Adaptacja i pierwszy dzień"
+  },
+  {
+    "klucz": "dane.odznakaNaboru",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "odznakaNaboru",
+    "etykieta": "odznakaNaboru",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Nabór otwarty"
+  },
+  {
+    "klucz": "dane.osOtwarcia.0.rok",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Rok (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2016"
+  },
+  {
+    "klucz": "dane.osOtwarcia.0.miejsce",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Miejsce (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pierwsza placówka w Kraśniku"
+  },
+  {
+    "klucz": "dane.osOtwarcia.1.rok",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Rok (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2014"
+  },
+  {
+    "klucz": "dane.osOtwarcia.1.miejsce",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Miejsce (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kraśnik Fabryczny"
+  },
+  {
+    "klucz": "dane.osOtwarcia.2.rok",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Rok (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2020"
+  },
+  {
+    "klucz": "dane.osOtwarcia.2.miejsce",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Miejsce (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Janów Lubelski"
+  },
+  {
+    "klucz": "dane.osOtwarcia.3.rok",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Rok (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2022"
+  },
+  {
+    "klucz": "dane.osOtwarcia.3.miejsce",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "osOtwarcia",
+    "etykieta": "Miejsce (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wierzbica"
+  },
+  {
+    "klucz": "dane.placowki.0.slug",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Slug (URL) (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.placowki.0.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Nazwa (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka Kraśnik"
+  },
+  {
+    "klucz": "dane.placowki.0.miasto",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Miasto (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kraśnik"
+  },
+  {
+    "klucz": "dane.placowki.0.typ",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Typ placówki (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "przedszkole-i-zlobek"
+  },
+  {
+    "klucz": "dane.placowki.0.adres",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Adres (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "ul. Mieszka I 16, 23-200 Kraśnik"
+  },
+  {
+    "klucz": "dane.placowki.0.telefon",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Telefon (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "+48 123 456 789"
+  },
+  {
+    "klucz": "dane.placowki.0.email",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "E-mail (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik@example.com"
+  },
+  {
+    "klucz": "dane.placowki.0.godzinyOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Godziny otwarcia (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pon–Pt: 6:30–17:00"
+  },
+  {
+    "klucz": "dane.placowki.0.rokOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Rok otwarcia (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2016"
+  },
+  {
+    "klucz": "dane.placowki.0.liczbaGrup",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Liczba grup (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "4"
+  },
+  {
+    "klucz": "dane.placowki.0.geo",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "geo (#1)",
+    "status": "GOTOWE",
+    "typ": "null",
+    "wartosc": ""
+  },
+  {
+    "klucz": "dane.placowki.0.opis.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Kraśnik to placówka, od której zaczęła się Gwiazdeczka — otworzyliśmy ją w 2010 roku i do dziś pozostaje naszym największym domem. Zajmujemy parter budynku przy ulicy Mieszka I, kilka minut spacerem od centrum."
+  },
+  {
+    "klucz": "dane.placowki.0.opis.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dzieci mają do dyspozycji cztery przestronne sale z osobnym kącikiem do wyciszenia, salę do rytmiki oraz własną kuchnię, w której codziennie gotujemy świeże posiłki. Za budynkiem znajduje się ogrodzony plac zabaw z bezpieczną nawierzchnią i starymi kasztanowcami, które latem dają cień."
+  },
+  {
+    "klucz": "dane.placowki.0.opis.2",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #3",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Okolica jest cicha i dobrze skomunikowana — w pobliżu przystanek autobusowy, park miejski i przychodnia. Rodzice najczęściej trafiają do nas z całego Kraśnika i okolicznych miejscowości."
+  },
+  {
+    "klucz": "dane.placowki.0.wyroznikiLokalne.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Własna kuchnia"
+  },
+  {
+    "klucz": "dane.placowki.0.wyroznikiLokalne.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Monitoring"
+  },
+  {
+    "klucz": "dane.placowki.0.dojazd",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Dojazd (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Placówka mieści się w cichej części ulicy Mieszka I. Wjazd od strony podwórza jest oznaczony naszym logo — przed budynkiem są dwa miejsca postojowe dla rodziców odprowadzających dzieci."
+  },
+  {
+    "klucz": "dane.placowki.0.zdjecia.karta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: kafelek (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "/placowki/krasnik-karta.jpg"
+  },
+  {
+    "klucz": "dane.placowki.0.zdjecia.budynek",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: budynek (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/krasnik-budynek.jpg"
+  },
+  {
+    "klucz": "dane.placowki.0.zdjecia.wnetrze",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: wnętrze (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/krasnik-wnetrze.jpg"
+  },
+  {
+    "klucz": "dane.placowki.1.slug",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Slug (URL) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny"
+  },
+  {
+    "klucz": "dane.placowki.1.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Nazwa (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka Kraśnik Fabryczny"
+  },
+  {
+    "klucz": "dane.placowki.1.miasto",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Miasto (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kraśnik Fabryczny"
+  },
+  {
+    "klucz": "dane.placowki.1.typ",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Typ placówki (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "przedszkole-i-zlobek"
+  },
+  {
+    "klucz": "dane.placowki.1.adres",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Adres (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "ul. Grunwaldzka 4A, 23-204 Kraśnik"
+  },
+  {
+    "klucz": "dane.placowki.1.telefon",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Telefon (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "+48 987 654 321"
+  },
+  {
+    "klucz": "dane.placowki.1.email",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "E-mail (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny@example.com"
+  },
+  {
+    "klucz": "dane.placowki.1.godzinyOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Godziny otwarcia (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pon–Pt: 6:30–17:00"
+  },
+  {
+    "klucz": "dane.placowki.1.rokOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Rok otwarcia (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2016"
+  },
+  {
+    "klucz": "dane.placowki.1.liczbaGrup",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Liczba grup (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "4"
+  },
+  {
+    "klucz": "dane.placowki.1.geo",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "geo (#2)",
+    "status": "GOTOWE",
+    "typ": "null",
+    "wartosc": ""
+  },
+  {
+    "klucz": "dane.placowki.1.opis.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka Kraśnik Fabryczny powstała jako odpowiedź na potrzeby rodziców z osiedli po fabrycznej stronie miasta. Mieścimy się w wolnostojącym, parterowym budynku przy ulicy Grunwaldzkiej — bez schodów, w całości dostępnym dla najmłodszych."
+  },
+  {
+    "klucz": "dane.placowki.1.opis.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Największym atutem tej lokalizacji jest przestrzeń na zewnątrz: mamy duży ogród z warzywnikiem, o który dzieci dbają razem z opiekunkami, oraz osobną strefę zabaw dla żłobkowiczów, oddzieloną od części przedszkolnej."
+  },
+  {
+    "klucz": "dane.placowki.1.opis.2",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #3",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Do placówki łatwo podjechać po drodze do pracy. Przed budynkiem jest własny parking, na którym zawsze znajdzie się miejsce na poranne pożegnanie bez pośpiechu."
+  },
+  {
+    "klucz": "dane.placowki.1.wyroznikiLokalne.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Duży ogród"
+  },
+  {
+    "klucz": "dane.placowki.1.wyroznikiLokalne.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Własny parking"
+  },
+  {
+    "klucz": "dane.placowki.1.dojazd",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Dojazd (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Jesteśmy przy ulicy Grunwaldzkiej w Kraśniku Fabrycznym — dojazd autobusami linii miejskich w stronę osiedla Fabryczna. Parking przed budynkiem jest bezpłatny i przeznaczony wyłącznie dla rodziców."
+  },
+  {
+    "klucz": "dane.placowki.1.zdjecia.karta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: kafelek (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/krasnik-fabryczny-karta.jpg"
+  },
+  {
+    "klucz": "dane.placowki.1.zdjecia.budynek",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: budynek (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/krasnik-fabryczny-budynek.jpg"
+  },
+  {
+    "klucz": "dane.placowki.1.zdjecia.wnetrze",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: wnętrze (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/krasnik-fabryczny-wnetrze.jpg"
+  },
+  {
+    "klucz": "dane.placowki.2.slug",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Slug (URL) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "janow-lubelski"
+  },
+  {
+    "klucz": "dane.placowki.2.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Nazwa (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka Janów Lubelski"
+  },
+  {
+    "klucz": "dane.placowki.2.miasto",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Miasto (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Janów Lubelski"
+  },
+  {
+    "klucz": "dane.placowki.2.typ",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Typ placówki (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "przedszkole-i-zlobek"
+  },
+  {
+    "klucz": "dane.placowki.2.adres",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Adres (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "ul. Wesoła 2, 23-300 Janów Lubelski"
+  },
+  {
+    "klucz": "dane.placowki.2.telefon",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Telefon (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "+48 555 444 333"
+  },
+  {
+    "klucz": "dane.placowki.2.email",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "E-mail (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "janow-lubelski@example.com"
+  },
+  {
+    "klucz": "dane.placowki.2.godzinyOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Godziny otwarcia (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pon–Pt: 6:30–17:00"
+  },
+  {
+    "klucz": "dane.placowki.2.rokOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Rok otwarcia (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2016"
+  },
+  {
+    "klucz": "dane.placowki.2.liczbaGrup",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Liczba grup (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "4"
+  },
+  {
+    "klucz": "dane.placowki.2.geo",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "geo (#3)",
+    "status": "GOTOWE",
+    "typ": "null",
+    "wartosc": ""
+  },
+  {
+    "klucz": "dane.placowki.2.opis.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Janów Lubelski to nasza najbardziej „zielona” placówka. Budynek przy ulicy Wesołej ma blisko do terenów rekreacyjnych nad zalewem, więc spacery i zajęcia na świeżym powietrzu wpisaliśmy tu na stałe w plan dnia."
+  },
+  {
+    "klucz": "dane.placowki.2.opis.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wnętrza urządziliśmy w naturalnych materiałach — drewniane meble, dużo światła i sala doświadczania świata, w której prowadzimy zajęcia sensoryczne dla maluchów. Dzieci starsze mają osobną pracownię plastyczną."
+  },
+  {
+    "klucz": "dane.placowki.2.opis.2",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #3",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Grupy są tu kameralne, a kadrę tworzą osoby związane z Janowem od lat — wiele z nich zna rodziny naszych podopiecznych z sąsiedztwa. To sprawia, że adaptacja przebiega wyjątkowo spokojnie."
+  },
+  {
+    "klucz": "dane.placowki.2.wyroznikiLokalne.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Sala sensoryczna"
+  },
+  {
+    "klucz": "dane.placowki.2.wyroznikiLokalne.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Blisko zalewu"
+  },
+  {
+    "klucz": "dane.placowki.2.dojazd",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Dojazd (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Ulica Wesoła leży kilka minut od centrum Janowa Lubelskiego. Przy budynku wyznaczyliśmy zatoczkę do krótkiego postoju, a większy parking jest po drugiej stronie ulicy."
+  },
+  {
+    "klucz": "dane.placowki.2.zdjecia.karta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: kafelek (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/janow-lubelski-karta.jpg"
+  },
+  {
+    "klucz": "dane.placowki.2.zdjecia.budynek",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: budynek (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/janow-lubelski-budynek.jpg"
+  },
+  {
+    "klucz": "dane.placowki.2.zdjecia.wnetrze",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: wnętrze (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/janow-lubelski-wnetrze.jpg"
+  },
+  {
+    "klucz": "dane.placowki.3.slug",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Slug (URL) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wierzbica"
+  },
+  {
+    "klucz": "dane.placowki.3.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Nazwa (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka Wierzbica"
+  },
+  {
+    "klucz": "dane.placowki.3.miasto",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Miasto (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wierzbica"
+  },
+  {
+    "klucz": "dane.placowki.3.typ",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Typ placówki (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "przedszkole-i-zlobek"
+  },
+  {
+    "klucz": "dane.placowki.3.adres",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Adres (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wierzbica-Kolonia 39, 23-250"
+  },
+  {
+    "klucz": "dane.placowki.3.telefon",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Telefon (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "+48 111 222 333"
+  },
+  {
+    "klucz": "dane.placowki.3.email",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "E-mail (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "wierzbica@example.com"
+  },
+  {
+    "klucz": "dane.placowki.3.godzinyOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Godziny otwarcia (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pon–Pt: 6:30–17:00"
+  },
+  {
+    "klucz": "dane.placowki.3.rokOtwarcia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Rok otwarcia (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2016"
+  },
+  {
+    "klucz": "dane.placowki.3.liczbaGrup",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Liczba grup (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "4"
+  },
+  {
+    "klucz": "dane.placowki.3.geo",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "geo (#4)",
+    "status": "GOTOWE",
+    "typ": "null",
+    "wartosc": ""
+  },
+  {
+    "klucz": "dane.placowki.3.opis.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wierzbica jest naszą najmniejszą i najbardziej kameralną placówką — i taka miała pozostać. Działamy w wyremontowanym budynku w Wierzbicy-Kolonii, z dala od ruchliwych ulic."
+  },
+  {
+    "klucz": "dane.placowki.3.opis.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Kameralność oznacza tu realnie mniejsze grupy: opiekunka zna każde dziecko po imieniu od pierwszego dnia, a rodzice odbierają codzienną relację z tego, co maluch robił, jadł i czego się nauczył."
+  },
+  {
+    "klucz": "dane.placowki.3.opis.2",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Opis #3",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dzieci korzystają z własnego placu zabaw od strony ogrodu, gdzie starszaki mają zajęcia ruchowe. Do lasu, w który chodzimy na jesienne wyprawy, jest stąd kilkanaście minut piechotą."
+  },
+  {
+    "klucz": "dane.placowki.3.wyroznikiLokalne.0",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #1",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Kameralne grupy"
+  },
+  {
+    "klucz": "dane.placowki.3.wyroznikiLokalne.1",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "wyroznikiLokalne #2",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Centrum miejscowości"
+  },
+  {
+    "klucz": "dane.placowki.3.dojazd",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Dojazd (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Jesteśmy w Wierzbicy-Kolonii pod numerem 39 — dojazd od strony Wierzbicy zajmuje kilka minut. Samochód zostawisz na placu przed budynkiem."
+  },
+  {
+    "klucz": "dane.placowki.3.zdjecia.karta",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: kafelek (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/wierzbica-karta.jpg"
+  },
+  {
+    "klucz": "dane.placowki.3.zdjecia.budynek",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: budynek (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/wierzbica-budynek.jpg"
+  },
+  {
+    "klucz": "dane.placowki.3.zdjecia.wnetrze",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "placowki",
+    "etykieta": "Zdjęcie: wnętrze (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/placowki/wierzbica-wnetrze.jpg"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.0.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "6:30 – 8:30"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.0.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Przyjście dzieci i zabawa swobodna"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.1.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "8:30"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.1.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Śniadanie"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.2.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "9:00"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.2.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zajęcia edukacyjne"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.3.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "10:30"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.3.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Spacer i zabawa na dworze"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.4.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "12:00"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.4.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Obiad"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.5.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "13:00"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.5.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Odpoczynek / bajkoterapia"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.6.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#7)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "14:30"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.6.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#7)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zabawa swobodna i zajęcia dodatkowe"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.7.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Godzina (#8)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "16:00 – 17:00"
+  },
+  {
+    "klucz": "dane.planDniaPrzedszkole.7.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaPrzedszkole",
+    "etykieta": "Opis (#8)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Odbiór dzieci"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.0.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "6:30 – 8:30"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.0.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Powitanie i zabawa swobodna"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.1.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "8:30 – 9:15"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.1.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Pierwsze śniadanie"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.2.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "9:15 – 10:30"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.2.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zabawy sensoryczne i ruchowe"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.3.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "10:30 – 11:30"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.3.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Spacer lub ogród"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.4.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "11:30 – 12:15"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.4.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Domowy obiad"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.5.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "12:15 – 14:15"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.5.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Drzemka i odpoczynek"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.6.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#7)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "14:15 – 15:00"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.6.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#7)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Podwieczorek"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.7.godzina",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Godzina (#8)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "15:00 – 17:00"
+  },
+  {
+    "klucz": "dane.planDniaZlobek.7.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "planDniaZlobek",
+    "etykieta": "Opis (#8)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zabawa integracyjna i odbiór dzieci"
+  },
+  {
+    "klucz": "dane.profileSpolecznosciowe.0.klucz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "profileSpolecznosciowe",
+    "etykieta": "Klucz (techniczny) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "facebook"
+  },
+  {
+    "klucz": "dane.profileSpolecznosciowe.0.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "profileSpolecznosciowe",
+    "etykieta": "Nazwa (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Facebook"
+  },
+  {
+    "klucz": "dane.profileSpolecznosciowe.0.url",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "profileSpolecznosciowe",
+    "etykieta": "Adres URL (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "https://www.facebook.com/p/Zesp%C3%B3%C5%82-Przedszkoli-i-%C5%BB%C5%82obk%C3%B3w-Gwiazdeczka-100057186982371/?locale=pl_PL"
+  },
+  {
+    "klucz": "dane.profileSpolecznosciowe.1.klucz",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "profileSpolecznosciowe",
+    "etykieta": "Klucz (techniczny) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "instagram"
+  },
+  {
+    "klucz": "dane.profileSpolecznosciowe.1.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "profileSpolecznosciowe",
+    "etykieta": "Nazwa (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Instagram"
+  },
+  {
+    "klucz": "dane.profileSpolecznosciowe.1.url",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "profileSpolecznosciowe",
+    "etykieta": "Adres URL (#2)",
+    "status": "GOTOWE",
+    "typ": "null",
+    "wartosc": ""
+  },
+  {
+    "klucz": "dane.przedszkoleWiekIGodziny",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "przedszkoleWiekIGodziny",
+    "etykieta": "przedszkoleWiekIGodziny",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dla dzieci w wieku 2,5–6 lat. Zapewniamy profesjonalną opiekę i edukację w godzinach 6:30–17:00, tworząc bezpieczną przestrzeń do odkrywania świata."
+  },
+  {
+    "klucz": "dane.raportDnia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "raportDnia",
+    "etykieta": "raportDnia",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Codzienna informacja o tym, jak minął dzień: posiłki, drzemki, humor i nastrój malucha."
+  },
+  {
+    "klucz": "dane.slugPlacowkiGlownej",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "slugPlacowkiGlownej",
+    "etykieta": "slugPlacowkiGlownej",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.statystyki.odRoku",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "statystyki",
+    "etykieta": "odRoku",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "2016"
+  },
+  {
+    "klucz": "dane.statystyki.liczbaPlacowek",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "statystyki",
+    "etykieta": "liczbaPlacowek",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "4"
+  },
+  {
+    "klucz": "dane.statystyki.liczbaWychowankow",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "statystyki",
+    "etykieta": "liczbaWychowankow",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "500+"
+  },
+  {
+    "klucz": "dane.statystyki.liczbaOpiekunow",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "statystyki",
+    "etykieta": "liczbaOpiekunow",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "30+"
+  },
+  {
+    "klucz": "dane.telefonGlowny",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "telefonGlowny",
+    "etykieta": "telefonGlowny",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "+48 123 456 789"
+  },
+  {
+    "klucz": "dane.wyzywieniePrzedszkole",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "wyzywieniePrzedszkole",
+    "etykieta": "wyzywieniePrzedszkole",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Cztery posiłki dziennie przygotowywane na miejscu, we własnej kuchni, z sezonowych produktów. Uwzględniamy diety eliminacyjne i alergie — wystarczy zgłosić je przy zapisie."
+  },
+  {
+    "klucz": "dane.wyzywienieZlobek",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "wyzywienieZlobek",
+    "etykieta": "wyzywienieZlobek",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zbilansowane posiłki dostosowane do wieku i możliwości maluszka, przygotowywane na miejscu. Uwzględniamy alergie i diety eliminacyjne."
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.0.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "Nazwa (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zajęcia taneczne"
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.0.wCzesnym",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "wCzesnym (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "boolean",
+    "wartosc": false
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.1.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "Nazwa (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Karate dla przedszkolaków"
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.1.wCzesnym",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "wCzesnym (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "boolean",
+    "wartosc": false
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.2.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "Nazwa (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Warsztaty kulinarne"
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.2.wCzesnym",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "wCzesnym (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "boolean",
+    "wartosc": true
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.3.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "Nazwa (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Robotyka i klocki konstrukcyjne"
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.3.wCzesnym",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "wCzesnym (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "boolean",
+    "wartosc": false
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.4.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "Nazwa (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Dogoterapia"
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.4.wCzesnym",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "wCzesnym (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "boolean",
+    "wartosc": true
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.5.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "Nazwa (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Basen (starszaki)"
+  },
+  {
+    "klucz": "dane.zajeciaDodatkowe.5.wCzesnym",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zajeciaDodatkowe",
+    "etykieta": "wCzesnym (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "boolean",
+    "wartosc": false
+  },
+  {
+    "klucz": "dane.zasadyNaboru",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zasadyNaboru",
+    "etykieta": "zasadyNaboru",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Rekrutacja trwa cały rok — zgłoś się, a oddzwonimy i wspólnie zaplanujemy ścieżkę edukacyjną Twojego malucha."
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.0.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.0.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Sala zajęć z kącikiem do wyciszenia w Kraśniku"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.0.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#1)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-1.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.1.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.1.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Sala do rytmiki w placówce w Kraśniku"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.1.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#2)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-2.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.2.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.2.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Własna kuchnia, w której gotujemy posiłki w Kraśniku"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.2.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#3)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-3.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.3.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.3.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Plac zabaw pod kasztanowcami za budynkiem w Kraśniku"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.3.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#4)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-4.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.4.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.4.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jadalnia przedszkolaków w Kraśniku"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.4.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#5)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-5.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.5.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "krasnik"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.5.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Szatnia z indywidualnymi półkami w Kraśniku"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.5.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#6)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-6.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.6.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#7)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.6.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#7)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Parterowa sala bez progów w Kraśniku Fabrycznym"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.6.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#7)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-fabryczny-1.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.7.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#8)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.7.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#8)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strefa zabaw dla żłobkowiczów w Kraśniku Fabrycznym"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.7.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#8)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-fabryczny-2.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.8.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#9)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.8.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#9)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ogród z warzywnikiem, o który dbają dzieci"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.8.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#9)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-fabryczny-3.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.9.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#10)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.9.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#10)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kącik czytelniczy w Kraśniku Fabrycznym"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.9.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#10)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-fabryczny-4.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.10.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#11)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.10.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#11)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Sypialnia z leżaczkami w Kraśniku Fabrycznym"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.10.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#11)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-fabryczny-5.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.11.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#12)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "krasnik-fabryczny"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.11.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#12)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wejście do budynku i parking dla rodziców"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.11.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#12)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/krasnik-fabryczny-6.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.12.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#13)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "janow-lubelski"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.12.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#13)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Sala z drewnianymi meblami w Janowie Lubelskim"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.12.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#13)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/janow-lubelski-1.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.13.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#14)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "janow-lubelski"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.13.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#14)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Sala doświadczania świata do zajęć sensorycznych"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.13.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#14)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/janow-lubelski-2.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.14.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#15)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "janow-lubelski"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.14.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#15)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pracownia plastyczna starszaków w Janowie Lubelskim"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.14.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#15)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/janow-lubelski-3.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.15.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#16)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "janow-lubelski"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.15.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#16)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Spacer w stronę terenów rekreacyjnych nad zalewem"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.15.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#16)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/janow-lubelski-4.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.16.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#17)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "janow-lubelski"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.16.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#17)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kącik zabaw tematycznych w Janowie Lubelskim"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.16.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#17)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/janow-lubelski-5.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.17.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#18)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "janow-lubelski"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.17.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#18)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ogród placówki w Janowie Lubelskim"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.17.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#18)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/janow-lubelski-6.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.18.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#19)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wierzbica"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.18.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#19)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kameralna sala zajęć w Wierzbicy"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.18.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#19)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/wierzbica-1.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.19.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#20)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wierzbica"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.19.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#20)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Plac zabaw od strony ogrodu w Wierzbicy"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.19.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#20)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/wierzbica-2.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.20.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#21)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wierzbica"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.20.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#21)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kącik do zabaw ruchowych starszaków w Wierzbicy"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.20.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#21)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/wierzbica-3.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.21.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#22)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wierzbica"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.21.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#22)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jesienna wyprawa do pobliskiego lasu"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.21.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#22)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/wierzbica-4.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.22.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#23)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wierzbica"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.22.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#23)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jadalnia w wyremontowanym budynku w Wierzbicy"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.22.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#23)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/wierzbica-5.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.23.placowka",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "placowka (#24)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wierzbica"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.23.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Opis (#24)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Szatnia i wejście do placówki w Wierzbicy"
+  },
+  {
+    "klucz": "dane.zdjeciaGalerii.23.src",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaGalerii",
+    "etykieta": "Ścieżka zdjęcia (#24)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/galeria/wierzbica-6.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.homeHero",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "homeHero",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "/strony/home-hero.png"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.oNasHistoria",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "oNasHistoria",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/strony/o-nas-historia.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.oNasKadra",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "oNasKadra",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/strony/o-nas-kadra.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.przedszkoleHero",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "przedszkoleHero",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/strony/przedszkole-hero.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.przedszkolePlanDnia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "przedszkolePlanDnia",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/strony/przedszkole-plan-dnia.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.zlobekHero",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "zlobekHero",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/strony/zlobek-hero.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.zlobekPlanDnia",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "zlobekPlanDnia",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/strony/zlobek-plan-dnia.jpg"
+  },
+  {
+    "klucz": "dane.zdjeciaStron.rekrutacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zdjeciaStron",
+    "etykieta": "rekrutacja",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "/strony/rekrutacja.jpg"
+  },
+  {
+    "klucz": "dane.zlobekWiekIGodziny",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "zlobekWiekIGodziny",
+    "etykieta": "zlobekWiekIGodziny",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Bezpieczna przystań dla maluszków od 1 do 3 lat. Zapewniamy czułą opiekę, stymulujące zajęcia i domową atmosferę w godzinach 6:30–17:00."
+  },
+  {
+    "klucz": "tresci.stopka.opis",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "stopka",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Prywatne przedszkola i żłobki na Lubelszczyźnie od 2016 r."
+  },
+  {
+    "klucz": "tresci.ctaKoncowe.naglowek",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "ctaKoncowe",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Chcesz zapisać dziecko lub zobaczyć placówkę?"
+  },
+  {
+    "klucz": "tresci.ctaKoncowe.opis",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "ctaKoncowe",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zadzwoń albo napisz — umów się na wizytę, poznaj nasze panie i obejrzyj sale."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.imieNazwisko",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "imieNazwisko",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Podaj imię i nazwisko (min. 2 znaki)."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.telefon",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "Telefon",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Podaj poprawny numer telefonu, np. +48 123 456 789."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.email",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "E-mail",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Podaj poprawny adres e-mail, np. anna@przyklad.pl."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.kontakt",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "kontakt",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Podaj adres e-mail lub numer telefonu, żebyśmy mogli odpisać."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.placowka",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "placowka",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wybierz placówkę z listy."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.rodzaj",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "rodzaj",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zaznacz, czy chodzi o żłobek, czy o przedszkole."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.wiadomosc",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "wiadomosc",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Napisz wiadomość (min. 5 znaków)."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.zgodaRodo",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "zgodaRodo",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Bez zgody na przetwarzanie danych nie możemy się z Tobą skontaktować."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.walidacja.zaDlugie",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "zaDlugie",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ta wartość jest za długa."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.stan.wysylanie",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "wysylanie",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wysyłanie…"
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.stan.bledyWalidacji",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "bledyWalidacji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Popraw zaznaczone pola i spróbuj ponownie."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.stan.bladWysylki",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "bladWysylki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie udało się wysłać wiadomości. Spróbuj ponownie za chwilę lub zadzwoń do nas."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.stan.bladKonfiguracji",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "bladKonfiguracji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Formularz jest chwilowo niedostępny z przyczyn technicznych. Zadzwoń do nas — chętnie porozmawiamy."
+  },
+  {
+    "klucz": "tresci.formularzKomunikaty.stan.odrzucono",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "formularzKomunikaty",
+    "etykieta": "odrzucono",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie udało się zweryfikować formularza. Odśwież stronę i spróbuj ponownie."
+  },
+  {
+    "klucz": "tresci.galeria.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.galeria.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Galeria"
+  },
+  {
+    "klucz": "tresci.galeria.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Galeria"
+  },
+  {
+    "klucz": "tresci.galeria.hero.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "Podtytuł",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz nasze sale, place zabaw i codzienne życie Gwiazdeczki. Zapraszamy do wirtualnego spaceru po naszych placówkach."
+  },
+  {
+    "klucz": "tresci.galeria.filtry.etykieta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "Etykieta",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Filtruj zdjęcia według placówki"
+  },
+  {
+    "klucz": "tresci.galeria.filtry.wszystkie",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "wszystkie",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wszystkie"
+  },
+  {
+    "klucz": "tresci.galeria.siatka.krok",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "krok",
+    "status": "GOTOWE",
+    "typ": "number",
+    "wartosc": 12
+  },
+  {
+    "klucz": "tresci.galeria.siatka.pokazWiecej",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "pokazWiecej",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pokaż więcej"
+  },
+  {
+    "klucz": "tresci.galeria.siatka.zwin",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "zwin",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pokaż mniej"
+  },
+  {
+    "klucz": "tresci.galeria.siatka.brakZdjec",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "brakZdjec",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dla tej placówki nie mamy jeszcze zdjęć."
+  },
+  {
+    "klucz": "tresci.galeria.lightbox.otworz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "otworz",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Powiększ zdjęcie"
+  },
+  {
+    "klucz": "tresci.galeria.lightbox.zamknij",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "zamknij",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zamknij powiększenie"
+  },
+  {
+    "klucz": "tresci.galeria.lightbox.poprzednie",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "poprzednie",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Poprzednie zdjęcie"
+  },
+  {
+    "klucz": "tresci.galeria.lightbox.nastepne",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "galeria",
+    "etykieta": "nastepne",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Następne zdjęcie"
+  },
+  {
+    "klucz": "tresci.kontakt.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.kontakt.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kontakt"
+  },
+  {
+    "klucz": "tresci.kontakt.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kontakt"
+  },
+  {
+    "klucz": "tresci.kontakt.karty.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasze placówki"
+  },
+  {
+    "klucz": "tresci.kontakt.karty.odznakaGlowna",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "odznakaGlowna",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Placówka główna"
+  },
+  {
+    "klucz": "tresci.kontakt.karty.opisMapy",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "opisMapy",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pokaż na mapie"
+  },
+  {
+    "klucz": "tresci.kontakt.karty.linkPlacowki",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "linkPlacowki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz placówkę"
+  },
+  {
+    "klucz": "tresci.kontakt.daneFirmy.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dane firmy"
+  },
+  {
+    "klucz": "tresci.kontakt.daneFirmy.etykietaNazwa",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "etykietaNazwa",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pełna nazwa"
+  },
+  {
+    "klucz": "tresci.kontakt.daneFirmy.etykietaNip",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "etykietaNip",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "NIP"
+  },
+  {
+    "klucz": "tresci.kontakt.daneFirmy.etykietaAdres",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "etykietaAdres",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Adres siedziby"
+  },
+  {
+    "klucz": "tresci.kontakt.social.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Znajdź nas w sieci"
+  },
+  {
+    "klucz": "tresci.kontakt.social.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Bądź na bieżąco z życiem naszych przedszkolaków!"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Napisz do nas"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.pola.imieNazwisko",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "imieNazwisko",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Imię i nazwisko"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.pola.kontakt",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "kontakt",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "E-mail lub telefon"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.pola.placowka",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "placowka",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Placówka (opcjonalnie)"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.pola.wiadomosc",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "wiadomosc",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wiadomość"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.placeholdery.imieNazwisko",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "imieNazwisko",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "np. Anna Kowalska"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.placeholdery.kontakt",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "kontakt",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "kontakt@domena.pl"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.placeholdery.wybierzPlacowke",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "wybierzPlacowke",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wybierz placówkę"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.placeholdery.wiadomosc",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "wiadomosc",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "W czym możemy pomóc?"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.zgodaRodo",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "zgodaRodo",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyrażam zgodę na przetwarzanie moich danych osobowych zgodnie z polityką prywatności w celu obsługi zapytania."
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.zgodaRodoLink",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "zgodaRodoLink",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Polityka prywatności"
+  },
+  {
+    "klucz": "tresci.kontakt.formularz.przycisk",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Przycisk",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyślij wiadomość"
+  },
+  {
+    "klucz": "tresci.oNas.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Poznaj Gwiazdeczkę"
+  },
+  {
+    "klucz": "tresci.oNas.hero.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Podtytuł",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Naszą misją jest wspieranie naturalnego potencjału każdego dziecka, pomagając mu lśnić własnym blaskiem w bezpiecznym i radosnym otoczeniu."
+  },
+  {
+    "klucz": "tresci.oNas.historia.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasza historia"
+  },
+  {
+    "klucz": "tresci.oNas.historia.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole Gwiazdeczka narodziło się z marzenia o stworzeniu miejsca, w którym edukacja spotyka się z domowym ciepłem. Rozpoczęliśmy naszą podróż w 2016 roku, otwierając pierwsze drzwi dla małych odkrywców w Kraśniku."
+  },
+  {
+    "klucz": "tresci.oNas.historia.akapity.1",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Akapit #2",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przez lata dojrzewaliśmy wraz z naszymi podopiecznymi, rozwijając autorskie programy i otwierając kolejne placówki, aby być bliżej rodzin, które nam zaufały. Dziś jesteśmy dumni z bycia częścią lokalnych społeczności w czterech lokalizacjach."
+  },
+  {
+    "klucz": "tresci.oNas.historia.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Założyciele Gwiazdeczki przed pierwszą placówką"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "To, co dla nas najważniejsze"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.0.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Klucz (techniczny) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "bezpieczenstwo"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.0.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek (tytuł) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Bezpieczeństwo"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.0.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Opis (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Priorytetem jest dla nas fizyczny i emocjonalny spokój Twojego dziecka."
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.1.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Klucz (techniczny) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "indywidualnosc"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.1.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek (tytuł) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Indywidualność"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.1.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Opis (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dostrzegamy i wspieramy unikalne talenty każdego malucha."
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.2.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Klucz (techniczny) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "rozwoj"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.2.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek (tytuł) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Rozwój"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.2.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Opis (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Inspirujemy do nauki poprzez zabawę i codzienne odkrycia."
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.3.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Klucz (techniczny) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "partnerstwo"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.3.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek (tytuł) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Partnerstwo"
+  },
+  {
+    "klucz": "tresci.oNas.wartosci.lista.3.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Opis (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Współpracujemy z rodzicami, budując atmosferę pełną zaufania."
+  },
+  {
+    "klucz": "tresci.oNas.kadra.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasza kadra"
+  },
+  {
+    "klucz": "tresci.oNas.kadra.akapit",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Akapit",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka to przede wszystkim ludzie. Nasz zespół tworzą wykwalifikowani pedagodzy, logopedzi i pasjonaci pracy z dziećmi. Każdego dnia z ogromnym zaangażowaniem dbamy o to, by placówka była drugim domem dla naszych podopiecznych. Regularnie podnosimy nasze kompetencje, aby oferować najnowsze i najskuteczniejsze metody wsparcia rozwoju."
+  },
+  {
+    "klucz": "tresci.oNas.kadra.odznaka",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Odznaka",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Certyfikowani specjaliści edukacji przedszkolnej"
+  },
+  {
+    "klucz": "tresci.oNas.kadra.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zespół opiekunek i nauczycielek Gwiazdeczki"
+  },
+  {
+    "klucz": "tresci.oNas.placowkiNaglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "placowkiNaglowek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasze lokalizacje"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.okruszki.oferta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "oferta",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Oferta"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.hero.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dzieci przy stoliku w sali przedszkolnej Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Co oferujemy?"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasze przedszkole to nie tylko opieka, ale przede wszystkim wszechstronny rozwój Twojego dziecka poprzez zabawę i profesjonalne zajęcia dodatkowe."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.0.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Klucz (techniczny) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "podstawa"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.0.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Podstawa programowa"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.0.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Realizujemy pełny program MEN w oparciu o nowoczesne metody pedagogiczne."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.1.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Klucz (techniczny) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "angielski"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.1.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Język angielski"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.1.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Codzienne obcowanie z językiem poprzez piosenki, gry i naturalne sytuacje."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.2.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Klucz (techniczny) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "rytmika"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.2.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Rytmika"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.2.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zajęcia muzyczno-ruchowe rozwijające poczucie rytmu i wrażliwość estetyczną."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.3.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Klucz (techniczny) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "plastyka"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.3.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zajęcia plastyczne i sensoryczne"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.3.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kreatywne warsztaty z wykorzystaniem różnorodnych technik i materiałów."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.4.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Klucz (techniczny) (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "gimnastyka"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.4.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł) (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gimnastyka korekcyjna"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.4.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zabawy ogólnorozwojowe dbające o prawidłową postawę i sprawność fizyczną."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.5.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Klucz (techniczny) (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "specjalisci"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.5.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł) (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Opieka logopedy i psychologa"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.lista.5.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przesiewowe badania i indywidualne wsparcie rozwoju mowy oraz emocji dziecka."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.wyzywienie.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Klucz (techniczny)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wyzywienie"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.oferta.wyzywienie.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyżywienie"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.planDnia.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Plan dnia"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.planDnia.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Harmonogram dnia w Gwiazdeczce jest tak skonstruowany, aby zapewnić dzieciom balans między aktywną nauką, zabawą a niezbędnym odpoczynkiem."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.planDnia.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dzieci podczas porannego kręgu z panią w sali"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.zajeciaDodatkowe.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zajęcia dodatkowe"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.zajeciaDodatkowe.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ponad ofertę podstawową proponujemy zajęcia, na które zapisujesz dziecko dobrowolnie — prowadzą je zaproszeni instruktorzy na terenie placówki."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.zajeciaDodatkowe.etykietaWCzesnym",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "etykietaWCzesnym",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "w czesnym"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.zajeciaDodatkowe.etykietaPlatne",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "etykietaPlatne",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "płatne dodatkowo"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.cennik.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Cennik"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.cennik.kartaTytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "kartaTytul",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.cennik.uwagaPlacowki",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "uwagaPlacowki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Stawki są takie same we wszystkich czterech placówkach."
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.faq.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Często zadawane pytania"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.okruszki.oferta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "oferta",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Oferta"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.hero.placowkiPrefiks",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "placowkiPrefiks",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek prowadzimy w placówkach:"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.hero.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Maluszki bawiące się na dywanie w sali żłobkowej Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Co oferujemy maluszkom?"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pierwsze lata to czas największych zmian. Otaczamy je opieką dopasowaną do rytmu dziecka — bez pośpiechu, za to z uważnością na każdy drobiazg."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.0.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Klucz (techniczny) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "grupy"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.0.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek (tytuł) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Małe grupy"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.1.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Klucz (techniczny) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "sensoryka"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.1.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek (tytuł) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zajęcia sensoryczne"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.1.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Poznawanie świata wszystkimi zmysłami — kolory, faktury, dźwięki i bezpieczne eksperymenty."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.2.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Klucz (techniczny) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "muzyka"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.2.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek (tytuł) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Muzyka i czytanie"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.2.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Codzienne głośne czytanie bajek oraz zabawy rytmiczne wspierające rozwój mowy i słuchu."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.3.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Klucz (techniczny) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "spacery"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.3.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek (tytuł) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Spacery"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.3.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Świeże powietrze to podstawa odporności — codziennie wychodzimy na ogrodzony plac zabaw."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.4.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Klucz (techniczny) (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wyzywienie"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.4.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek (tytuł) (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyżywienie"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.5.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Klucz (techniczny) (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "raport"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.oferta.lista.5.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek (tytuł) (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Raport dnia"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.adaptacja.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Adaptacja krok po kroku"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.adaptacja.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wiemy, jak ważne są pierwsze chwile. Nasz proces adaptacji minimalizuje stres dziecka i rodzica — tempo zawsze dostosowujemy do malucha."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.planDnia.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasz rytm dnia"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.planDnia.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Stały, powtarzalny rytm daje maluszkowi poczucie bezpieczeństwa i przewidywalności. Zostawiamy w nim dużo miejsca na drzemki i przytulanie."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.planDnia.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Maluszki przy stoliku podczas posiłku w żłobku Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.cennik.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Cennik"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.cennik.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przejrzyste zasady — bez ukrytych kosztów."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.cennik.kartaTytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "kartaTytul",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.cennik.dofinansowania.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dofinansowania"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.cennik.dofinansowania.uwaga",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Uwaga",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pomożemy Ci skompletować dokumenty — powiedz o tym przy zapisie, a przeprowadzimy Cię przez wniosek krok po kroku."
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.cennik.dofinansowania.cta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Przycisk (CTA)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zapytaj o dofinansowanie"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.faq.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Często zadawane pytania"
+  },
+  {
+    "klucz": "tresci.ofertaZlobek.faq.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaZlobek",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Odpowiadamy na najczęstsze obawy rodziców."
+  },
+  {
+    "klucz": "tresci.placowkaStrona.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.okruszki.placowki",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "placowki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Placówki"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.paskInfo.wiek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "wiek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wiek"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.paskInfo.godziny",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "godziny",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Godziny"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.paskInfo.grupy",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "grupy",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Liczba grup"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.paskInfo.telefon",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Telefon",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Telefon"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oPlacowce.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "O naszej placówce"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oPlacowce.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Sala i plac zabaw placówki"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.galeria.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Galeria placówki"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.galeria.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Podtytuł",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz, jak wyglądają nasze sale i ogród."
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Oferta w tej placówce"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.przedszkole.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.przedszkole.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Program edukacyjny dopasowany do wieku dziecka, przygotowujący do startu w szkole. Duży nacisk na rozwój społeczny i kreatywność."
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.przedszkole.href",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Adres linku (URL)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "/oferta/przedszkole"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.zlobek.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.zlobek.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czuła i profesjonalna opieka dla najmłodszych. Zapewniamy bezpieczeństwo, zdrowy rytm dnia oraz zajęcia ogólnorozwojowe."
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.zlobek.href",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Adres linku (URL)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "/oferta/zlobek"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.oferta.link",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Etykieta linku",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dowiedz się więcej"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.dojazd.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jak do nas trafić?"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.dojazd.opisMapy",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "opisMapy",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Mapa dojazdu do placówki"
+  },
+  {
+    "klucz": "tresci.placowkiLista.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkiLista",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.placowkiLista.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkiLista",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Placówki"
+  },
+  {
+    "klucz": "tresci.placowkiLista.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkiLista",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasze placówki"
+  },
+  {
+    "klucz": "tresci.placowkiLista.hero.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkiLista",
+    "etykieta": "Podtytuł",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "4 placówki blisko siebie — znajdź Gwiazdeczkę najbliżej Ciebie. Zapewniamy profesjonalną opiekę i ciepłą, rodzinną atmosferę w każdej z naszych lokalizacji."
+  },
+  {
+    "klucz": "tresci.placowkiLista.mapa.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkiLista",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Mapa lokalizacji"
+  },
+  {
+    "klucz": "tresci.placowkiLista.mapa.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkiLista",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wszystkie nasze placówki na jednej mapie."
+  },
+  {
+    "klucz": "tresci.placowkiLista.linkPlacowki",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkiLista",
+    "etykieta": "linkPlacowki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz placówkę"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Polityka prywatności"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Polityka prywatności"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.hero.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Podtytuł",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyjaśniamy, kto przetwarza Twoje dane, w jakim celu i jakie masz prawa."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.ostrzezenie",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "ostrzezenie",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dokument roboczy — treść do zatwierdzenia przez administratora danych. {DO_UZUPELNIENIA}"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.0.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek sekcji (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Administrator danych"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.0.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Administratorem Twoich danych osobowych jest {administrator.dane} — dane administratora: pełna nazwa podmiotu, adres siedziby, NIP, adres e-mail i numer telefonu do kontaktu w sprawach danych osobowych."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.0.akapity.1",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #2",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dane kontaktowe inspektora ochrony danych (jeśli został wyznaczony): {administrator.iod}."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.1.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek sekcji (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jakie dane zbieramy"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.1.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Za pośrednictwem formularzy na stronie zbieramy wyłącznie dane, które sam nam podasz: imię i nazwisko, numer telefonu, adres e-mail, wybraną placówkę oraz treść wiadomości (w formularzu rekrutacyjnym dodatkowo rodzaj placówki i orientacyjny wiek dziecka)."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.1.akapity.1",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #2",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie zbieramy danych dziecka poza tym, co dobrowolnie wpiszesz w treści wiadomości. Prosimy, żeby nie podawać w formularzu danych szczególnych kategorii (np. informacji o zdrowiu) — te omówimy bezpośrednio przy zapisie."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.2.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek sekcji (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Cel i podstawa prawna przetwarzania"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.2.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Twoje dane przetwarzamy wyłącznie po to, żeby odpowiedzieć na Twoje zapytanie lub obsłużyć zgłoszenie rekrutacyjne."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.2.akapity.1",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #2",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Podstawą prawną jest Twoja zgoda (art. 6 ust. 1 lit. a RODO) oraz — na etapie ustalania warunków zapisu dziecka — działania podejmowane na Twoje żądanie przed zawarciem umowy (art. 6 ust. 1 lit. b RODO)."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.3.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek sekcji (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jak długo przechowujemy dane"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.3.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dane ze zgłoszeń przechowujemy przez okres {administrator.okresPrzechowywania} — czas przechowywania zgłoszeń do ustalenia z administratorem, a następnie je usuwamy, chyba że dojdzie do zawarcia umowy."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.4.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek sekcji (#5)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Komu przekazujemy dane"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.4.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wiadomości z formularza trafiają na naszą skrzynkę e-mail. W procesie wysyłki korzystamy z usługi Resend (Resend, Inc.) jako dostawcy poczty transakcyjnej oraz z hostingu Vercel Inc. — podmioty te przetwarzają dane wyłącznie w naszym imieniu."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.4.akapity.1",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #2",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie sprzedajemy Twoich danych i nie przekazujemy ich w celach marketingowych."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.5.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek sekcji (#6)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Twoje prawa"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.5.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania, prawo do przenoszenia danych oraz prawo sprzeciwu wobec przetwarzania."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.5.akapity.1",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #2",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zgodę możesz wycofać w każdej chwili — wycofanie nie wpływa na zgodność z prawem przetwarzania sprzed wycofania. Wystarczy napisać do nas na adres podany wyżej."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.5.akapity.2",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #3",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przysługuje Ci też skarga do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa)."
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.6.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Nagłówek sekcji (#7)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pliki cookies"
+  },
+  {
+    "klucz": "tresci.politykaPrywatnosci.sekcje.6.akapity.0",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "politykaPrywatnosci",
+    "etykieta": "Akapit #1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona używa wyłącznie plików niezbędnych do jej działania. Jeżeli zostanie na niej uruchomiona analityka lub mapy zewnętrznego dostawcy, uzupełnimy tę sekcję o szczegóły: {administrator.cookies}."
+  },
+  {
+    "klucz": "tresci.rekrutacja.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zapisz dziecko do Gwiazdeczki"
+  },
+  {
+    "klucz": "tresci.rekrutacja.hero.wiekInfo",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "wiekInfo",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przyjmujemy dzieci od 1. roku życia (żłobek) do 6 lat (przedszkole) — aktualną liczbę wolnych miejsc sprawdzisz, dzwoniąc do wybranej placówki."
+  },
+  {
+    "klucz": "tresci.rekrutacja.hero.cta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Przycisk (CTA)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wypełnij formularz"
+  },
+  {
+    "klucz": "tresci.rekrutacja.kroki.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jak wygląda zapisanie dziecka?"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Formularz zgłoszeniowy"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.imieNazwisko",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "imieNazwisko",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Imię i nazwisko rodzica"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.telefon",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Telefon",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Numer telefonu"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.email",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "E-mail",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Adres e-mail"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.placowka",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "placowka",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wybierz placówkę"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.rodzaj",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "rodzaj",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Rodzaj placówki"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.rodzajZlobek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "rodzajZlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.rodzajPrzedszkole",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "rodzajPrzedszkole",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.wiek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "wiek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wiek dziecka / planowany start"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.pola.wiadomosc",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "wiadomosc",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wiadomość (opcjonalnie)"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.placeholdery.wybierzPlacowke",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "wybierzPlacowke",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wybierz placówkę"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.placeholdery.imieNazwisko",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "imieNazwisko",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "np. Anna Kowalska"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.placeholdery.telefon",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Telefon",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "+48 000 000 000"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.placeholdery.email",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "E-mail",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "email@przyklad.pl"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.placeholdery.wiek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "wiek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "np. 3 lata"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.placeholdery.wiadomosc",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "wiadomosc",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Czy Twoje dziecko ma specjalne potrzeby lub diety?"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.zgodaRodo",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "zgodaRodo",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyrażam zgodę na przetwarzanie moich danych osobowych w celu kontaktu w sprawie rekrutacji."
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.zgodaRodoLink",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "zgodaRodoLink",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Polityka prywatności"
+  },
+  {
+    "klucz": "tresci.rekrutacja.formularz.przycisk",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Przycisk",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyślij zgłoszenie"
+  },
+  {
+    "klucz": "tresci.rekrutacja.kontaktBezposredni.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wolisz porozmawiać?"
+  },
+  {
+    "klucz": "tresci.rekrutacja.kontaktBezposredni.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zadzwoń bezpośrednio do wybranej placówki — odpowiemy na wszystkie pytania od ręki."
+  },
+  {
+    "klucz": "tresci.rekrutacja.pomoc.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Potrzebujesz pomocy?"
+  },
+  {
+    "klucz": "tresci.rekrutacja.pomoc.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przygotowaliśmy listę najczęściej zadawanych pytań, aby ułatwić Ci proces decyzji."
+  },
+  {
+    "klucz": "tresci.rekrutacja.pomoc.link",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Etykieta linku",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przejdź do FAQ"
+  },
+  {
+    "klucz": "tresci.rekrutacja.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wnętrze placówki Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.rekrutacja.faq.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Nagłówek sekcji",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Najczęstsze pytania"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole i żłobek, w którym Twoje dziecko rozbłyśnie"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.hero.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Podtytuł",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Prywatne przedszkola i żłobki w Kraśniku, Janowie Lubelskim i Wierzbicy. Od 2016 roku."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.hero.opisZdjecia",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Opis zdjęcia (alt)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Uśmiechnięte dzieci w sali Gwiazdeczki"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.paskZaufania.0.etykieta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Etykieta (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Od 2016 roku"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.paskZaufania.1.etykieta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Etykieta (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Placówki"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.paskZaufania.2.etykieta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Etykieta (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wychowanków"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.paskZaufania.3.etykieta",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Etykieta (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Opiekunów"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.placowkiNaglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "placowkiNaglowek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Znajdź Gwiazdeczkę blisko siebie"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.oferta.zlobek.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek (1–3 lata)"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.oferta.zlobek.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Troskliwa opieka w bezpiecznym otoczeniu — wspieramy pierwsze kroki w rozwoju Twojego dziecka."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.oferta.zlobek.href",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Adres linku (URL)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "/oferta/zlobek"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.oferta.przedszkole.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Nagłówek (tytuł)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole (2,5–6 lat)"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.oferta.przedszkole.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przygotowujemy dzieci do szkoły przez zabawę, naukę i odkrywanie świata pełnego gwiazdek."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.oferta.przedszkole.href",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Adres linku (URL)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "/oferta/przedszkole"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.dlaczegoNaglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "dlaczegoNaglowek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dlaczego Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.0.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Klucz (techniczny) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "grupy"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.0.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Nagłówek (tytuł) (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Małe grupy"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.0.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Opis (#1)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Indywidualne podejście do każdego malucha dzięki kameralnym grupom."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.1.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Klucz (techniczny) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "kadra"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.1.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Nagłówek (tytuł) (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Doświadczona kadra"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.1.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Opis (#2)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasze opiekunki i nauczycielki to pasjonatki pracy z dziećmi."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.2.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Klucz (techniczny) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "atmosfera"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.2.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Nagłówek (tytuł) (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Domowa atmosfera"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.2.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Opis (#3)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ciepłe, przytulne wnętrza, w których dziecko czuje się jak w domu."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.3.klucz",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Klucz (techniczny) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zajecia"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.3.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Nagłówek (tytuł) (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zajęcia dodatkowe"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.wyrozniki.3.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Opis (#4)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Język angielski, rytmika i zajęcia sportowe w naszej ofercie."
+  },
+  {
+    "klucz": "funkcje.etykietaTypu.przedszkole",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "etykietaTypu",
+    "etykieta": "przedszkole",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole"
+  },
+  {
+    "klucz": "funkcje.etykietaTypu.zlobek",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "etykietaTypu",
+    "etykieta": "zlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek"
+  },
+  {
+    "klucz": "funkcje.etykietaTypu.przedszkole-i-zlobek",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "etykietaTypu",
+    "etykieta": "przedszkole-i-zlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole + Żłobek"
+  },
+  {
+    "klucz": "funkcje.etykietaTypuOpisowa.przedszkole",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "etykietaTypuOpisowa",
+    "etykieta": "przedszkole",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "przedszkole"
+  },
+  {
+    "klucz": "funkcje.etykietaTypuOpisowa.zlobek",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "etykietaTypuOpisowa",
+    "etykieta": "zlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "żłobek"
+  },
+  {
+    "klucz": "funkcje.etykietaTypuOpisowa.przedszkole-i-zlobek",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "etykietaTypuOpisowa",
+    "etykieta": "przedszkole-i-zlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "przedszkole i żłobek"
+  },
+  {
+    "klucz": "funkcje.zakresWieku.przedszkole",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "zakresWieku",
+    "etykieta": "przedszkole",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "2,5–6 lat"
+  },
+  {
+    "klucz": "funkcje.zakresWieku.zlobek",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "zakresWieku",
+    "etykieta": "zlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "1–3 lata"
+  },
+  {
+    "klucz": "funkcje.zakresWieku.przedszkole-i-zlobek",
+    "sekcja": "2. TEKSTY OGÓLNE",
+    "grupa": "zakresWieku",
+    "etykieta": "przedszkole-i-zlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "1–6 lat"
+  },
+  {
+    "klucz": "tresci.seo.layout.tytulDomyslny",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł domyślny (layout)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole i Żłobek Gwiazdeczka — Kraśnik, Janów Lubelski, Wierzbica"
+  },
+  {
+    "klucz": "tresci.seo.layout.tytulSzablon",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Szablon tytułu (%s)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "%s | Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.seo.layout.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Prywatne przedszkola i żłobki Gwiazdeczka — 4 placówki na Lubelszczyźnie: Kraśnik, Kraśnik Fabryczny, Janów Lubelski i Wierzbica. Działamy od 2016 roku. Zapisz dziecko!"
+  },
+  {
+    "klucz": "tresci.seo.galeria.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Galeria — Przedszkole i Żłobek Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.seo.galeria.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz nasze sale, place zabaw i codzienne życie w placówkach Gwiazdeczki."
+  },
+  {
+    "klucz": "tresci.seo.kontakt.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kontakt — Przedszkole i Żłobek Gwiazdeczka | Kraśnik, Janów Lubelski, Wierzbica"
+  },
+  {
+    "klucz": "tresci.seo.kontakt.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Skontaktuj się z Gwiazdeczką — telefony, adresy i godziny otwarcia wszystkich 4 placówek: Kraśnik, Kraśnik Fabryczny, Janów Lubelski, Wierzbica."
+  },
+  {
+    "klucz": "tresci.seo.oNas.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "O nas — Od 2016 roku"
+  },
+  {
+    "klucz": "tresci.seo.oNas.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Poznaj Gwiazdeczkę — sieć prywatnych przedszkoli i żłobków na Lubelszczyźnie. Działamy od 2016 roku w 4 placówkach. Nasza historia, misja i kadra."
+  },
+  {
+    "klucz": "tresci.seo.ofertaPrzedszkole.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole — oferta"
+  },
+  {
+    "klucz": "tresci.seo.ofertaPrzedszkole.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Prywatne przedszkole Gwiazdeczka — zajęcia edukacyjne, język angielski, rytmika, małe grupy i domowa atmosfera. Sprawdź ofertę i plan dnia."
+  },
+  {
+    "klucz": "tresci.seo.ofertaZlobek.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek — oferta"
+  },
+  {
+    "klucz": "tresci.seo.ofertaZlobek.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Prywatny żłobek Gwiazdeczka — troskliwa opieka nad maluszkami, program adaptacji, małe grupy. Placówki w Kraśniku, Janowie Lubelskim i Wierzbicy."
+  },
+  {
+    "klucz": "tresci.seo.placowkiLista.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasze placówki — Kraśnik, Kraśnik Fabryczny, Janów Lubelski, Wierzbica"
+  },
+  {
+    "klucz": "tresci.seo.placowkiLista.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "4 placówki Gwiazdeczki na Lubelszczyźnie — znajdź przedszkole lub żłobek najbliżej siebie: Kraśnik, Kraśnik Fabryczny, Janów Lubelski, Wierzbica."
+  },
+  {
+    "klucz": "tresci.seo.placowka.tytulSzablon",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Szablon tytułu (%s)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "{typ} {miasto} — {ulica}"
+  },
+  {
+    "klucz": "tresci.seo.placowka.opisSzablon",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Szablon opisu SEO",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Prywatne {typOpisowy} Gwiazdeczka, {adres}. Godziny {godziny}, małe grupy, domowa atmosfera. Zadzwoń: {telefon} lub zapisz dziecko online."
+  },
+  {
+    "klucz": "tresci.seo.politykaPrywatnosci.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Polityka prywatności — Przedszkole i Żłobek Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.seo.politykaPrywatnosci.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Jak Gwiazdeczka przetwarza dane osobowe przesłane przez formularz kontaktowy i rekrutacyjny — cel, podstawa prawna, okres przechowywania i Twoje prawa."
+  },
+  {
+    "klucz": "tresci.seo.rekrutacja.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zapisy do przedszkola i żłobka — Rekrutacja"
+  },
+  {
+    "klucz": "tresci.seo.rekrutacja.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zapisz dziecko do przedszkola lub żłobka Gwiazdeczka — Kraśnik, Janów Lubelski, Wierzbica. Rekrutacja trwa cały rok. Wypełnij formularz online!"
+  },
+  {
+    "klucz": "tresci.seo.organizacja.nazwa",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Nazwa organizacji (JSON-LD)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.rekrutacja.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.rekrutacja.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Rekrutacja"
+  },
+  {
+    "klucz": "tresci.ui.marka",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Marka (logo)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka"
+  },
+  {
+    "klucz": "tresci.ui.okruszkiAria",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Okruszki: etykieta czytnika",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Okruszki"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.ariaGlowna",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Aria: nawigacja główna",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nawigacja główna"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.ariaMobilna",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Aria: nawigacja mobilna",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nawigacja mobilna"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.otworzMenu",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Aria: otwórz menu",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Otwórz menu"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.zamknijMenu",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Aria: zamknij menu",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zamknij menu"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.grupaOferta",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Menu: grupa Oferta",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Oferta"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.grupaPlacowki",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Menu: grupa Placówki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Placówki"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.wszystkiePlacowki",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Menu: wszystkie placówki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wszystkie placówki"
+  },
+  {
+    "klucz": "tresci.ui.linki.oNas",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "oNas",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "O nas"
+  },
+  {
+    "klucz": "tresci.ui.linki.przedszkole",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "przedszkole",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole"
+  },
+  {
+    "klucz": "tresci.ui.linki.zlobek",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "zlobek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek"
+  },
+  {
+    "klucz": "tresci.ui.linki.ofertaPrzedszkola",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "ofertaPrzedszkola",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Oferta przedszkola"
+  },
+  {
+    "klucz": "tresci.ui.linki.ofertaZlobka",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "ofertaZlobka",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Oferta żłobka"
+  },
+  {
+    "klucz": "tresci.ui.linki.rekrutacja",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "rekrutacja",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Rekrutacja"
+  },
+  {
+    "klucz": "tresci.ui.linki.galeria",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "galeria",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Galeria"
+  },
+  {
+    "klucz": "tresci.ui.linki.kontakt",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "kontakt",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Kontakt"
+  },
+  {
+    "klucz": "tresci.ui.linki.politykaPrywatnosci",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "politykaPrywatnosci",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Polityka prywatności"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.zapiszDziecko",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "zapiszDziecko",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zapisz dziecko"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.naszePlacowki",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "naszePlacowki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nasze placówki"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.skontaktuj",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "skontaktuj",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Skontaktuj się z nami"
+  },
+  {
+    "klucz": "tresci.ui.stopka.naSkroty",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Stopka: nagłówek linków",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Na skróty"
+  },
+  {
+    "klucz": "tresci.ui.stopka.emailLabel",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Stopka: etykieta e-mail",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "E-mail:"
+  },
+  {
+    "klucz": "tresci.ui.stopka.prawa",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Stopka: prawa autorskie",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wszystkie prawa zastrzeżone."
+  },
+  {
+    "klucz": "tresci.ui.mapa.placowek",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Tytuł mapy placówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Mapa placówek Gwiazdeczki"
+  },
+  {
+    "klucz": "tresci.ui.mapa.dojazd",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Tytuł mapy dojazdu",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Mapa dojazdu"
+  },
+  {
+    "klucz": "tresci.ui.mapa.wspolrzedne",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Słowo „współrzędne” (mapa)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "współrzędne"
+  },
+  {
+    "klucz": "tresci.ui.kartaKontakt.adres",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Karta: etykieta adres",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Adres"
+  },
+  {
+    "klucz": "tresci.ui.kartaKontakt.email",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Karta: etykieta e-mail",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "E-mail"
+  },
+  {
+    "klucz": "tresci.ui.kartaKontakt.godziny",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Karta: etykieta godziny",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Godziny otwarcia"
+  },
+  {
+    "klucz": "tresci.ui.formularz.honeypot",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Antyspam (ukryte pole)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie wypełniaj tego pola"
+  },
+  {
+    "klucz": "tresci.ui.placeholderZdjecia",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Słowo „zdjęcie” w placeholderze",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zdjęcie"
+  },
+  {
+    "klucz": "tresci.ui.najwazniejszeInfo",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Aria: najważniejsze informacje",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Najważniejsze informacje"
+  },
+  {
+    "klucz": "tresci.ui.sekcje.galeriaZdjecia",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Nagłówek: zdjęcia placówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zdjęcia naszych placówek"
+  },
+  {
+    "klucz": "tresci.ui.sekcje.listaPlacowek",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Nagłówek: lista placówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Lista placówek"
+  },
+  {
+    "klucz": "tresci.oNas.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.oNas.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "oNas",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "O nas"
+  }
+]
