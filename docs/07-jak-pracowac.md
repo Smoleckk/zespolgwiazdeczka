@@ -11,9 +11,13 @@ przedszkole_gwiazdeczka/
 │   ├── strony/*.md             ← specyfikacje podstron
 │   └── makiety/                ← zatwierdzone makiety ze Stitcha
 │       └── ZATWIERDZONE.md     ← finalne kolory, fonty, zasady designu
-├── przedszkole-gwiazdeczka-fe/ ← aplikacja Next.js (osobne repo git)
+├── przedszkole-gwiazdeczka-fe/ ← aplikacja Next.js
 └── .claude/skills/             ← skille (komendy /nazwa w Claude Code)
 ```
+
+Całość (dokumentacja + kod) leży w **jednym repozytorium git** zainicjowanym
+w katalogu głównym — spec i implementacja trafiają do tego samego commita.
+Hosting, domena i indeksowanie: `08-wdrozenie.md`.
 
 Sesje Claude Code uruchamiaj w katalogu głównym `przedszkole_gwiazdeczka/`
 (skille i dokumentacja są widoczne stąd).

@@ -1,0 +1,15 @@
+# Zmienne dla LOKALNEGO podglądu w runtime Workers (`npm run cf:preview`).
+# Runtime Workers nie czyta `.env.local` — te same wartości muszą być tutaj.
+# Skopiuj do `.dev.vars` i uzupełnij; `.dev.vars` NIE trafia do repozytorium.
+#
+# Na produkcji tych wartości NIE wpisuje się do wrangler.jsonc — ustawia się je
+# jako sekrety Workera:
+#   npx wrangler secret put RESEND_API_KEY
+#   npx wrangler secret put CONTACT_EMAIL_TO
+#   npx wrangler secret put CONTACT_EMAIL_FROM
+
+NEXTJS_ENV=development
+
+RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxxxxx
+CONTACT_EMAIL_TO=biuro@twoja-domena.pl
+CONTACT_EMAIL_FROM=Gwiazdeczka <formularz@twoja-domena.pl>

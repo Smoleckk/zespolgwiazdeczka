@@ -3,7 +3,7 @@ import { Nunito_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, indeksowanieWlaczone } from "@/lib/site";
 import { seo } from "@/data/tresci";
 
 const nunitoSans = Nunito_Sans({
@@ -25,6 +25,8 @@ export const metadata: Metadata = {
     template: seo.layout.tytulSzablon,
   },
   description: seo.layout.opis,
+  // Druga warstwa blokady obok robots.txt — łapie crawlery wchodzące z linku.
+  ...(indeksowanieWlaczone ? {} : { robots: { index: false, follow: false } }),
 };
 
 export default function RootLayout({
