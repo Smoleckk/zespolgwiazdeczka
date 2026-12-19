@@ -1,154 +1,58 @@
-// (Prze)buduje arkusz-źródło `docs/tresci-aplikacji.xlsx` ze STRUKTURY
-// (`scripts/tresci-meta.json`). SCALA z istniejącym arkuszem: dla kluczy, które
-// już są w Excelu, zachowuje wpisaną tam Wartość i Status — dokłada tylko NOWE
-// wiersze (np. po dopisaniu strony do meta). Dzięki temu bezpiecznie wołać po
-// rozszerzeniu meta; ręczne zmiany treści w Excelu nie giną.
-import ExcelJS from "exceljs";
-import { readFileSync, existsSync } from "node:fs";
+// Dokłada do plików Excela w `../docs/` wiersze dla NOWYCH kluczy z
+// `scripts/tresci-meta.json` (np. po dopisaniu strony). To `npm run tresci:reset-excel`.
+// Niczego nie nadpisuje ani nie usuwa: istniejące teksty, odpowiedzi i statusy zostają.
+// Nowy wiersz trafia na koniec właściwej zakładki (`zakladkaDla` w lib-arkusz.mjs):
+// zdjęcia do zdjecia-do-zebrania, dokumenty do pliki-do-zebrania, reszta do tresci-aplikacji.
+// Opcjonalne pola wpisu w meta: `zakladka`, `pytanie`, `pilnosc` (Konieczne | Ważne | Może poczekać).
+// Te pliki muszą być zamknięte w Excelu.
+import { naglowek, nazwaPliku, wczytajArkusze, wczytajMeta, wiersze, zakladkaDla } from "./lib-arkusz.mjs";
 
-const liscie = JSON.parse(readFileSync("scripts/tresci-meta.json", "utf8"));
-const OUT = "docs/tresci-aplikacji.xlsx";
-
-// Wczytaj istniejącą treść (klucz → { wartosc, status }), by ją zachować.
-const istniejace = new Map();
-if (existsSync(OUT)) {
-  const stary = new ExcelJS.Workbook();
-  await stary.xlsx.readFile(OUT);
-  const ark = stary.getWorksheet("Treści");
-  ark?.eachRow((row, nr) => {
-    if (nr === 1) return;
-    const k = row.getCell(3).value;
-    if (k) istniejace.set(String(k).trim(), { wartosc: row.getCell(6).value, status: String(row.getCell(5).value ?? "").trim() });
-  });
+const arkusze = await wczytajArkusze();
+const obecne = wiersze(arkusze);
+const zmienione = new Set();
+const klucze = new Set(obecne.map((w) => w.klucz));
+const nowe = wczytajMeta().filter((m) => !klucze.has(m.klucz));
+if (nowe.length === 0) {
+  console.log("Arkusze są kompletne — nie ma nowych kluczy do dołożenia.");
+  process.exit(0);
 }
 
-const STATUSY = ["DO UZUPEŁNIENIA", "PRZYKŁADOWE (do potwierdzenia)", "GOTOWE"];
-const RANK = {
-  "1. FAKTY — do potwierdzenia przez dyrekcję": 1,
-  "2. TEKSTY OGÓLNE": 2,
-  "3. TEKSTY STRON": 3,
-  "4. SEO / meta stron": 4,
-  "5. INTERFEJS": 5,
-};
-liscie.sort((a, b) => (RANK[a.sekcja] - RANK[b.sekcja]) || 0); // stabilne w obrębie sekcji
+/** Podpis zdjęcia galerii trafia tam, gdzie jego plik — placówkę zna tylko `src`. */
+const meta = new Map(wczytajMeta().map((m) => [m.klucz, m]));
+const wartoscObok = (m) => String(meta.get(m.klucz.replace(/\.opis$/, ".src"))?.wartosc ?? m.wartosc ?? "");
 
-const wb = new ExcelJS.Workbook();
-wb.creator = "Gwiazdeczka — pipeline treści";
-
-/* ---------- Arkusz: Instrukcja ---------- */
-const ins = wb.addWorksheet("Instrukcja");
-ins.getColumn(1).width = 110;
-const linie = [
-  ["Treści aplikacji Gwiazdeczka — jedno źródło prawdy", 16, true, "1F3A5F", "FFFFFF"],
-  ["", 8, false],
-  ["Ten arkusz to JEDYNE miejsce, w którym edytuje się teksty strony.", 11, true],
-  ["Po zmianach uruchom w projekcie:  npm run tresci  — wygeneruje plik dla aplikacji.", 11, false],
-  ["", 6, false],
-  ["Kolumny:", 12, true, "D6E4F0"],
-  ["• Sekcja / Grupa — gdzie dany tekst należy (nie edytuj).", 11, false],
-  ["• Klucz, Typ — techniczne, NIE zmieniaj (łączą tekst z aplikacją).", 11, false],
-  ["• Etykieta — po ludzku, co to za tekst.", 11, false],
-  ["• Wartość — TU wpisujesz/poprawiasz tekst.", 11, false],
-  ["• Status — tylko dla sekcji FAKTY: DO UZUPEŁNIENIA → PRZYKŁADOWE → GOTOWE.", 11, false],
-  ["", 6, false],
-  ["Sekcje:", 12, true, "D6E4F0"],
-  ["1. FAKTY — dane do potwierdzenia przez dyrekcję (adresy, telefony, godziny, ceny, zdjęcia).", 11, false],
-  ["   Dopóki którykolwiek fakt nie ma statusu GOTOWE, strona nie jest gotowa do publikacji.", 11, false],
-  ["2. TEKSTY OGÓLNE — stopka, wezwania do kontaktu, komunikaty formularza, etykiety typów.", 11, false],
-  ["3. TEKSTY STRON — nagłówki i akapity poszczególnych podstron.", 11, false],
-  ["", 6, false],
-  ["Uwaga: puste pole Wartość przy Typ = null oznacza świadomy brak (np. profil, którego nie ma).", 10, false, null, "8A6D00"],
-];
-linie.forEach(([txt, size, bold, fill, font], i) => {
-  const r = ins.getRow(i + 1);
-  const cell = r.getCell(1);
-  cell.value = txt;
-  cell.font = { size, bold: !!bold, color: { argb: "FF" + (font || "000000") } };
-  cell.alignment = { wrapText: true, vertical: "middle", indent: 1 };
-  if (fill) cell.fill = { type: "pattern", pattern: "solid", fgColor: { argb: "FF" + fill } };
-  r.height = size > 12 ? 26 : 18;
-});
-
-/* ---------- Arkusz: Treści ---------- */
-const ws = wb.addWorksheet("Treści", { views: [{ state: "frozen", ySplit: 1 }] });
-const KOLUMNY = [
-  { header: "Sekcja", key: "sekcja", width: 20 },
-  { header: "Grupa", key: "grupa", width: 18 },
-  { header: "Klucz", key: "klucz", width: 40 },
-  { header: "Etykieta", key: "etykieta", width: 24 },
-  { header: "Status", key: "status", width: 22 },
-  { header: "Wartość", key: "wartosc", width: 70 },
-  { header: "Typ", key: "typ", width: 9 },
-  { header: "Uwagi", key: "uwagi", width: 24 },
-];
-ws.columns = KOLUMNY;
-
-const naglowek = ws.getRow(1);
-naglowek.height = 22;
-naglowek.eachCell((cell) => {
-  cell.font = { bold: true, color: { argb: "FFFFFFFF" } };
-  cell.fill = { type: "pattern", pattern: "solid", fgColor: { argb: "FF1F3A5F" } };
-  cell.alignment = { vertical: "middle", horizontal: "center" };
-});
-
-const KOLOR_SEKCJI = {
-  "1. FAKTY — do potwierdzenia przez dyrekcję": "FFFDE9D0",
-  "2. TEKSTY OGÓLNE": "FFEAF6EC",
-  "3. TEKSTY STRON": "FFE8F1FB",
-  "4. SEO / meta stron": "FFF3ECFA",
-  "5. INTERFEJS": "FFFDF1F1",
-};
-const KOLOR_STATUSU = {
-  "DO UZUPEŁNIENIA": "FFF8CBAD",
-  "PRZYKŁADOWE (do potwierdzenia)": "FFFFF2CC",
-  GOTOWE: "FFD9EAD3",
-};
-
-let poprzGrupa = null;
-for (const l of liscie) {
-  const istn = istniejace.get(l.klucz);
-  const wartosc = istn !== undefined
-    ? (istn.wartosc ?? "")
-    : l.typ === "boolean" ? (l.wartosc === true || l.wartosc === "true")
-    : l.typ === "number" ? Number(l.wartosc)
-    : l.typ === "null" ? ""
-    : String(l.wartosc ?? "");
-  const status = istn?.status || l.status;
-  const row = ws.addRow({
-    sekcja: l.sekcja.replace(/^\d+\.\s*/, ""),
-    grupa: l.grupa,
-    klucz: l.klucz,
-    etykieta: l.etykieta,
-    status,
-    wartosc,
-    typ: l.typ,
-    uwagi: "",
-  });
-  const tloSekcji = KOLOR_SEKCJI[l.sekcja];
-  // delikatny pasek oddzielający grupy
-  const nowaGrupa = l.grupa !== poprzGrupa;
-  poprzGrupa = l.grupa;
-  row.eachCell((cell, col) => {
-    cell.alignment = { wrapText: true, vertical: "top" };
-    cell.border = { bottom: { style: "hair", color: { argb: "FFCCCCCC" } } };
-    if (col <= 4 || col === 7) cell.fill = { type: "pattern", pattern: "solid", fgColor: { argb: tloSekcji } };
-    if (col === 3 || col === 7) cell.font = { name: "Consolas", size: 9, color: { argb: "FF666666" } };
-    if (nowaGrupa) cell.border = { top: { style: "thin", color: { argb: "FF9DB7D0" } }, bottom: cell.border.bottom };
-  });
-  // Status: kolor + lista tylko dla FAKTÓW
-  const statusCell = row.getCell(5);
-  statusCell.fill = { type: "pattern", pattern: "solid", fgColor: { argb: KOLOR_STATUSU[status] || "FFFFFFFF" } };
-  statusCell.alignment = { vertical: "top", horizontal: "center", wrapText: true };
-  if (l.sekcja.startsWith("1.")) {
-    statusCell.dataValidation = {
-      type: "list", allowBlank: false,
-      formulae: [`"${STATUSY.join(",")}"`],
-      showErrorMessage: true, error: "Wybierz jeden ze statusów z listy.",
-    };
+for (const m of nowe) {
+  const cel = zakladkaDla(m.klucz, wartoscObok(m));
+  const { plik } = cel;
+  const nazwa = m.zakladka ?? cel.zakladka;
+  const ws = arkusze.find((a) => a.plik === plik).wb.getWorksheet(nazwa);
+  zmienione.add(plik);
+  if (!ws) throw new Error(`Brak zakładki „${nazwa}" dla klucza ${m.klucz}`);
+  const { kol } = naglowek(ws);
+  const ostatni = ws.rowCount;
+  const wzor = ws.getRow(ostatni);
+  const row = ws.getRow(ostatni + 1);
+  for (let c = 1; c <= kol.typ; c++) row.getCell(c).style = { ...wzor.getCell(c).style };
+  row.getCell(kol.miejsce).value = m.etykieta;
+  row.getCell(kol.tekst).value =
+    m.typ === "boolean" ? (String(m.wartosc) === "true" ? "tak" : "nie")
+    : m.typ === "number" ? Number(m.wartosc)
+    : m.typ === "null" ? null
+    : String(m.wartosc ?? "");
+  row.getCell(kol.status).value = m.status;
+  row.getCell(kol.klucz).value = m.klucz;
+  row.getCell(kol.typ).value = m.typ;
+  if (m.pytanie) {
+    const numery = obecne.filter((w) => w.plik === plik && w.zakladka === nazwa).map((w) => Number(w.numer) || 0);
+    const nr = Math.max(0, ...numery) + 1;
+    obecne.push({ plik, zakladka: nazwa, numer: String(nr) });
+    row.getCell(kol.nr).value = nr;
+    row.getCell(kol.pytanie).value = m.pytanie;
+    row.getCell(kol.pilnosc).value = m.pilnosc ?? "Ważne";
   }
+  row.hidden = false;
+  row.commit();
+  console.log(`  + ${nazwaPliku(plik)} → ${nazwa}, wiersz ${ostatni + 1}: ${m.klucz}`);
 }
-
-ws.autoFilter = { from: "A1", to: "H1" };
-
-await wb.xlsx.writeFile(OUT);
-console.log("Zapisano", OUT, "|", liscie.length, "wierszy");
+for (const { plik, wb } of arkusze) if (zmienione.has(plik)) await wb.xlsx.writeFile(plik);
+console.log(`Dołożono ${nowe.length} wierszy. Teraz uruchom: npm run tresci`);

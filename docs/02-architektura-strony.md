@@ -18,13 +18,22 @@ Szczegółowa specyfikacja każdej podstrony: katalog `docs/strony/`.
 /rekrutacja                     Rekrutacja i zapisy (+ formularz zgłoszeniowy)
 /galeria                        Galeria (opcjonalnie w MVP — zależnie od zdjęć)
 /kontakt                        Kontakt (wszystkie placówki + formularz)
+/faq                            Pytania i odpowiedzi (zbiorczo, wszystkie sekcje FAQ)
+/pliki                          Pliki do pobrania (zgłoszenia, regulaminy, zgody)
 /polityka-prywatnosci           Polityka prywatności / RODO
 ```
 
 ## Nawigacja główna (nagłówek)
 
 `O nas` · `Oferta ▾ (Przedszkole / Żłobek)` · `Placówki ▾ (4 lokalizacje)` ·
-`Rekrutacja` · `Galeria` · `Kontakt`
+`Rekrutacja` · `Galeria` · `Dla rodziców ▾ (Pytania i odpowiedzi / Pliki do pobrania)` ·
+`Kontakt`
+
+Grupa `Dla rodziców` jest adresowana przede wszystkim do rodziców, których
+dzieci już chodzą do placówki (dokumenty i sprawy bieżące) — w odróżnieniu od
+reszty menu, która prowadzi rodzica rozważającego zapis. Wyjątkiem jest
+`Pytania i odpowiedzi`: obsługuje obie grupy, ale to jedyne miejsce w menu,
+w którym rodzic intuicyjnie szuka odpowiedzi na konkretne pytanie.
 
 Do tego w nagłówku: logo (link do `/`) i wyróżniony przycisk CTA **„Zapisz dziecko"**
 → `/rekrutacja`. Na mobile menu hamburgerowe.
@@ -33,7 +42,8 @@ Do tego w nagłówku: logo (link do `/`) i wyróżniony przycisk CTA **„Zapisz
 
 - Logo + jedno zdanie o sieci („Prywatne przedszkola i żłobki na Lubelszczyźnie od 2016 r.")
 - 4 kolumny placówek: nazwa miasta, adres, telefon (klikalne `tel:`)
-- Szybkie linki: Oferta, Rekrutacja, Kontakt, Polityka prywatności
+- Szybkie linki: Oferta, Rekrutacja, Pytania i odpowiedzi, Pliki do pobrania,
+  Kontakt, Polityka prywatności
 - Link do social media `[DO UZUPEŁNIENIA — czy placówka ma Facebooka?]`
 
 ## Przegląd podstron
@@ -49,6 +59,8 @@ Do tego w nagłówku: logo (link do `/`) i wyróżniony przycisk CTA **„Zapisz
 | Rekrutacja | Konwersja: jak zapisać dziecko + formularz | MVP | `strony/rekrutacja.md` |
 | Kontakt | Wszystkie dane kontaktowe + formularz + mapy | MVP | `strony/kontakt.md` |
 | Galeria | Zdjęcia budują zaufanie rodziców | MVP jeśli będą zdjęcia | `strony/galeria.md` |
+| Pytania i odpowiedzi | Jedno miejsce na wszystkie FAQ; odciąża telefon | MVP | `strony/faq.md` |
+| Pliki do pobrania | Dokumenty dla rodziców w jednym miejscu, odciąża telefon | MVP jeśli dyrekcja da pliki | `strony/pliki.md` |
 | Polityka prywatności | Wymóg prawny (formularze = dane osobowe) | MVP | tekst prawny, bez speca |
 
 ## Kluczowe ścieżki użytkownika

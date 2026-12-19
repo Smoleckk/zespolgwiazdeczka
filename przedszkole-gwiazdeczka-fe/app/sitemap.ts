@@ -9,8 +9,9 @@ const trasyStatyczne = [
   "/oferta/zlobek",
   "/placowki",
   "/rekrutacja",
-  "/galeria",
   "/kontakt",
+  "/faq",
+  "/pliki",
   "/polityka-prywatnosci",
 ];
 

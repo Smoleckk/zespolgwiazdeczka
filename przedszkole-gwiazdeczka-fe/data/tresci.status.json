@@ -1,1071 +1,2565 @@
 {
   "podsumowanie": {
-    "wygenerowano": "2026-07-27T10:01:16.295Z",
-    "wierszy": 646,
-    "fakty": 312,
-    "doUzupelnienia": 4,
-    "przykladowe": 208,
-    "gotowe": 100
+    "wygenerowano": "2026-12-19T17:56:07.599Z",
+    "wierszy": 835,
+    "fakty": 444,
+    "doUzupelnienia": 69,
+    "przykladowe": 249,
+    "gotowe": 126,
+    "odpowiedziDoPrzeniesienia": 0,
+    "zdjecia": {
+      "sa": 0,
+      "brakuje": 44
+    },
+    "dokumenty": {
+      "sa": 0,
+      "brakuje": 20
+    }
   },
+  "doPrzeniesienia": [],
   "doPoprawy": [
     {
       "klucz": "dane.administratorDanych.dane",
-      "etykieta": "dane",
+      "etykieta": "Administrator danych",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Polityka prywatności",
+      "wiersz": 6,
       "status": "DO UZUPEŁNIENIA"
     },
     {
       "klucz": "dane.administratorDanych.iod",
-      "etykieta": "iod",
+      "etykieta": "Inspektor ochrony danych",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Polityka prywatności",
+      "wiersz": 7,
       "status": "DO UZUPEŁNIENIA"
     },
     {
       "klucz": "dane.administratorDanych.okresPrzechowywania",
-      "etykieta": "okresPrzechowywania",
+      "etykieta": "Jak długo trzymacie zgłoszenia",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Polityka prywatności",
+      "wiersz": 8,
       "status": "DO UZUPEŁNIENIA"
     },
     {
       "klucz": "dane.administratorDanych.cookies",
       "etykieta": "cookies",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Polityka prywatności",
+      "wiersz": 12,
       "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikPrzedszkole.kartaPodtytul",
-      "etykieta": "kartaPodtytul",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.0.zdjecia.karta",
+      "etykieta": "brak zdjęcia public/placowki/krasnik-karta.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 8,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikPrzedszkole.pozycje.0.kwota",
-      "etykieta": "Kwota (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.0.zdjecia.budynek",
+      "etykieta": "brak zdjęcia public/placowki/krasnik-budynek.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 6,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikPrzedszkole.pozycje.1.kwota",
-      "etykieta": "Kwota (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.0.zdjecia.wnetrze",
+      "etykieta": "brak zdjęcia public/placowki/krasnik-wnetrze.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 7,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikPrzedszkole.pozycje.2.kwota",
-      "etykieta": "Kwota (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.1.zdjecia.karta",
+      "etykieta": "brak zdjęcia public/placowki/krasnik-fabryczny-karta.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 8,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikPrzedszkole.znizka",
-      "etykieta": "Zniżka",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.1.zdjecia.budynek",
+      "etykieta": "brak zdjęcia public/placowki/krasnik-fabryczny-budynek.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 6,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikPrzedszkole.uwaga",
-      "etykieta": "Uwaga",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.1.zdjecia.wnetrze",
+      "etykieta": "brak zdjęcia public/placowki/krasnik-fabryczny-wnetrze.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 7,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikZlobek.kartaPodtytul",
-      "etykieta": "kartaPodtytul",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.2.zdjecia.karta",
+      "etykieta": "brak zdjęcia public/placowki/janow-lubelski-karta.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 8,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikZlobek.pozycje.0.kwota",
-      "etykieta": "Kwota (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.2.zdjecia.budynek",
+      "etykieta": "brak zdjęcia public/placowki/janow-lubelski-budynek.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 6,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikZlobek.pozycje.1.kwota",
-      "etykieta": "Kwota (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.2.zdjecia.wnetrze",
+      "etykieta": "brak zdjęcia public/placowki/janow-lubelski-wnetrze.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 7,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikZlobek.pozycje.2.kwota",
-      "etykieta": "Kwota (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.3.zdjecia.karta",
+      "etykieta": "brak zdjęcia public/placowki/wierzbica-karta.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 8,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.cennikZlobek.uwaga",
-      "etykieta": "Uwaga",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.3.zdjecia.budynek",
+      "etykieta": "brak zdjęcia public/placowki/wierzbica-budynek.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 6,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.daneFirmy.nazwa",
-      "etykieta": "Nazwa",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.placowki.3.zdjecia.wnetrze",
+      "etykieta": "brak zdjęcia public/placowki/wierzbica-wnetrze.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 7,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.daneFirmy.nip",
-      "etykieta": "NIP",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.zdjeciaGalerii.0.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-1.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 11,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.daneFirmy.adresSiedziby.0",
-      "etykieta": "adresSiedziby #1",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.zdjeciaGalerii.1.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-2.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 13,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
-      "klucz": "dane.daneFirmy.adresSiedziby.1",
-      "etykieta": "adresSiedziby #2",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
+      "klucz": "dane.zdjeciaGalerii.2.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-3.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 15,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.3.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-4.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 17,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.4.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-5.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 19,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.5.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-6.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 21,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.6.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-fabryczny-1.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 11,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.7.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-fabryczny-2.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 13,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.8.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-fabryczny-3.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 15,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.9.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-fabryczny-4.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 17,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.10.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-fabryczny-5.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 19,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.11.src",
+      "etykieta": "brak zdjęcia public/galeria/krasnik-fabryczny-6.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 21,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.12.src",
+      "etykieta": "brak zdjęcia public/galeria/janow-lubelski-1.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 11,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.13.src",
+      "etykieta": "brak zdjęcia public/galeria/janow-lubelski-2.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 13,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.14.src",
+      "etykieta": "brak zdjęcia public/galeria/janow-lubelski-3.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 15,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.15.src",
+      "etykieta": "brak zdjęcia public/galeria/janow-lubelski-4.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 17,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.16.src",
+      "etykieta": "brak zdjęcia public/galeria/janow-lubelski-5.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 19,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.17.src",
+      "etykieta": "brak zdjęcia public/galeria/janow-lubelski-6.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 21,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.18.src",
+      "etykieta": "brak zdjęcia public/galeria/wierzbica-1.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 11,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.19.src",
+      "etykieta": "brak zdjęcia public/galeria/wierzbica-2.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 13,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.20.src",
+      "etykieta": "brak zdjęcia public/galeria/wierzbica-3.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 15,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.21.src",
+      "etykieta": "brak zdjęcia public/galeria/wierzbica-4.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 17,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.22.src",
+      "etykieta": "brak zdjęcia public/galeria/wierzbica-5.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 19,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaGalerii.23.src",
+      "etykieta": "brak zdjęcia public/galeria/wierzbica-6.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 21,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.homeHero",
+      "etykieta": "brak zdjęcia public/strony/home-hero.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 6,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.oNasHistoria",
+      "etykieta": "brak zdjęcia public/strony/o-nas-historia.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 7,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.oNasKadra",
+      "etykieta": "brak zdjęcia public/strony/o-nas-kadra.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 8,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.przedszkoleHero",
+      "etykieta": "brak zdjęcia public/strony/przedszkole-hero.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 9,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.przedszkolePlanDnia",
+      "etykieta": "brak zdjęcia public/strony/przedszkole-plan-dnia.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 10,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.zlobekHero",
+      "etykieta": "brak zdjęcia public/strony/zlobek-hero.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 11,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.zlobekPlanDnia",
+      "etykieta": "brak zdjęcia public/strony/zlobek-plan-dnia.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 12,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.zdjeciaStron.rekrutacja",
+      "etykieta": "brak zdjęcia public/strony/rekrutacja.jpg",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wspólne",
+      "wiersz": 13,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.0.plik",
+      "etykieta": "brak dokumentu public/pliki/karta-zgloszenia-dziecka.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 9,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.1.plik",
+      "etykieta": "brak dokumentu public/pliki/wzor-umowy.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 13,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.2.plik",
+      "etykieta": "brak dokumentu public/pliki/lista-dokumentow-przy-zapisie.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 17,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.3.plik",
+      "etykieta": "brak dokumentu public/pliki/regulamin-przedszkola.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 22,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.4.plik",
+      "etykieta": "brak dokumentu public/pliki/regulamin-zlobka.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 26,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.5.plik",
+      "etykieta": "brak dokumentu public/pliki/statut.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 30,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.6.plik",
+      "etykieta": "brak dokumentu public/pliki/procedura-przyprowadzania-i-odbierania.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 34,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.7.plik",
+      "etykieta": "brak dokumentu public/pliki/procedura-w-razie-choroby.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 38,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.8.plik",
+      "etykieta": "brak dokumentu public/pliki/upowaznienie-do-odbioru-dziecka.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 43,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.9.plik",
+      "etykieta": "brak dokumentu public/pliki/zgoda-na-publikacje-zdjec.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 47,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.10.plik",
+      "etykieta": "brak dokumentu public/pliki/zgoda-na-wycieczki.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 51,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.11.plik",
+      "etykieta": "brak dokumentu public/pliki/oswiadczenie-o-stanie-zdrowia.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 55,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.12.plik",
+      "etykieta": "brak dokumentu public/pliki/zgoda-na-podanie-lekow.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 59,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.13.plik",
+      "etykieta": "brak dokumentu public/pliki/jadlospis.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 64,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.14.plik",
+      "etykieta": "brak dokumentu public/pliki/informacja-o-alergenach.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 68,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.15.plik",
+      "etykieta": "brak dokumentu public/pliki/zasady-odliczania-posilkow.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 72,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.16.plik",
+      "etykieta": "brak dokumentu public/pliki/standardy-ochrony-maloletnich.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 86,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.16.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 85,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.17.plik",
+      "etykieta": "brak dokumentu public/pliki/dofinansowanie-zlobkowe.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 77,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.18.plik",
+      "etykieta": "brak dokumentu public/pliki/znizka-na-rodzenstwo.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 81,
+      "status": "DO UZUPEŁNIENIA"
+    },
+    {
+      "klucz": "dane.pliki.19.plik",
+      "etykieta": "brak dokumentu public/pliki/informacja-o-przetwarzaniu-danych.pdf",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 90,
+      "status": "DO UZUPEŁNIENIA"
     },
     {
       "klucz": "dane.dofinansowania.opis",
-      "etykieta": "Opis",
+      "etykieta": "Dofinansowanie z ZUS",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 42,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.dofinansowania.lista.0",
-      "etykieta": "lista #1",
+      "etykieta": "↳ Dofinansowanie z ZUS",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 43,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.dofinansowania.lista.1",
-      "etykieta": "lista #2",
+      "etykieta": "↳ Dofinansowanie z ZUS",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 44,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.dyzurTelefoniczny",
-      "etykieta": "dyzurTelefoniczny",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.emailGlowny",
-      "etykieta": "emailGlowny",
+      "etykieta": "Godziny kontaktu",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kontakt",
+      "wiersz": 9,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqPrzedszkole.0.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#1)",
+      "etykieta": "Jak wygląda adaptacja dziecka?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 9,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqPrzedszkole.1.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#2)",
+      "etykieta": "Co zabrać do wyprawki?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 10,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqPrzedszkole.2.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#3)",
+      "etykieta": "Czy dziecko może odebrać ktoś inny niż rodzic?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 11,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqPrzedszkole.3.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#4)",
+      "etykieta": "Czy prowadzicie zajęcia w wakacje?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 12,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqPrzedszkole.4.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#5)",
+      "etykieta": "Jak rozliczane są nieobecności dziecka?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 13,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqRekrutacja.0.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#1)",
+      "etykieta": "Czy jest wpisowe?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 6,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqRekrutacja.1.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#2)",
+      "etykieta": "Zniżka na rodzeństwo",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 48,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqRekrutacja.2.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#3)",
+      "etykieta": "Czy można przyjść zobaczyć placówkę przed zapisem?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 7,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqRekrutacja.3.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#4)",
+      "etykieta": "↳ odpowiedź w FAQ",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 46,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqZlobek.0.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#1)",
+      "etykieta": "Co gdy dziecko płacze przy rozstaniu?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqZlobek.1.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#2)",
+      "etykieta": "Jaka jest wyprawka do żłobka?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqZlobek.2.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#3)",
+      "etykieta": "Czy dziecko musi być odpieluchowane?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 17,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqZlobek.3.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#4)",
+      "etykieta": "Ile dzieci przypada na jedną opiekunkę?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqZlobek.4.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#5)",
+      "etykieta": "Co gdy maluch zachoruje?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.faqZlobek.5.odpowiedz",
-      "etykieta": "Odpowiedź (FAQ) (#6)",
+      "etykieta": "Czy odliczacie nieobecności?",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Pytania i odpowiedzi",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.grupyZlobek",
-      "etykieta": "grupyZlobek",
+      "etykieta": "Wielkość grup",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 7,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.komunikatSukcesuKontakt",
       "etykieta": "komunikatSukcesuKontakt",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kontakt",
+      "wiersz": 22,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.komunikatSukcesuRekrutacja",
       "etykieta": "komunikatSukcesuRekrutacja",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.0.tytul",
-      "etykieta": "Nagłówek (tytuł) (#1)",
+      "etykieta": "Krok 1",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.0.opis",
-      "etykieta": "Opis (#1)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.1.tytul",
-      "etykieta": "Nagłówek (tytuł) (#2)",
+      "etykieta": "Krok 2",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 17,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.1.opis",
-      "etykieta": "Opis (#2)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.2.tytul",
-      "etykieta": "Nagłówek (tytuł) (#3)",
+      "etykieta": "Krok 3",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.2.opis",
-      "etykieta": "Opis (#3)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.3.tytul",
-      "etykieta": "Nagłówek (tytuł) (#4)",
+      "etykieta": "Krok 4",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 21,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiAdaptacji.3.opis",
-      "etykieta": "Opis (#4)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 22,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiRekrutacji.0",
-      "etykieta": "krokiRekrutacji #1",
+      "etykieta": "Krok 1",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 10,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiRekrutacji.1",
-      "etykieta": "krokiRekrutacji #2",
+      "etykieta": "Krok 2",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 11,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiRekrutacji.2",
-      "etykieta": "krokiRekrutacji #3",
+      "etykieta": "Krok 3",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 12,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.krokiRekrutacji.3",
-      "etykieta": "krokiRekrutacji #4",
+      "etykieta": "Krok 4",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 13,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.odznakaNaboru",
-      "etykieta": "odznakaNaboru",
+      "etykieta": "Etykieta o naborze",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 6,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.osOtwarcia.0.rok",
-      "etykieta": "Rok (#1)",
+      "etykieta": "↳ rok na osi czasu (O nas)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.osOtwarcia.1.rok",
-      "etykieta": "Rok (#2)",
+      "etykieta": "↳ rok na osi czasu (O nas)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.osOtwarcia.2.rok",
-      "etykieta": "Rok (#3)",
+      "etykieta": "↳ rok na osi czasu (O nas)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.osOtwarcia.3.rok",
-      "etykieta": "Rok (#4)",
+      "etykieta": "↳ rok na osi czasu (O nas)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.placowki.0.slug",
-      "etykieta": "Slug (URL) (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.0.typ",
-      "etykieta": "Typ placówki (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.0.telefon",
-      "etykieta": "Telefon (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.0.email",
-      "etykieta": "E-mail (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.0.godzinyOtwarcia",
-      "etykieta": "Godziny otwarcia (#1)",
+      "klucz": "dane.placowki.0.nazwa",
+      "etykieta": "Nazwa",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 6,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.rokOtwarcia",
-      "etykieta": "Rok otwarcia (#1)",
+      "etykieta": "Rok otwarcia",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 13,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.liczbaGrup",
-      "etykieta": "Liczba grup (#1)",
+      "etykieta": "Liczba grup",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.opis.0",
-      "etykieta": "Opis #1",
+      "etykieta": "Opis: budynek i położenie",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.opis.1",
-      "etykieta": "Opis #2",
+      "etykieta": "Opis: sale i plac zabaw",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 17,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.opis.2",
-      "etykieta": "Opis #3",
+      "etykieta": "Opis: atmosfera",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.wyroznikiLokalne.0",
-      "etykieta": "wyroznikiLokalne #1",
+      "etykieta": "Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.wyroznikiLokalne.1",
-      "etykieta": "wyroznikiLokalne #2",
+      "etykieta": "↳ Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.0.dojazd",
-      "etykieta": "Dojazd (#1)",
+      "etykieta": "Dojazd i parking",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 21,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.placowki.0.zdjecia.budynek",
-      "etykieta": "Zdjęcie: budynek (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.0.zdjecia.wnetrze",
-      "etykieta": "Zdjęcie: wnętrze (#1)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.1.typ",
-      "etykieta": "Typ placówki (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.1.telefon",
-      "etykieta": "Telefon (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.1.email",
-      "etykieta": "E-mail (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.1.godzinyOtwarcia",
-      "etykieta": "Godziny otwarcia (#2)",
+      "klucz": "dane.placowki.1.nazwa",
+      "etykieta": "Nazwa",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 6,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.rokOtwarcia",
-      "etykieta": "Rok otwarcia (#2)",
+      "etykieta": "Rok otwarcia",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 13,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.liczbaGrup",
-      "etykieta": "Liczba grup (#2)",
+      "etykieta": "Liczba grup",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.opis.0",
-      "etykieta": "Opis #1",
+      "etykieta": "Opis: budynek i położenie",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.opis.1",
-      "etykieta": "Opis #2",
+      "etykieta": "Opis: sale i plac zabaw",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 17,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.opis.2",
-      "etykieta": "Opis #3",
+      "etykieta": "Opis: atmosfera",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.wyroznikiLokalne.0",
-      "etykieta": "wyroznikiLokalne #1",
+      "etykieta": "Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.wyroznikiLokalne.1",
-      "etykieta": "wyroznikiLokalne #2",
+      "etykieta": "↳ Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.1.dojazd",
-      "etykieta": "Dojazd (#2)",
+      "etykieta": "Dojazd i parking",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 21,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.placowki.1.zdjecia.karta",
-      "etykieta": "Zdjęcie: kafelek (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.1.zdjecia.budynek",
-      "etykieta": "Zdjęcie: budynek (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.1.zdjecia.wnetrze",
-      "etykieta": "Zdjęcie: wnętrze (#2)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.2.typ",
-      "etykieta": "Typ placówki (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.2.telefon",
-      "etykieta": "Telefon (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.2.email",
-      "etykieta": "E-mail (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.2.godzinyOtwarcia",
-      "etykieta": "Godziny otwarcia (#3)",
+      "klucz": "dane.placowki.2.nazwa",
+      "etykieta": "Nazwa",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 6,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.rokOtwarcia",
-      "etykieta": "Rok otwarcia (#3)",
+      "etykieta": "Rok otwarcia",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 13,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.liczbaGrup",
-      "etykieta": "Liczba grup (#3)",
+      "etykieta": "Liczba grup",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.opis.0",
-      "etykieta": "Opis #1",
+      "etykieta": "Opis: budynek i położenie",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.opis.1",
-      "etykieta": "Opis #2",
+      "etykieta": "Opis: sale i plac zabaw",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 17,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.opis.2",
-      "etykieta": "Opis #3",
+      "etykieta": "Opis: atmosfera",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.wyroznikiLokalne.0",
-      "etykieta": "wyroznikiLokalne #1",
+      "etykieta": "Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.wyroznikiLokalne.1",
-      "etykieta": "wyroznikiLokalne #2",
+      "etykieta": "↳ Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.2.dojazd",
-      "etykieta": "Dojazd (#3)",
+      "etykieta": "Dojazd i parking",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 21,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.placowki.2.zdjecia.karta",
-      "etykieta": "Zdjęcie: kafelek (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.2.zdjecia.budynek",
-      "etykieta": "Zdjęcie: budynek (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.2.zdjecia.wnetrze",
-      "etykieta": "Zdjęcie: wnętrze (#3)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.3.typ",
-      "etykieta": "Typ placówki (#4)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.3.telefon",
-      "etykieta": "Telefon (#4)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.3.email",
-      "etykieta": "E-mail (#4)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.3.godzinyOtwarcia",
-      "etykieta": "Godziny otwarcia (#4)",
+      "klucz": "dane.placowki.3.nazwa",
+      "etykieta": "Nazwa",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 6,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.rokOtwarcia",
-      "etykieta": "Rok otwarcia (#4)",
+      "etykieta": "Rok otwarcia",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 13,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.liczbaGrup",
-      "etykieta": "Liczba grup (#4)",
+      "etykieta": "Liczba grup",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.opis.0",
-      "etykieta": "Opis #1",
+      "etykieta": "Opis: budynek i położenie",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.opis.1",
-      "etykieta": "Opis #2",
+      "etykieta": "Opis: sale i plac zabaw",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 17,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.opis.2",
-      "etykieta": "Opis #3",
+      "etykieta": "Opis: atmosfera",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.wyroznikiLokalne.0",
-      "etykieta": "wyroznikiLokalne #1",
+      "etykieta": "Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.wyroznikiLokalne.1",
-      "etykieta": "wyroznikiLokalne #2",
+      "etykieta": "↳ Dwa atuty na kafelku",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.placowki.3.dojazd",
-      "etykieta": "Dojazd (#4)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.3.zdjecia.karta",
-      "etykieta": "Zdjęcie: kafelek (#4)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.3.zdjecia.budynek",
-      "etykieta": "Zdjęcie: budynek (#4)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.placowki.3.zdjecia.wnetrze",
-      "etykieta": "Zdjęcie: wnętrze (#4)",
+      "etykieta": "Dojazd i parking",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 21,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.0.godzina",
-      "etykieta": "Godzina (#1)",
+      "etykieta": "Punkt 1",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 29,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.0.opis",
-      "etykieta": "Opis (#1)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 30,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.1.godzina",
-      "etykieta": "Godzina (#2)",
+      "etykieta": "Punkt 2",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 31,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.1.opis",
-      "etykieta": "Opis (#2)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 32,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.2.godzina",
-      "etykieta": "Godzina (#3)",
+      "etykieta": "Punkt 3",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 33,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.2.opis",
-      "etykieta": "Opis (#3)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 34,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.3.godzina",
-      "etykieta": "Godzina (#4)",
+      "etykieta": "Punkt 4",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 35,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.3.opis",
-      "etykieta": "Opis (#4)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 36,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.4.godzina",
-      "etykieta": "Godzina (#5)",
+      "etykieta": "Punkt 5",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 37,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.4.opis",
-      "etykieta": "Opis (#5)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 38,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.5.godzina",
-      "etykieta": "Godzina (#6)",
+      "etykieta": "Punkt 6",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 39,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.5.opis",
-      "etykieta": "Opis (#6)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 40,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.6.godzina",
-      "etykieta": "Godzina (#7)",
+      "etykieta": "Punkt 7",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 41,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.6.opis",
-      "etykieta": "Opis (#7)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 42,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.7.godzina",
-      "etykieta": "Godzina (#8)",
+      "etykieta": "Punkt 8",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 43,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaPrzedszkole.7.opis",
-      "etykieta": "Opis (#8)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 44,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.0.godzina",
-      "etykieta": "Godzina (#1)",
+      "etykieta": "Punkt 1",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 24,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.0.opis",
-      "etykieta": "Opis (#1)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 25,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.1.godzina",
-      "etykieta": "Godzina (#2)",
+      "etykieta": "Punkt 2",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 26,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.1.opis",
-      "etykieta": "Opis (#2)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 27,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.2.godzina",
-      "etykieta": "Godzina (#3)",
+      "etykieta": "Punkt 3",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 28,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.2.opis",
-      "etykieta": "Opis (#3)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 29,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.3.godzina",
-      "etykieta": "Godzina (#4)",
+      "etykieta": "Punkt 4",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 30,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.3.opis",
-      "etykieta": "Opis (#4)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 31,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.4.godzina",
-      "etykieta": "Godzina (#5)",
+      "etykieta": "Punkt 5",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 32,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.4.opis",
-      "etykieta": "Opis (#5)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 33,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.5.godzina",
-      "etykieta": "Godzina (#6)",
+      "etykieta": "Punkt 6",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 34,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.5.opis",
-      "etykieta": "Opis (#6)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 35,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.6.godzina",
-      "etykieta": "Godzina (#7)",
+      "etykieta": "Punkt 7",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 36,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.6.opis",
-      "etykieta": "Opis (#7)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 37,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.7.godzina",
-      "etykieta": "Godzina (#8)",
+      "etykieta": "Punkt 8",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 38,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.planDniaZlobek.7.opis",
-      "etykieta": "Opis (#8)",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 39,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.profileSpolecznosciowe.0.url",
+      "etykieta": "Facebook",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kontakt",
+      "wiersz": 18,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.profileSpolecznosciowe.1.url",
+      "etykieta": "Instagram",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kontakt",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.przedszkoleWiekIGodziny",
-      "etykieta": "przedszkoleWiekIGodziny",
+      "etykieta": "Wiek i godziny",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 6,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.raportDnia",
-      "etykieta": "raportDnia",
+      "etykieta": "Raport dnia",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 9,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.slugPlacowkiGlownej",
-      "etykieta": "slugPlacowkiGlownej",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.statystyki.odRoku",
-      "etykieta": "odRoku",
+      "etykieta": "Placówka główna",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kontakt",
+      "wiersz": 8,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.statystyki.liczbaPlacowek",
-      "etykieta": "liczbaPlacowek",
+      "etykieta": "Liczba placówek",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 9,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.statystyki.liczbaWychowankow",
-      "etykieta": "liczbaWychowankow",
+      "etykieta": "Liczba wychowanków",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 10,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.statystyki.liczbaOpiekunow",
-      "etykieta": "liczbaOpiekunow",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.telefonGlowny",
-      "etykieta": "telefonGlowny",
+      "etykieta": "Liczba opiekunów",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 11,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.wyzywieniePrzedszkole",
-      "etykieta": "wyzywieniePrzedszkole",
+      "etykieta": "Wyżywienie",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 7,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.wyzywienieZlobek",
-      "etykieta": "wyzywienieZlobek",
+      "etykieta": "Wyżywienie",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 8,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.0.nazwa",
-      "etykieta": "Nazwa (#1)",
+      "etykieta": "Zajęcia 1",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 15,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.0.wCzesnym",
-      "etykieta": "wCzesnym (#1)",
+      "etykieta": "↳ w czesnym? (tak / nie)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.1.nazwa",
-      "etykieta": "Nazwa (#2)",
+      "etykieta": "Zajęcia 2",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 17,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.1.wCzesnym",
-      "etykieta": "wCzesnym (#2)",
+      "etykieta": "↳ w czesnym? (tak / nie)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.2.nazwa",
-      "etykieta": "Nazwa (#3)",
+      "etykieta": "Zajęcia 3",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 19,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.2.wCzesnym",
-      "etykieta": "wCzesnym (#3)",
+      "etykieta": "↳ w czesnym? (tak / nie)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.3.nazwa",
-      "etykieta": "Nazwa (#4)",
+      "etykieta": "Zajęcia 4",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 21,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.3.wCzesnym",
-      "etykieta": "wCzesnym (#4)",
+      "etykieta": "↳ w czesnym? (tak / nie)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 22,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.4.nazwa",
-      "etykieta": "Nazwa (#5)",
+      "etykieta": "Zajęcia 5",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 23,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.4.wCzesnym",
-      "etykieta": "wCzesnym (#5)",
+      "etykieta": "↳ w czesnym? (tak / nie)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 24,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.5.nazwa",
-      "etykieta": "Nazwa (#6)",
+      "etykieta": "Zajęcia 6",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 25,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zajeciaDodatkowe.5.wCzesnym",
-      "etykieta": "wCzesnym (#6)",
+      "etykieta": "↳ w czesnym? (tak / nie)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 26,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zasadyNaboru",
-      "etykieta": "zasadyNaboru",
+      "etykieta": "Zasady naboru",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 7,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.0.placowka",
-      "etykieta": "placowka (#1)",
+      "klucz": "dane.zdjeciaGalerii.0.opis",
+      "etykieta": "Galeria 1",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 10,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.0.src",
-      "etykieta": "Ścieżka zdjęcia (#1)",
+      "klucz": "dane.zdjeciaGalerii.1.opis",
+      "etykieta": "Galeria 2",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 12,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.1.placowka",
-      "etykieta": "placowka (#2)",
+      "klucz": "dane.zdjeciaGalerii.2.opis",
+      "etykieta": "Galeria 3",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.1.src",
-      "etykieta": "Ścieżka zdjęcia (#2)",
+      "klucz": "dane.zdjeciaGalerii.3.opis",
+      "etykieta": "Galeria 4",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.2.placowka",
-      "etykieta": "placowka (#3)",
+      "klucz": "dane.zdjeciaGalerii.4.opis",
+      "etykieta": "Galeria 5",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.2.src",
-      "etykieta": "Ścieżka zdjęcia (#3)",
+      "klucz": "dane.zdjeciaGalerii.5.opis",
+      "etykieta": "Galeria 6",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.3.placowka",
-      "etykieta": "placowka (#4)",
+      "klucz": "dane.zdjeciaGalerii.6.opis",
+      "etykieta": "Galeria 1",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 10,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.3.src",
-      "etykieta": "Ścieżka zdjęcia (#4)",
+      "klucz": "dane.zdjeciaGalerii.7.opis",
+      "etykieta": "Galeria 2",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 12,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.4.placowka",
-      "etykieta": "placowka (#5)",
+      "klucz": "dane.zdjeciaGalerii.8.opis",
+      "etykieta": "Galeria 3",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.4.src",
-      "etykieta": "Ścieżka zdjęcia (#5)",
+      "klucz": "dane.zdjeciaGalerii.9.opis",
+      "etykieta": "Galeria 4",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.5.placowka",
-      "etykieta": "placowka (#6)",
+      "klucz": "dane.zdjeciaGalerii.10.opis",
+      "etykieta": "Galeria 5",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.5.src",
-      "etykieta": "Ścieżka zdjęcia (#6)",
+      "klucz": "dane.zdjeciaGalerii.11.opis",
+      "etykieta": "Galeria 6",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Kraśnik Fabryczny",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.6.src",
-      "etykieta": "Ścieżka zdjęcia (#7)",
+      "klucz": "dane.zdjeciaGalerii.12.opis",
+      "etykieta": "Galeria 1",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 10,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.7.src",
-      "etykieta": "Ścieżka zdjęcia (#8)",
+      "klucz": "dane.zdjeciaGalerii.13.opis",
+      "etykieta": "Galeria 2",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 12,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.8.src",
-      "etykieta": "Ścieżka zdjęcia (#9)",
+      "klucz": "dane.zdjeciaGalerii.14.opis",
+      "etykieta": "Galeria 3",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.9.src",
-      "etykieta": "Ścieżka zdjęcia (#10)",
+      "klucz": "dane.zdjeciaGalerii.15.opis",
+      "etykieta": "Galeria 4",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.10.src",
-      "etykieta": "Ścieżka zdjęcia (#11)",
+      "klucz": "dane.zdjeciaGalerii.16.opis",
+      "etykieta": "Galeria 5",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.11.src",
-      "etykieta": "Ścieżka zdjęcia (#12)",
+      "klucz": "dane.zdjeciaGalerii.17.opis",
+      "etykieta": "Galeria 6",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Janów Lubelski",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.12.src",
-      "etykieta": "Ścieżka zdjęcia (#13)",
+      "klucz": "dane.zdjeciaGalerii.18.opis",
+      "etykieta": "Galeria 1",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 10,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.13.src",
-      "etykieta": "Ścieżka zdjęcia (#14)",
+      "klucz": "dane.zdjeciaGalerii.19.opis",
+      "etykieta": "Galeria 2",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 12,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.14.src",
-      "etykieta": "Ścieżka zdjęcia (#15)",
+      "klucz": "dane.zdjeciaGalerii.20.opis",
+      "etykieta": "Galeria 3",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 14,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.15.src",
-      "etykieta": "Ścieżka zdjęcia (#16)",
+      "klucz": "dane.zdjeciaGalerii.21.opis",
+      "etykieta": "Galeria 4",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 16,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.16.src",
-      "etykieta": "Ścieżka zdjęcia (#17)",
+      "klucz": "dane.zdjeciaGalerii.22.opis",
+      "etykieta": "Galeria 5",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 18,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
-      "klucz": "dane.zdjeciaGalerii.17.src",
-      "etykieta": "Ścieżka zdjęcia (#18)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaGalerii.18.src",
-      "etykieta": "Ścieżka zdjęcia (#19)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaGalerii.19.src",
-      "etykieta": "Ścieżka zdjęcia (#20)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaGalerii.20.src",
-      "etykieta": "Ścieżka zdjęcia (#21)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaGalerii.21.src",
-      "etykieta": "Ścieżka zdjęcia (#22)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaGalerii.22.src",
-      "etykieta": "Ścieżka zdjęcia (#23)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaGalerii.23.src",
-      "etykieta": "Ścieżka zdjęcia (#24)",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaStron.oNasHistoria",
-      "etykieta": "oNasHistoria",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaStron.oNasKadra",
-      "etykieta": "oNasKadra",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaStron.przedszkoleHero",
-      "etykieta": "przedszkoleHero",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaStron.przedszkolePlanDnia",
-      "etykieta": "przedszkolePlanDnia",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaStron.zlobekHero",
-      "etykieta": "zlobekHero",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaStron.zlobekPlanDnia",
-      "etykieta": "zlobekPlanDnia",
-      "status": "PRZYKŁADOWE (do potwierdzenia)"
-    },
-    {
-      "klucz": "dane.zdjeciaStron.rekrutacja",
-      "etykieta": "rekrutacja",
+      "klucz": "dane.zdjeciaGalerii.23.opis",
+      "etykieta": "Galeria 6",
+      "plik": "zdjecia-do-zebrania.xlsx",
+      "zakladka": "Wierzbica",
+      "wiersz": 20,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     },
     {
       "klucz": "dane.zlobekWiekIGodziny",
-      "etykieta": "zlobekWiekIGodziny",
+      "etykieta": "Wiek i godziny",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 6,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.0.nazwa",
+      "etykieta": "Karta zgłoszenia dziecka",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 6,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.0.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 7,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.0.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 8,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.1.nazwa",
+      "etykieta": "Wzór umowy",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 10,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.1.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 11,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.1.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 12,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.2.nazwa",
+      "etykieta": "Lista dokumentów potrzebnych przy zapisie",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 14,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.2.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 15,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.2.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 16,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.3.nazwa",
+      "etykieta": "Regulamin przedszkola",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 19,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.3.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 20,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.3.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 21,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.4.nazwa",
+      "etykieta": "Regulamin żłobka",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 23,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.4.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 24,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.4.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 25,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.5.nazwa",
+      "etykieta": "Statut placówki",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 27,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.5.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 28,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.5.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 29,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.6.nazwa",
+      "etykieta": "Procedura przyprowadzania i odbierania dzieci",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 31,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.6.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 32,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.6.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 33,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.7.nazwa",
+      "etykieta": "Procedura postępowania w razie choroby",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 35,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.7.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 36,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.7.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 37,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.8.nazwa",
+      "etykieta": "Upoważnienie do odbioru dziecka",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 40,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.8.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 41,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.8.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 42,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.9.nazwa",
+      "etykieta": "Zgoda na publikację zdjęć",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 44,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.9.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 45,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.9.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 46,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.10.nazwa",
+      "etykieta": "Zgoda na wycieczki i wyjścia",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 48,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.10.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 49,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.10.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 50,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.11.nazwa",
+      "etykieta": "Oświadczenie o stanie zdrowia dziecka",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 52,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.11.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 53,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.11.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 54,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.12.nazwa",
+      "etykieta": "Zgoda na podanie leków",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 56,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.12.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 57,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.12.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 58,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.13.nazwa",
+      "etykieta": "Jadłospis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 61,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.13.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 62,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.13.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 63,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.14.nazwa",
+      "etykieta": "Informacja o alergenach",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 65,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.14.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 66,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.14.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 67,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.15.nazwa",
+      "etykieta": "Zasady odliczania posiłków przy nieobecności",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 69,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.15.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 70,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.15.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 71,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.16.nazwa",
+      "etykieta": "Standardy ochrony małoletnich",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 83,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.16.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 84,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.17.nazwa",
+      "etykieta": "Informacja o dofinansowaniu żłobkowym",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 74,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.17.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 75,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.17.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 76,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.18.nazwa",
+      "etykieta": "Zasady zniżki na rodzeństwo",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 78,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.18.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 79,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.18.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 80,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.19.nazwa",
+      "etykieta": "Informacja o przetwarzaniu danych",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 87,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.19.opis",
+      "etykieta": "↳ opis",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 88,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.pliki.19.aktualizacja",
+      "etykieta": "↳ data aktualizacji",
+      "plik": "pliki-do-zebrania.xlsx",
+      "zakladka": "Dokumenty na stronie",
+      "wiersz": 89,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "dane.dofinansowania.lista.2",
+      "etykieta": "↳ Dofinansowanie z ZUS",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 45,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.hero.podtytul",
+      "etykieta": "Misja (zdanie na górze strony)",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 10,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.historia.akapity.0",
+      "etykieta": "Jak to się zaczęło",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 7,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.historia.akapity.1",
+      "etykieta": "Co było dalej",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 8,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.0.tytul",
+      "etykieta": "Cztery wartości",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 11,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.0.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 12,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.1.tytul",
+      "etykieta": "↳ tytuł",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 13,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.1.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 14,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.2.tytul",
+      "etykieta": "↳ tytuł",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 15,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.2.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 16,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.3.tytul",
+      "etykieta": "↳ tytuł",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 17,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.wartosci.lista.3.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 18,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.kadra.akapit",
+      "etykieta": "Opis kadry",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 20,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.oNas.kadra.odznaka",
+      "etykieta": "Podpis przy zdjęciu kadry",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "O nas",
+      "wiersz": 21,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaPrzedszkole.oferta.lista.1.opis",
+      "etykieta": "Język angielski",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 9,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaPrzedszkole.oferta.lista.2.opis",
+      "etykieta": "Rytmika",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 10,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaPrzedszkole.oferta.lista.3.opis",
+      "etykieta": "Zajęcia plastyczne i sensoryczne",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 11,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaPrzedszkole.oferta.lista.4.opis",
+      "etykieta": "Gimnastyka korekcyjna",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 12,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaPrzedszkole.oferta.lista.5.opis",
+      "etykieta": "Opieka logopedy i psychologa",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Przedszkole",
+      "wiersz": 13,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaZlobek.oferta.lista.1.opis",
+      "etykieta": "Zajęcia sensoryczne",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 11,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaZlobek.oferta.lista.2.opis",
+      "etykieta": "Muzyka i czytanie",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 12,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ofertaZlobek.oferta.lista.3.opis",
+      "etykieta": "Spacery",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Żłobek",
+      "wiersz": 13,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.rekrutacja.hero.wiekInfo",
+      "etykieta": "Wiek dzieci",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Rekrutacja",
+      "wiersz": 8,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.hero.tytul",
+      "etykieta": "Główne hasło",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 6,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.hero.podtytul",
+      "etykieta": "Zdanie pod hasłem",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 7,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.0.tytul",
+      "etykieta": "Powód 1",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 13,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.0.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 14,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.1.tytul",
+      "etykieta": "Powód 2",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 15,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.1.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 16,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.2.tytul",
+      "etykieta": "Powód 3",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 17,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.2.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 18,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.3.tytul",
+      "etykieta": "Powód 4",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 19,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.stronaGlowna.wyrozniki.3.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Strona główna",
+      "wiersz": 20,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.faq.kontakt.opis",
+      "etykieta": "Odpowiedzi na wiadomości",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kontakt",
+      "wiersz": 10,
+      "status": "PRZYKŁADOWE (do potwierdzenia)"
+    },
+    {
+      "klucz": "tresci.ui.kontaktKarta.opis",
+      "etykieta": "↳ opis",
+      "plik": "tresci-aplikacji.xlsx",
+      "zakladka": "Kontakt",
+      "wiersz": 11,
       "status": "PRZYKŁADOWE (do potwierdzenia)"
     }
   ]

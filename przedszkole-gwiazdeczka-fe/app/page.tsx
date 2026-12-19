@@ -6,6 +6,8 @@ import Zdjecie from "@/components/Zdjecie";
 import PlacowkaCard from "@/components/PlacowkaCard";
 import {
   IconArrowRight,
+  IconBadgeCheck,
+  IconFacebook,
   IconBaby,
   IconGraduationCap,
   IconGroups,
@@ -14,6 +16,7 @@ import {
 } from "@/components/icons";
 import { placowki, seo, statystyki, stronaGlowna, ui, zdjeciaStron } from "@/data/tresci";
 import { SITE_URL } from "@/lib/site";
+import { adresFacebooka } from "@/lib/social";
 
 /** Ikony nie są treścią do edycji — dobierane po `klucz`/nazwie oferty z data/tresci.ts. */
 const ikonyOferty: Record<"zlobek" | "przedszkole", ComponentType<{ className?: string }>> = {
@@ -129,6 +132,16 @@ export default function Home() {
                   <div>
                     <h3 className="font-heading text-xl font-bold">{o.tytul}</h3>
                     <p className="mt-3 leading-6 text-text-muted">{o.opis}</p>
+                    {"dofinansowanie" in o && (
+                      <Link
+                        href="/oferta/zlobek#dofinansowanie"
+                        className="mt-4 inline-flex items-center gap-2 rounded-full bg-accent/15 px-4 py-1.5 text-sm font-bold text-accent transition-colors hover:bg-accent/25"
+                      >
+                        <IconBadgeCheck className="h-4 w-4" />
+                        {o.dofinansowanie}
+                      </Link>
+                    )}
+                    <br />
                     <Link
                       href={o.href}
                       className="mt-4 inline-flex items-center gap-2 font-bold text-primary-dark transition-all hover:gap-3"
@@ -172,8 +185,37 @@ export default function Home() {
             })}
           </div>
         </div>
-        <WaveDivider fill="var(--color-secondary)" />
+        <WaveDivider fill={adresFacebooka ? "var(--color-surface)" : "var(--color-secondary)"} />
       </section>
+
+      {/* 6. Obserwuj nas na Facebooku — aktualności żyją na FB, nie na stronie */}
+      {adresFacebooka && (
+        <section className="bg-surface">
+          <div className="container-content py-16 md:py-20">
+            <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 rounded-hero border border-accent/20 bg-bg-soft p-8 text-center sm:flex-row sm:text-left md:p-12">
+              <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-secondary text-surface shadow-card">
+                <IconFacebook className="h-9 w-9" />
+              </div>
+              <div>
+                <h2 className="font-heading text-2xl font-bold md:text-3xl">
+                  {stronaGlowna.facebook.naglowek}
+                </h2>
+                <p className="mt-3 leading-7 text-text-muted">{stronaGlowna.facebook.opis}</p>
+                <a
+                  href={adresFacebooka}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex items-center gap-2 rounded-card bg-primary px-7 py-3.5 font-bold text-secondary shadow-card transition-colors hover:bg-primary-dark hover:text-surface"
+                >
+                  <IconFacebook className="h-5 w-5" />
+                  {stronaGlowna.facebook.przycisk}
+                </a>
+              </div>
+            </div>
+          </div>
+          <WaveDivider fill="var(--color-secondary)" />
+        </section>
+      )}
 
       {/* 6. Opinie rodziców — pominięte w MVP: brak zgód rodziców na publikację (spec docs/strony/strona-glowna.md) */}
 

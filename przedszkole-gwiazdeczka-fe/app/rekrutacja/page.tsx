@@ -4,10 +4,17 @@ import CtaBar from "@/components/CtaBar";
 import WaveDivider from "@/components/WaveDivider";
 import Zdjecie from "@/components/Zdjecie";
 import FaqAkordeon from "@/components/FaqAkordeon";
-import Formularz from "@/components/Formularz";
-import Telefon from "@/components/Telefon";
+import KontaktKarta from "@/components/KontaktKarta";
 import { IconArrowRight, IconHelp, IconPhone } from "@/components/icons";
-import { placowki, rekrutacja, seo, ui, zdjeciaStron } from "@/data/tresci";
+import {
+  jestPlaceholderem,
+  placowki,
+  rekrutacja,
+  seo,
+  ui,
+  zdjeciaStron,
+  type Placowka,
+} from "@/data/tresci";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -22,18 +29,24 @@ const koloryKrokow = [
   "bg-accent text-surface",
 ];
 
-const jsonLdFaq = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: rekrutacja.faq.lista.map((p) => ({
-    "@type": "Question",
-    name: p.pytanie,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: p.odpowiedz,
-    },
-  })),
-};
+// JSON-LD `FAQPage` dla tych pytań jest wyłącznie na /faq — te same pary
+// pytanie–odpowiedź nie mogą być oznaczone pod wieloma adresami (docs/03-seo.md).
+
+/** Wiersz „miasto + numer" na liście kontaktów — raz jako link, raz jako tekst. */
+const klasaWierszaTelefonu =
+  "group flex items-center justify-between rounded-input bg-surface/10 p-3 transition-colors hover:bg-surface/20";
+
+function WierszTelefonu({ placowka }: { placowka: Placowka }) {
+  return (
+    <>
+      <span className="flex flex-col">
+        <span className="font-bold">{placowka.miasto}</span>
+        <span className="text-sm text-surface/80">{placowka.telefon}</span>
+      </span>
+      <IconPhone className="h-5 w-5 shrink-0 transition-transform group-hover:translate-x-1" />
+    </>
+  );
+}
 
 const jsonLdBreadcrumb = {
   "@context": "https://schema.org",
@@ -47,10 +60,6 @@ const jsonLdBreadcrumb = {
 export default function Rekrutacja() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
@@ -79,13 +88,23 @@ export default function Rekrutacja() {
           <p className="mt-3 max-w-2xl text-sm leading-6 text-text-muted">
             {rekrutacja.hero.wiekInfo}
           </p>
-          <Link
-            href="#formularz"
-            className="mt-8 inline-flex items-center gap-2 rounded-card bg-primary px-8 py-4 text-base font-bold tracking-[0.05em] text-secondary shadow-card transition-colors hover:bg-primary-dark hover:text-surface"
-          >
-            {rekrutacja.hero.cta}
-            <span aria-hidden="true">↓</span>
-          </Link>
+          <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-8">
+            <Link
+              href="#kontakt"
+              className="inline-flex items-center gap-2 rounded-card bg-primary px-8 py-4 text-base font-bold tracking-[0.05em] text-secondary shadow-card transition-colors hover:bg-primary-dark hover:text-surface"
+            >
+              {rekrutacja.hero.cta}
+              <span aria-hidden="true">↓</span>
+            </Link>
+            {/* Ścieżka „na papierze" — karta zgłoszenia do wydrukowania */}
+            <Link
+              href="/pliki"
+              className="inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition-all hover:gap-3"
+            >
+              {rekrutacja.linkPlikow}
+              <IconArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
         <WaveDivider fill="var(--color-surface)" />
       </section>
@@ -121,11 +140,11 @@ export default function Rekrutacja() {
         <WaveDivider fill="var(--color-bg-soft)" />
       </section>
 
-      {/* 3. Formularz zgłoszeniowy + kontakt bezpośredni */}
-      <section id="formularz" className="scroll-mt-20 bg-bg-soft">
+      {/* 3. Telefon / e-mail / FB + telefony placówek */}
+      <section id="kontakt" className="scroll-mt-20 bg-bg-soft">
         <div className="container-content grid gap-8 py-16 md:py-20 lg:grid-cols-3">
           <div className="lg:col-span-2">
-            <Formularz wariant="rekrutacja" />
+            <KontaktKarta />
           </div>
 
           <div className="space-y-8">
@@ -139,18 +158,23 @@ export default function Rekrutacja() {
               <ul className="mt-6 space-y-3">
                 {placowki.map((p) => (
                   <li key={p.slug}>
-                    <a
-                      href={`tel:${p.telefon.replace(/\s/g, "")}`}
-                      className="group flex items-center justify-between rounded-input bg-surface/10 p-3 transition-colors hover:bg-surface/20"
-                    >
-                      <span className="flex flex-col">
-                        <span className="font-bold">{p.miasto}</span>
-                        <span className="text-sm text-surface/80">
-                          <Telefon numer={p.telefon} className="text-surface/80" />
-                        </span>
-                      </span>
-                      <IconPhone className="h-5 w-5 shrink-0 transition-transform group-hover:translate-x-1" />
-                    </a>
+                    {/*
+                      Cały wiersz jest linkiem `tel:`, więc numer w środku jest
+                      zwykłym tekstem — zagnieżdżony <a> to niepoprawny HTML.
+                      Placeholder numeru nie linkuje (wzorzec jak w PlacowkaCard).
+                    */}
+                    {jestPlaceholderem(p.telefon) ? (
+                      <div className={klasaWierszaTelefonu}>
+                        <WierszTelefonu placowka={p} />
+                      </div>
+                    ) : (
+                      <a
+                        href={`tel:${p.telefon.replace(/\s/g, "")}`}
+                        className={klasaWierszaTelefonu}
+                      >
+                        <WierszTelefonu placowka={p} />
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -192,6 +216,13 @@ export default function Rekrutacja() {
           </h2>
           <div className="mx-auto mt-12 max-w-3xl">
             <FaqAkordeon pytania={rekrutacja.faq.lista} />
+            <Link
+              href="/faq"
+              className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition-all hover:gap-3"
+            >
+              {ui.przyciski.wszystkiePytania}
+              <IconArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
         <WaveDivider fill="var(--color-secondary)" />

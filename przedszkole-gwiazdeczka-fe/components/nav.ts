@@ -17,12 +17,22 @@ export const linkiPlacowki: NavLink[] = placowki.map((p) => ({
   label: p.miasto,
 }));
 
-/** Pozycje najwyższego poziomu bez rozwijanych grup */
-export const linkiProste: { przed: NavLink[]; po: NavLink[] } = {
+/**
+ * Grupa dla rodziców — dokumenty i sprawy bieżące. „Pytania i odpowiedzi"
+ * obsługują też rodziców przed zapisem, ale to jedyne miejsce w menu, w którym
+ * rodzic intuicyjnie szuka odpowiedzi (docs/02-architektura-strony.md).
+ */
+export const linkiDlaRodzicow: NavLink[] = [
+  { href: "/faq", label: ui.linki.faq },
+  { href: "/pliki", label: ui.linki.pliki },
+];
+
+/**
+ * Pozycje najwyższego poziomu bez rozwijanych grup, w kolejności wyświetlania:
+ * `przed` → Oferta ▾ → Placówki ▾ → `po` → Dla rodziców ▾ → `koniec`.
+ */
+export const linkiProste: { przed: NavLink[]; po: NavLink[]; koniec: NavLink[] } = {
   przed: [{ href: "/o-nas", label: ui.linki.oNas }],
-  po: [
-    { href: "/rekrutacja", label: ui.linki.rekrutacja },
-    { href: "/galeria", label: ui.linki.galeria },
-    { href: "/kontakt", label: ui.linki.kontakt },
-  ],
+  po: [{ href: "/rekrutacja", label: ui.linki.rekrutacja }],
+  koniec: [{ href: "/kontakt", label: ui.linki.kontakt }],
 };

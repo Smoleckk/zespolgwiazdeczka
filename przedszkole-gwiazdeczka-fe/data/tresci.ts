@@ -2,8 +2,8 @@
  * COPY — teksty serwisu (nagłówki, akapity, etykiety, komunikaty).
  *
  * ŹRÓDŁO PRAWDY TO EXCEL, nie ten plik. Literały pochodzą z
- * `data/tresci.generated.json` (sekcje „2. TEKSTY OGÓLNE" i „3. TEKSTY STRON"
- * w `docs/tresci-aplikacji.xlsx`), a fakty są wstrzykiwane referencją z
+ * `data/tresci.generated.json` (kolumna „Tekst na stronie"
+ * w `../docs/tresci-aplikacji.xlsx`), a fakty są wstrzykiwane referencją z
  * `dane.ts` — dzięki temu żaden fakt nie jest tu zduplikowany i nic nie jest
  * wpisane na sztywno. W kodzie zostaje tylko STRUKTURA strony i logika.
  *
@@ -16,8 +16,6 @@
 import gen from "./tresci.generated.json";
 import {
   administratorDanych,
-  cennikPrzedszkole,
-  cennikZlobek,
   daneFirmy,
   dofinansowania,
   dyzurTelefoniczny,
@@ -137,7 +135,6 @@ export const ofertaPrzedszkole = {
   },
   planDnia: { ...c.ofertaPrzedszkole.planDnia, lista: planDniaPrzedszkole },
   zajeciaDodatkowe: { ...c.ofertaPrzedszkole.zajeciaDodatkowe, lista: zajeciaDodatkowe },
-  cennik: { ...c.ofertaPrzedszkole.cennik, ...cennikPrzedszkole },
   faq: { ...c.ofertaPrzedszkole.faq, lista: faqPrzedszkole },
 };
 
@@ -168,7 +165,6 @@ export const ofertaZlobek = {
   planDnia: { ...c.ofertaZlobek.planDnia, lista: planDniaZlobek },
   cennik: {
     ...c.ofertaZlobek.cennik,
-    ...cennikZlobek,
     dofinansowania: { ...c.ofertaZlobek.cennik.dofinansowania, ...dofinansowania },
   },
   faq: { ...c.ofertaZlobek.faq, lista: faqZlobek },
@@ -187,10 +183,35 @@ export const rekrutacja = {
 };
 
 /* ------------------------------------------------------------------ */
+/* Pytania i odpowiedzi (zbiorcze FAQ)                                 */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Zbiorczy widok wszystkich sekcji FAQ z serwisu (spec: `docs/strony/faq.md`).
+ * Pytania NIE są tu kopiowane — wstrzykujemy je referencją z `dane.ts`, więc
+ * nowe pytanie dodane w Excelu pojawia się i na stronie tematycznej, i tutaj.
+ * Kotwice (`id`) i adresy stron to struktura, nie treść — dlatego są w kodzie.
+ */
+export const faq = {
+  ...c.faq,
+  grupy: [
+    { id: "zapisy", href: "/rekrutacja", lista: faqRekrutacja },
+    { id: "przedszkole", href: "/oferta/przedszkole", lista: faqPrzedszkole },
+    { id: "zlobek", href: "/oferta/zlobek", lista: faqZlobek },
+  ].map((grupa, i) => ({ ...grupa, ...c.faq.grupy[i] })),
+};
+
+/** Wszystkie pytania serwisu w jednej tablicy — do JSON-LD `FAQPage`. */
+export const wszystkiePytania = faq.grupy.flatMap((g) => g.lista);
+
+/* ------------------------------------------------------------------ */
 /* Galeria                                                             */
 /* ------------------------------------------------------------------ */
 
 export const galeria = c.galeria;
+
+/** Strona 404. */
+export const nieZnaleziono = c.nieZnaleziono;
 
 /* ------------------------------------------------------------------ */
 /* Kontakt                                                             */
@@ -203,6 +224,17 @@ export const kontakt = {
   social: { ...c.kontakt.social, profile: profileSpolecznosciowe },
   formularz: { ...c.kontakt.formularz, komunikatSukcesu: komunikatSukcesuKontakt },
 };
+
+/* ------------------------------------------------------------------ */
+/* Pliki do pobrania                                                   */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Copy strony; sama lista dokumentów to FAKTY (`dokumenty` z `dane.ts`).
+ * Rozmiar i typ pliku dokłada `lib/pliki.ts` przy buildzie — tu nie ma nic
+ * zależnego od systemu plików, bo ten moduł importują też komponenty klienckie.
+ */
+export const pliki = c.pliki;
 
 /* ------------------------------------------------------------------ */
 /* Polityka prywatności                                                */

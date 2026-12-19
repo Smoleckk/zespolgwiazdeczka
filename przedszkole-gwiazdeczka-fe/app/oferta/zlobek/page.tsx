@@ -6,7 +6,9 @@ import WaveDivider from "@/components/WaveDivider";
 import Zdjecie from "@/components/Zdjecie";
 import FaqAkordeon from "@/components/FaqAkordeon";
 import StarIcon from "@/components/StarIcon";
+import KosztyKarta from "@/components/KosztyKarta";
 import {
+  IconArrowRight,
   IconBadgeCheck,
   IconGroups,
   IconMeal,
@@ -15,7 +17,15 @@ import {
   IconRun,
   IconSpeech,
 } from "@/components/icons";
-import { ofertaZlobek, placowki, seo, ui, zdjeciaStron } from "@/data/tresci";
+import {
+  jestPlaceholderem,
+  ofertaZlobek,
+  placowki,
+  seo,
+  telefonGlowny,
+  ui,
+  zdjeciaStron,
+} from "@/data/tresci";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -35,18 +45,8 @@ const ikonyOferty: Record<string, ComponentType<{ className?: string }>> = {
 /** Żłobek prowadzą tylko placówki z typem zawierającym „zlobek". */
 const placowkiZeZlobkiem = placowki.filter((p) => p.typ?.includes("zlobek"));
 
-const jsonLdFaq = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: ofertaZlobek.faq.lista.map((p) => ({
-    "@type": "Question",
-    name: p.pytanie,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: p.odpowiedz,
-    },
-  })),
-};
+// JSON-LD `FAQPage` dla tych pytań jest wyłącznie na /faq — te same pary
+// pytanie–odpowiedź nie mogą być oznaczone pod wieloma adresami (docs/03-seo.md).
 
 const jsonLdBreadcrumb = {
   "@context": "https://schema.org",
@@ -68,10 +68,6 @@ export default function OfertaZlobek() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
@@ -232,53 +228,17 @@ export default function OfertaZlobek() {
         <WaveDivider fill="var(--color-bg-soft)" />
       </section>
 
-      {/* 5. Cennik + dofinansowania */}
+      {/* 5. Koszty (bez cen — podajemy je przez telefon) + dofinansowanie */}
       <section className="bg-bg-soft">
         <div className="container-content py-16 md:py-20">
           <h2 className="text-center font-heading text-3xl font-bold md:text-4xl">
             {cennik.naglowek}
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-center leading-7 text-text-muted">
-            {cennik.opis}
-          </p>
 
-          <div className="mt-12 grid gap-8 lg:grid-cols-2 lg:items-start">
-            <div className="overflow-hidden rounded-hero bg-surface shadow-card-hover">
-              <div className="relative overflow-hidden bg-secondary px-8 py-7 text-center">
-                <StarIcon className="absolute -right-2 top-2 h-20 w-20 rotate-12 text-surface/10" />
-                <h3 className="relative z-10 font-heading text-2xl font-bold text-surface">
-                  {cennik.kartaTytul}
-                </h3>
-                <p className="relative z-10 mt-2 text-sm text-surface/80">
-                  {cennik.kartaPodtytul}
-                </p>
-              </div>
+          <div className="mt-12 grid gap-8 lg:grid-cols-2 lg:items-stretch">
+            <KosztyKarta opis={cennik.opis} className="flex flex-col justify-center" />
 
-              <dl className="divide-y divide-accent/20 px-8 py-4">
-                {cennik.pozycje.map((pozycja) => (
-                  <div
-                    key={pozycja.etykieta}
-                    className="flex items-baseline justify-between gap-4 py-5"
-                  >
-                    <dt className="text-xs font-bold uppercase tracking-[0.1em] text-text-muted">
-                      {pozycja.etykieta}
-                    </dt>
-                    <dd className="font-heading text-3xl font-extrabold text-primary-dark">
-                      {pozycja.kwota}
-                      <span className="ml-1 align-middle text-sm font-bold text-text-muted">
-                        {pozycja.jednostka}
-                      </span>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-
-              <p className="px-8 pb-8 text-xs italic leading-5 text-text-muted">
-                {cennik.uwaga}
-              </p>
-            </div>
-
-            <div className="rounded-hero bg-secondary p-8 shadow-card-hover">
+            <div id="dofinansowanie" className="scroll-mt-24 rounded-hero bg-secondary p-8 shadow-card-hover">
               <div className="flex items-center gap-3 text-primary">
                 <IconBadgeCheck className="h-7 w-7" />
                 <h3 className="font-heading text-2xl font-bold text-surface">
@@ -302,12 +262,14 @@ export default function OfertaZlobek() {
                 {cennik.dofinansowania.uwaga}
               </p>
 
-              <Link
-                href="/rekrutacja"
-                className="mt-7 inline-block rounded-card bg-primary px-7 py-3.5 text-sm font-bold tracking-[0.05em] text-secondary transition-colors hover:bg-primary-dark hover:text-surface"
-              >
-                {cennik.dofinansowania.cta}
-              </Link>
+              {!jestPlaceholderem(telefonGlowny) && (
+                <a
+                  href={`tel:${telefonGlowny.replace(/\s/g, "")}`}
+                  className="mt-7 inline-block rounded-card bg-primary px-7 py-3.5 text-sm font-bold tracking-[0.05em] text-secondary transition-colors hover:bg-primary-dark hover:text-surface"
+                >
+                  {cennik.dofinansowania.cta}
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -325,6 +287,13 @@ export default function OfertaZlobek() {
           </p>
           <div className="mx-auto mt-12 max-w-3xl">
             <FaqAkordeon pytania={faq.lista} />
+            <Link
+              href="/faq"
+              className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition-all hover:gap-3"
+            >
+              {ui.przyciski.wszystkiePytania}
+              <IconArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
         <WaveDivider fill="var(--color-secondary)" />

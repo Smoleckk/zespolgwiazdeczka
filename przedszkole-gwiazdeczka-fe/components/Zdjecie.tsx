@@ -6,7 +6,7 @@ import ImagePlaceholder from "@/components/ImagePlaceholder";
  *
  * `src` bierzemy z `data/dane.ts` (`zdjeciaStron`, `placowka.zdjecia`), `opis`
  * z `data/tresci.ts` — dzięki temu dodanie zdjęcia to wrzucenie pliku do
- * `public/` i podmiana `null` na ścieżkę w danych, bez dotykania stron.
+ * `public/` i `npm run tresci` (sam wykrywa plik), bez dotykania stron.
  *
  * `src === null` → widoczny placeholder zamiast obrazka: nie udajemy, że
  * mamy zdjęcie, którego przedszkole jeszcze nie przekazało.

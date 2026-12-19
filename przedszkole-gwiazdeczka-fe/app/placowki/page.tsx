@@ -7,6 +7,7 @@ import WaveDivider from "@/components/WaveDivider";
 import { IconLocation } from "@/components/icons";
 import { placowki, placowkiLista, seo, ui } from "@/data/tresci";
 import { SITE_URL } from "@/lib/site";
+import ZgodaCookies from "@/components/ZgodaCookies";
 
 export const metadata: Metadata = {
   // Sufiks „| Gwiazdeczka" dokłada szablon z app/layout.tsx
@@ -134,6 +135,8 @@ export default function StronaPlacowek() {
 
       {/* 4. CTA końcowe */}
       <CtaBar />
+      {/* Baner zgody tylko tam, gdzie są Mapy Google */}
+      <ZgodaCookies />
     </>
   );
 }

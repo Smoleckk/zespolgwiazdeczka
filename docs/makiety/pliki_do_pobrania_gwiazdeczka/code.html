@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+
+<html lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pliki do pobrania | Gwiazdeczka</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#465f86",
+                        "surface-container-low": "#faf3e7",
+                        "surface-variant": "#e8e2d6",
+                        "on-tertiary-fixed": "#00201d",
+                        "primary-fixed": "#ffddb4",
+                        "on-tertiary-container": "#00514a",
+                        "on-secondary-fixed-variant": "#2d476d",
+                        "tertiary-fixed-dim": "#4fdbcc",
+                        "tertiary-fixed": "#70f8e8",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#005049",
+                        "primary": "#835500",
+                        "inverse-primary": "#ffb955",
+                        "on-secondary-container": "#3f5980",
+                        "on-primary-fixed-variant": "#633f00",
+                        "on-background": "#1e1b14",
+                        "primary-container": "#f5a623",
+                        "secondary-fixed": "#d5e3ff",
+                        "on-surface-variant": "#524534",
+                        "surface-tint": "#835500",
+                        "primary-fixed-dim": "#ffb955",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#fff9ef",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#b6d0fd",
+                        "outline": "#857462",
+                        "on-primary-fixed": "#291800",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#38cabc",
+                        "secondary-fixed-dim": "#aec8f4",
+                        "surface-container-highest": "#e8e2d6",
+                        "on-secondary-fixed": "#001c3b",
+                        "surface-container": "#f4ede1",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#006a62",
+                        "outline-variant": "#d7c3ae",
+                        "surface-container-high": "#eee7dc",
+                        "background": "#fff9ef",
+                        "surface": "#fff9ef",
+                        "on-surface": "#1e1b14",
+                        "on-primary-container": "#644000",
+                        "surface-dim": "#e0d9ce",
+                        "inverse-on-surface": "#f7f0e4",
+                        "inverse-surface": "#333028",
+                        "brand-navy": "#1F3A5F",
+                        "brand-teal": "#2EC4B6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "component-gap": "16px",
+                        "section-padding": "80px",
+                        "max-width": "1200px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Nunito Sans"],
+                        "headline-lg": ["Nunito Sans"],
+                        "display": ["Nunito Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Nunito Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-wave {
+            shape-outside: polygon(0% 0%, 100% 0%, 100% 90%, 50% 100%, 0% 90%);
+            clip-path: ellipse(150% 100% at 50% 0%);
+        }
+        .file-row:last-child {
+            border-bottom: none;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background h-20 transition-all duration-300">
+<div class="max-w-[1200px] mx-auto px-gutter flex justify-between items-center h-full">
+<div class="font-display text-headline-md text-primary">Gwiazdeczka</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Nasze Placówki</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Oferta</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">O nas</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Kontakt</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-label-md active:scale-95 transition-transform">
+                    Zapisz Dziecko
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Compact Hero Section -->
+<header class="max-w-[1200px] mx-auto px-gutter py-12">
+<nav class="flex gap-2 text-label-md font-label-md text-on-surface-variant mb-4">
+<a class="hover:text-primary" href="#">Strona główna</a>
+<span>/</span>
+<span class="text-primary font-bold">Pliki do pobrania</span>
+</nav>
+<h1 class="font-display text-display text-brand-navy mb-4">Pliki do pobrania</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-2">
+                Pobierz, wydrukuj i przynieś do placówki albo odeślij mailem.
+            </p>
+<p class="font-label-md text-label-md text-outline italic">
+                Nie możesz czegoś otworzyć? Zadzwoń: <a class="text-primary font-bold hover:underline" href="tel:600000000">600 000 000</a>
+</p>
+</header>
+<!-- Filter Tabs -->
+<section class="max-w-[1200px] mx-auto px-gutter mb-12">
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md transition-all shadow-sm">Wszystkie</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md hover:bg-surface-variant transition-all">Kraśnik</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md hover:bg-surface-variant transition-all">Kraśnik Fabryczny</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md hover:bg-surface-variant transition-all">Janów Lubelski</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md hover:bg-surface-variant transition-all">Wierzbica</button>
+</div>
+</section>
+<!-- Section: Najczęściej pobierane -->
+<section class="bg-surface-container-low py-section-padding">
+<div class="max-w-[1200px] mx-auto px-gutter">
+<h2 class="font-headline-lg text-headline-lg text-brand-navy mb-8 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">star</span>
+                    Najczęściej pobierane
+                </h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Featured Card 1 -->
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-surface-variant hover:translate-y-[-4px] transition-transform flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-red-50 text-red-600 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">picture_as_pdf</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-brand-navy mb-3">Karta zgłoszenia dziecka</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Główny dokument niezbędny do rozpoczęcia procesu rekrutacji do naszego przedszkola.</p>
+<button class="w-full bg-primary-container hover:bg-[#E2951F] text-brand-navy font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined">download</span>
+                            Pobierz PDF
+                        </button>
+</div>
+<!-- Featured Card 2 -->
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-surface-variant hover:translate-y-[-4px] transition-transform flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-blue-50 text-blue-600 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">menu_book</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-brand-navy mb-3">Regulamin przedszkola</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Zasady funkcjonowania placówki, prawa i obowiązki rodziców oraz małych podopiecznych.</p>
+<button class="w-full bg-primary-container hover:bg-[#E2951F] text-brand-navy font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined">download</span>
+                            Pobierz PDF
+                        </button>
+</div>
+<!-- Featured Card 3 -->
+<div class="bg-white p-8 rounded-xl shadow-[0_4px_20px_rgba(31,58,95,0.05)] border border-surface-variant hover:translate-y-[-4px] transition-transform flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-green-50 text-green-600 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl">assignment_ind</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-brand-navy mb-3">Upoważnienie do odbioru</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Wzór dokumentu upoważniającego osoby trzecie do bezpiecznego odbioru dziecka.</p>
+<button class="w-full bg-primary-container hover:bg-[#E2951F] text-brand-navy font-bold py-3 rounded-lg flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined">download</span>
+                            Pobierz PDF
+                        </button>
+</div>
+</div>
+</div>
+<!-- Decorative wave -->
+<div class="mt-section-padding h-16 bg-background relative overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-low soft-wave"></div>
+</div>
+</section>
+<!-- Section: Wszystkie dokumenty -->
+<section class="max-w-[1200px] mx-auto px-gutter py-section-padding">
+<h2 class="font-headline-lg text-headline-lg text-brand-navy mb-12">Wszystkie dokumenty</h2>
+<div class="space-y-12">
+<!-- Group: Rekrutacja i zapisy -->
+<div>
+<h3 class="font-headline-md text-headline-md text-brand-navy mb-6 flex items-center gap-3">
+<span class="w-2 h-8 bg-brand-teal rounded-full"></span>
+                        Rekrutacja i zapisy
+                    </h3>
+<div class="bg-white rounded-xl shadow-sm border border-surface-variant overflow-hidden">
+<!-- Row 1 -->
+<div class="file-row p-6 flex flex-col md:flex-row items-center justify-between border-b border-surface-variant hover:bg-surface-bright transition-colors">
+<div class="flex items-start gap-4 flex-1">
+<div class="p-3 bg-teal-50 text-brand-teal rounded-lg">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div>
+<h4 class="font-body-lg font-bold text-brand-navy">Wniosek o przyjęcie do przedszkola 2024/2025</h4>
+<p class="text-on-surface-variant text-body-md">Standardowy formularz zgłoszeniowy na nowy rok szkolny.</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mt-4 md:mt-0">
+<div class="text-right">
+<div class="text-label-md font-label-md text-outline uppercase tracking-wider">PDF · 312 kB</div>
+<div class="text-[12px] text-on-surface-variant">aktualizacja: 03.2024</div>
+</div>
+<button class="border-2 border-primary-container text-brand-navy px-5 py-2 rounded-lg font-bold hover:bg-primary-container transition-colors">Pobierz</button>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="file-row p-6 flex flex-col md:flex-row items-center justify-between border-b border-surface-variant hover:bg-surface-bright transition-colors">
+<div class="flex items-start gap-4 flex-1">
+<div class="p-3 bg-teal-50 text-brand-teal rounded-lg">
+<span class="material-symbols-outlined">fact_check</span>
+</div>
+<div>
+<h4 class="font-body-lg font-bold text-brand-navy">Lista wymaganych dokumentów</h4>
+<p class="text-on-surface-variant text-body-md">Checklista dla rodziców kompletujących wyprawkę formalną.</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mt-4 md:mt-0">
+<div class="text-right">
+<div class="text-label-md font-label-md text-outline uppercase tracking-wider">PDF · 120 kB</div>
+<div class="text-[12px] text-on-surface-variant">aktualizacja: 01.2024</div>
+</div>
+<button class="border-2 border-primary-container text-brand-navy px-5 py-2 rounded-lg font-bold hover:bg-primary-container transition-colors">Pobierz</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Group: Regulaminy -->
+<div>
+<h3 class="font-headline-md text-headline-md text-brand-navy mb-6 flex items-center gap-3">
+<span class="w-2 h-8 bg-primary-container rounded-full"></span>
+                        Regulaminy
+                    </h3>
+<div class="bg-white rounded-xl shadow-sm border border-surface-variant overflow-hidden">
+<div class="file-row p-6 flex flex-col md:flex-row items-center justify-between border-b border-surface-variant hover:bg-surface-bright transition-colors">
+<div class="flex items-start gap-4 flex-1">
+<div class="p-3 bg-amber-50 text-primary-container rounded-lg">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<div>
+<h4 class="font-body-lg font-bold text-brand-navy">Statut Przedszkola Gwiazdeczka</h4>
+<p class="text-on-surface-variant text-body-md">Najważniejszy akt prawny określający cele i zadania placówki.</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mt-4 md:mt-0">
+<div class="text-right">
+<div class="text-label-md font-label-md text-outline uppercase tracking-wider">PDF · 1.2 MB</div>
+<div class="text-[12px] text-on-surface-variant">aktualizacja: 09.2023</div>
+</div>
+<button class="border-2 border-primary-container text-brand-navy px-5 py-2 rounded-lg font-bold hover:bg-primary-container transition-colors">Pobierz</button>
+</div>
+</div>
+<div class="file-row p-6 flex flex-col md:flex-row items-center justify-between border-b border-surface-variant hover:bg-surface-bright transition-colors">
+<div class="flex items-start gap-4 flex-1">
+<div class="p-3 bg-amber-50 text-primary-container rounded-lg">
+<span class="material-symbols-outlined">shield_person</span>
+</div>
+<div>
+<h4 class="font-body-lg font-bold text-brand-navy">Polityka Ochrony Małoletnich</h4>
+<p class="text-on-surface-variant text-body-md">Standardy ochrony dzieci przed krzywdzeniem.</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mt-4 md:mt-0">
+<div class="text-right">
+<div class="text-label-md font-label-md text-outline uppercase tracking-wider">PDF · 450 kB</div>
+<div class="text-[12px] text-on-surface-variant">aktualizacja: 02.2024</div>
+</div>
+<button class="border-2 border-primary-container text-brand-navy px-5 py-2 rounded-lg font-bold hover:bg-primary-container transition-colors">Pobierz</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Group: Zgody i oświadczenia -->
+<div>
+<h3 class="font-headline-md text-headline-md text-brand-navy mb-6 flex items-center gap-3">
+<span class="w-2 h-8 bg-blue-400 rounded-full"></span>
+                        Zgody i oświadczenia
+                    </h3>
+<div class="bg-white rounded-xl shadow-sm border border-surface-variant overflow-hidden">
+<div class="file-row p-6 flex flex-col md:flex-row items-center justify-between border-b border-surface-variant hover:bg-surface-bright transition-colors">
+<div class="flex items-start gap-4 flex-1">
+<div class="p-3 bg-blue-50 text-blue-500 rounded-lg">
+<span class="material-symbols-outlined">photo_camera</span>
+</div>
+<div>
+<h4 class="font-body-lg font-bold text-brand-navy">Zgoda na wykorzystanie wizerunku</h4>
+<p class="text-on-surface-variant text-body-md">Oświadczenie dotyczące publikacji zdjęć dziecka na FB i stronie www.</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mt-4 md:mt-0">
+<div class="text-right">
+<div class="text-label-md font-label-md text-outline uppercase tracking-wider">PDF · 180 kB</div>
+<div class="text-[12px] text-on-surface-variant">aktualizacja: 03.2026</div>
+</div>
+<button class="border-2 border-primary-container text-brand-navy px-5 py-2 rounded-lg font-bold hover:bg-primary-container transition-colors">Pobierz</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Band -->
+<section class="w-full bg-brand-navy py-16">
+<div class="max-w-[1200px] mx-auto px-gutter flex flex-col md:flex-row items-center justify-between text-center md:text-left">
+<div class="mb-8 md:mb-0">
+<h2 class="font-headline-lg text-headline-lg text-white mb-2">Nie wiesz, który dokument wypełnić?</h2>
+<p class="text-surface-variant text-body-lg">Zadzwoń do nas, pomożemy Ci przejść przez proces zapisu.</p>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-6">
+<a class="text-display font-display text-primary-container hover:text-white transition-colors" href="tel:600000000">600 000 000</a>
+<button class="bg-primary-container text-brand-navy font-bold px-8 py-4 rounded-lg text-body-lg hover:scale-105 transition-all shadow-lg active:scale-95">
+                        Zadzwoń do nas
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest w-full pt-section-padding pb-gutter">
+<div class="max-w-[1200px] mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-component-gap">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display text-headline-md text-primary mb-4">Gwiazdeczka</div>
+<p class="text-on-surface-variant text-body-md">Twoje przedszkole pełne blasku i radości. Zapraszamy!</p>
+</div>
+<div>
+<h4 class="font-bold text-brand-navy mb-4">Placówki</h4>
+<ul class="space-y-2 text-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Kraśnik</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Janów Lubelski</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Wierzbica</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-brand-navy mb-4">Dla Rodziców</h4>
+<ul class="space-y-2 text-body-md text-on-surface-variant">
+<li><a class="text-primary font-bold" href="#">Pliki do pobrania</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Oferta edukacyjna</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cennik</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-brand-navy mb-4">Informacje</h4>
+<ul class="space-y-2 text-body-md text-on-surface-variant">
+<li><a class="hover:underline" href="#">Polityka Prywatności</a></li>
+<li><a class="hover:underline" href="#">Regulamin</a></li>
+<li><a class="hover:underline" href="#">Kariera</a></li>
+<li><a class="hover:underline" href="#">Kontakt</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto px-gutter border-t border-outline-variant mt-12 pt-6 flex flex-col md:flex-row justify-between items-center text-label-md text-on-surface-variant">
+<span>© 2024 Gwiazdeczka. Wszystkie prawa zastrzeżone.</span>
+<div class="flex gap-4 mt-4 md:mt-0">
+<a class="p-2 bg-white rounded-full hover:bg-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-sm">qr_code_2</span></a>
+<a class="p-2 bg-white rounded-full hover:bg-primary-container transition-colors" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll effect for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md', 'bg-opacity-95', 'backdrop-blur-md');
+            } else {
+                nav.classList.remove('shadow-md', 'bg-opacity-95', 'backdrop-blur-md');
+            }
+        });
+
+        // Simple Tab Filtering Logic Simulation
+        const tabs = document.querySelectorAll('button[class*="rounded-full"]');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('bg-primary-container', 'text-on-primary-container');
+                    t.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+                });
+                tab.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+                tab.classList.add('bg-primary-container', 'text-on-primary-container');
+            });
+        });
+    </script>
+</body></html>

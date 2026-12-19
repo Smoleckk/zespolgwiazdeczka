@@ -1,8 +1,15 @@
 import Link from "next/link";
 import StarIcon from "@/components/StarIcon";
 import MobileMenu from "@/components/MobileMenu";
-import { linkiOferta, linkiPlacowki, linkiProste } from "@/components/nav";
-import { ui } from "@/data/tresci";
+import { IconFacebook, IconPhone } from "@/components/icons";
+import { adresFacebooka } from "@/lib/social";
+import {
+  linkiDlaRodzicow,
+  linkiOferta,
+  linkiPlacowki,
+  linkiProste,
+} from "@/components/nav";
+import { jestPlaceholderem, telefonGlowny, ui } from "@/data/tresci";
 
 function ChevronDown({ className = "h-4 w-4" }: { className?: string }) {
   return (
@@ -22,7 +29,7 @@ function ChevronDown({ className = "h-4 w-4" }: { className?: string }) {
 }
 
 const navLinkClass =
-  "text-sm font-semibold tracking-[0.05em] text-text-muted transition-colors hover:text-primary-dark";
+  "whitespace-nowrap text-sm font-semibold tracking-[0.05em] text-text-muted transition-colors hover:text-primary-dark";
 
 function Dropdown({
   label,
@@ -84,7 +91,7 @@ export default function Header() {
 
         <nav
           aria-label={ui.nawigacja.ariaGlowna}
-          className="hidden items-center gap-7 lg:flex"
+          className="hidden items-center gap-4 lg:flex xl:gap-6"
         >
           {linkiProste.przed.map((link) => (
             <Link key={link.href} href={link.href} className={navLinkClass}>
@@ -98,14 +105,44 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
+          <Dropdown
+            label={ui.nawigacja.grupaDlaRodzicow}
+            items={linkiDlaRodzicow}
+          />
+          {linkiProste.koniec.map((link) => (
+            <Link key={link.href} href={link.href} className={navLinkClass}>
+              {link.label}
+            </Link>
+          ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-1.5 sm:gap-2 xl:gap-3">
+          {/* Telefon: sama słuchawka, numer w etykiecie dla czytników ekranu */}
+          {!jestPlaceholderem(telefonGlowny) && (
+            <a
+              href={`tel:${telefonGlowny.replace(/\s/g, "")}`}
+              aria-label={`${ui.przyciski.zadzwon}: ${telefonGlowny}`}
+              className="flex h-10 items-center gap-2 rounded-full px-2 text-sm font-bold text-secondary transition-colors hover:text-primary-dark"
+            >
+              <IconPhone className="h-5 w-5" />
+            </a>
+          )}
+          {adresFacebooka && (
+            <a
+              href={adresFacebooka}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={ui.social.facebookAria}
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-secondary text-surface transition-colors hover:bg-primary-dark"
+            >
+              <IconFacebook className="h-4 w-4" />
+            </a>
+          )}
           <Link
             href="/rekrutacja"
-            className="hidden rounded-card bg-primary px-6 py-2.5 text-sm font-bold tracking-[0.05em] text-secondary shadow-card transition-colors hover:bg-primary-dark hover:text-surface sm:inline-flex"
+            className="hidden whitespace-nowrap rounded-card bg-primary px-5 py-2.5 text-sm font-bold tracking-[0.05em] text-secondary shadow-card transition-colors hover:bg-primary-dark hover:text-surface sm:inline-flex"
           >
-            Zapisz dziecko
+            {ui.przyciski.zapiszDziecko}
           </Link>
           <MobileMenu />
         </div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CtaBar from "@/components/CtaBar";
-import Formularz from "@/components/Formularz";
+import KontaktKarta from "@/components/KontaktKarta";
 import MapaPlacowki from "@/components/MapaPlacowki";
 import WaveDivider from "@/components/WaveDivider";
 import {
@@ -23,6 +23,7 @@ import {
   DO_UZUPELNIENIA,
 } from "@/data/tresci";
 import { SITE_URL } from "@/lib/site";
+import ZgodaCookies from "@/components/ZgodaCookies";
 
 export const metadata: Metadata = {
   title: seo.kontakt.tytul,
@@ -166,10 +167,10 @@ export default function Kontakt() {
         <WaveDivider fill="var(--color-bg-soft)" />
       </section>
 
-      {/* 2. Dane organizacyjne + 3. Formularz + 4. Social media */}
+      {/* 2. Telefon / e-mail / FB + dane organizacyjne + social media */}
       <section className="bg-bg-soft">
         <div className="container-content grid gap-10 py-14 md:py-20 lg:grid-cols-2 lg:gap-14">
-          <Formularz wariant="kontakt" />
+          <KontaktKarta className="self-start" />
 
           <div className="space-y-12">
             {/* Dane firmy */}
@@ -243,12 +244,31 @@ export default function Kontakt() {
                 })}
               </ul>
             </div>
+
+            {/* Sekcja pomocnicza: dokumenty do pobrania */}
+            <div className="rounded-card border border-accent/20 bg-surface p-6 shadow-card">
+              <h2 className="font-heading text-xl font-bold">
+                {kontakt.pliki.naglowek}
+              </h2>
+              <p className="mt-3 text-sm leading-6 text-text-muted">
+                {kontakt.pliki.opis}
+              </p>
+              <Link
+                href="/pliki"
+                className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition-all hover:gap-3"
+              >
+                {kontakt.pliki.link}
+                <IconArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </div>
         <WaveDivider fill="var(--color-secondary)" />
       </section>
 
       <CtaBar />
+      {/* Baner zgody tylko tam, gdzie są Mapy Google */}
+      <ZgodaCookies />
     </>
   );
 }

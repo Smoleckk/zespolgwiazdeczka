@@ -18,10 +18,12 @@ if (!existsSync("data/tresci.status.json")) {
 const { podsumowanie } = JSON.parse(readFileSync("data/tresci.status.json", "utf8"));
 const zostalo = podsumowanie.doUzupelnienia + podsumowanie.przykladowe;
 
-console.log(`Fakty: ${podsumowanie.fakty} (źródło: docs/tresci-aplikacji.xlsx)`);
+console.log(`Fakty: ${podsumowanie.fakty} (źródło: trzy pliki Excela w docs/)`);
 console.log(`  GOTOWE:               ${podsumowanie.gotowe}`);
 console.log(`  PRZYKŁADOWE:          ${podsumowanie.przykladowe}`);
 console.log(`  DO UZUPEŁNIENIA:      ${podsumowanie.doUzupelnienia}`);
+if (podsumowanie.odpowiedziDoPrzeniesienia)
+  console.log(`  Odpowiedzi do zamiany w tekst: ${podsumowanie.odpowiedziDoPrzeniesienia}`);
 console.log(
   zostalo === 0
     ? "OK: wszystkie fakty GOTOWE — gotowe do wdrożenia."

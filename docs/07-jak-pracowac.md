@@ -1,7 +1,7 @@
 # Jak pracować nad budową strony (Faza 3+)
 
 Instrukcja codziennej pracy z Claude Code przy budowie serwisu Gwiazdeczka.
-Stan projektu i postęp faz: `01-plan-pracy.md`.
+Stan projektu i postęp faz: `../plan/1-co-dalej.md`.
 
 ## Struktura projektu
 
@@ -46,7 +46,7 @@ Sesje Claude Code uruchamiaj w katalogu głównym `przedszkole_gwiazdeczka/`
 9. + `/nowa-podstrona o-nas`
 10. + `/nowa-podstrona galeria`
 11. + `/formularz`
-12. `/weryfikuj` (całość) → Faza 4 (SEO i wdrożenie, wg `01-plan-pracy.md`)
+12. `/weryfikuj` (całość) → Faza 4 (SEO i wdrożenie, wg `../plan/1-co-dalej.md`)
 
 ## Rytm pracy nad jedną stroną
 
@@ -90,7 +90,7 @@ Commituj po każdej ukończonej stronie — łatwo wrócić, gdy coś pójdzie n
   `/uzupelnij-dane` podmienia je na prawdziwe. Tylko gdy nie ma nawet sensownej
   wartości przykładowej, zostaje widoczny placeholder `[DO UZUPEŁNIENIA]`.
   `/weryfikuj` blokuje wdrożenie, dopóki jakiekolwiek `mock(...)` albo
-  `[DO UZUPEŁNIENIA]` zostały. Czego brakuje: `05-materialy-checklist.md`.
+  `[DO UZUPEŁNIENIA]` zostały. Czego brakuje: `docs/*.xlsx`.
 - **Cała treść serwisu** (dane placówek + copy podstron) tylko w `data/` —
   nigdy wpisana wprost w kod strony. Podział na dwa pliki:
   - `data/dane.ts` — **fakty do potwierdzenia przez dyrekcję** (adresy,
@@ -109,4 +109,4 @@ Commituj po każdej ukończonej stronie — łatwo wrócić, gdy coś pójdzie n
 - Podmienić wszystkie `mock(...)` i `[DO UZUPEŁNIENIA]` (dane, zdjęcia, teksty)
 - Klucz API Resend do formularza (`.env.local`) + adres docelowy e-mail
 - Link do projektu Stitch w `makiety/ZATWIERDZONE.md`
-- Domena, Vercel, Search Console, profile Google placówek — checklist w `01-plan-pracy.md`
+- Domena, Vercel, Search Console, profile Google placówek — checklist w `../plan/1-co-dalej.md`

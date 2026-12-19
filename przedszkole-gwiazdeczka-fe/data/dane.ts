@@ -4,8 +4,8 @@
  *
  * ŹRÓDŁO PRAWDY TO EXCEL, nie ten plik. Wszystkie wartości pochodzą z
  * `data/tresci.generated.json`, który generuje skrypt `npm run tresci`
- * z arkusza `docs/tresci-aplikacji.xlsx` (sekcja „1. FAKTY — do potwierdzenia
- * przez dyrekcję"). Tutaj zostaje wyłącznie STRUKTURA: typy, interfejsy i
+ * z trzech plików Excela w `../docs/` (teksty, zdjęcia, dokumenty; kolumna
+ * „Tekst na stronie"). Tutaj zostaje wyłącznie STRUKTURA: typy, interfejsy i
  * funkcje pomocnicze. Żaden tekst nie jest tu wpisany na sztywno.
  *
  * Aby zmienić fakt: edytuj Excel → `npm run tresci`. Status każdego faktu
@@ -45,13 +45,42 @@ export interface ZdjecieGalerii {
   src: string | null;
 }
 
+/**
+ * Dokument ze strony „Pliki do pobrania". `plik` to nazwa pliku w
+ * `public/pliki/` — rozmiar i typ wyliczamy z niego przy buildzie
+ * (`lib/pliki.ts`), a nie wpisujemy do Excela.
+ */
+export interface Dokument {
+  id: string;
+  nazwa: string;
+  opis: string;
+  grupa: string;
+  plik: string;
+  aktualizacja: string;
+}
+
 const d = gen.dane;
 
 /* ---------------------------------------------------------------- */
 /* 1. Placówki                                                       */
 /* ---------------------------------------------------------------- */
 
-export const placowki = d.placowki as unknown as Placowka[];
+/**
+ * W Excelu współrzędne to jedna komórka „szerokość,długość" (tak jak kopiuje
+ * się je z Google Maps). Pusta komórka = jeszcze ich nie znamy → `null`,
+ * a mapa pokazuje placeholder zamiast embeda.
+ */
+function parsujGeo(wartosc: unknown): Placowka["geo"] {
+  if (typeof wartosc !== "string") return null;
+  const [lat, lng] = wartosc.split(",").map((cz) => Number(cz.trim()));
+  return Number.isFinite(lat) && Number.isFinite(lng) ? { lat, lng } : null;
+}
+
+type PlacowkaZExcela = Omit<Placowka, "geo"> & { geo: string };
+
+export const placowki: Placowka[] = (
+  d.placowki as unknown as PlacowkaZExcela[]
+).map((p) => ({ ...p, geo: parsujGeo(p.geo) }));
 
 export function getPlacowka(slug: string): Placowka | undefined {
   return placowki.find((p) => p.slug === slug);
@@ -85,7 +114,6 @@ export const odznakaNaboru = d.odznakaNaboru;
 export const wyzywieniePrzedszkole = d.wyzywieniePrzedszkole;
 export const planDniaPrzedszkole = d.planDniaPrzedszkole;
 export const zajeciaDodatkowe = d.zajeciaDodatkowe;
-export const cennikPrzedszkole = d.cennikPrzedszkole;
 export const faqPrzedszkole = d.faqPrzedszkole;
 
 /* ---------------------------------------------------------------- */
@@ -98,7 +126,6 @@ export const grupyZlobek = d.grupyZlobek;
 export const raportDnia = d.raportDnia;
 export const krokiAdaptacji = d.krokiAdaptacji;
 export const planDniaZlobek = d.planDniaZlobek;
-export const cennikZlobek = d.cennikZlobek;
 export const dofinansowania = d.dofinansowania;
 export const faqZlobek = d.faqZlobek;
 
@@ -130,3 +157,9 @@ export const zdjeciaGalerii = d.zdjeciaGalerii as unknown as ZdjecieGalerii[];
 /* ---------------------------------------------------------------- */
 
 export const administratorDanych = d.administratorDanych;
+
+/* ---------------------------------------------------------------- */
+/* 9. Pliki do pobrania — lista dokumentów                           */
+/* ---------------------------------------------------------------- */
+
+export const dokumenty = d.pliki as unknown as Dokument[];

@@ -31,6 +31,7 @@ import {
   type Placowka,
 } from "@/data/tresci";
 import { SITE_URL } from "@/lib/site";
+import ZgodaCookies from "@/components/ZgodaCookies";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -240,6 +241,15 @@ export default async function StronaPlacowki({ params }: Params) {
             </p>
           </div>
 
+          {/* Zapisy: dokumenty do wypełnienia w domu */}
+          <Link
+            href="/pliki"
+            className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition-all hover:gap-3"
+          >
+            {placowkaStrona.linkPlikow}
+            <IconArrowRight className="h-4 w-4" />
+          </Link>
+
           <Zdjecie
             src={placowka.zdjecia.budynek}
             opis={`Budynek placówki ${placowka.miasto}`}
@@ -414,6 +424,8 @@ export default async function StronaPlacowki({ params }: Params) {
 
       {/* 8. CTA końcowe — z telefonem TEJ placówki */}
       <CtaBar telefon={placowka.telefon} />
+      {/* Baner zgody tylko tam, gdzie są Mapy Google */}
+      <ZgodaCookies />
     </>
   );
 }

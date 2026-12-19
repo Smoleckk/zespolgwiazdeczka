@@ -3,16 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/zbuduj-tresci.mjs && node scripts/zmierz-pliki.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/zbuduj-tresci.mjs",
+    "prebuild": "node scripts/zbuduj-tresci.mjs && node scripts/zmierz-pliki.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "tresci": "node scripts/zbuduj-tresci.mjs",
+    "pliki": "node scripts/zmierz-pliki.mjs",
+    "pliki:atrapy": "node scripts/atrapy-pdf.mjs",
     "tresci:reset-excel": "node scripts/eksport-excel.mjs",
     "sprawdz-podzial": "node scripts/sprawdz-podzial.mjs",
-    "cf:preview": "npm run tresci && opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "cf:deploy": "npm run tresci && opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf:preview": "npm run tresci && npm run pliki && opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "cf:deploy": "npm run tresci && npm run pliki && opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "cf:typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
   "dependencies": {

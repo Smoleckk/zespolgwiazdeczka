@@ -6,7 +6,9 @@ import WaveDivider from "@/components/WaveDivider";
 import Zdjecie from "@/components/Zdjecie";
 import FaqAkordeon from "@/components/FaqAkordeon";
 import StarIcon from "@/components/StarIcon";
+import KosztyKarta from "@/components/KosztyKarta";
 import {
+  IconArrowRight,
   IconBook,
   IconGlobe,
   IconMeal,
@@ -33,18 +35,8 @@ const ikonyOferty: Record<string, ComponentType<{ className?: string }>> = {
   wyzywienie: IconMeal,
 };
 
-const jsonLdFaq = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: ofertaPrzedszkole.faq.lista.map((p) => ({
-    "@type": "Question",
-    name: p.pytanie,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: p.odpowiedz,
-    },
-  })),
-};
+// JSON-LD `FAQPage` dla tych pytań jest wyłącznie na /faq — te same pary
+// pytanie–odpowiedź nie mogą być oznaczone pod wieloma adresami (docs/03-seo.md).
 
 const jsonLdBreadcrumb = {
   "@context": "https://schema.org",
@@ -67,10 +59,6 @@ export default function OfertaPrzedszkole() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
@@ -238,56 +226,13 @@ export default function OfertaPrzedszkole() {
         <WaveDivider fill="var(--color-bg-soft)" />
       </section>
 
-      {/* 5. Cennik */}
+      {/* 5. Koszty — bez cen na stronie, podajemy je przez telefon */}
       <section className="bg-bg-soft">
         <div className="container-content py-16 md:py-20">
           <h2 className="text-center font-heading text-3xl font-bold md:text-4xl">
             {cennik.naglowek}
           </h2>
-
-          <div className="mx-auto mt-12 max-w-2xl overflow-hidden rounded-hero bg-surface shadow-card-hover">
-            <div className="relative overflow-hidden bg-secondary px-8 py-7 text-center">
-              <StarIcon className="absolute -right-2 top-2 h-20 w-20 rotate-12 text-surface/10" />
-              <h3 className="relative z-10 font-heading text-2xl font-bold text-surface">
-                {cennik.kartaTytul}
-              </h3>
-              <p className="relative z-10 mt-2 text-sm text-surface/80">
-                {cennik.kartaPodtytul}
-              </p>
-            </div>
-
-            <dl className="grid grid-cols-1 divide-y divide-accent/20 px-8 py-8 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-              {cennik.pozycje.map((pozycja) => (
-                <div
-                  key={pozycja.etykieta}
-                  className="flex flex-col items-center py-5 sm:py-0"
-                >
-                  <dt className="text-xs font-bold uppercase tracking-[0.1em] text-text-muted">
-                    {pozycja.etykieta}
-                  </dt>
-                  <dd className="mt-3 font-heading text-4xl font-extrabold text-primary-dark">
-                    {pozycja.kwota}
-                    <span className="ml-1 align-middle text-sm font-bold text-text-muted">
-                      {pozycja.jednostka}
-                    </span>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-
-            <div className="px-8 pb-8 text-center">
-              <span className="inline-flex items-center gap-2 rounded-full bg-accent/15 px-5 py-2 text-sm font-bold text-accent">
-                <StarIcon className="h-4 w-4" />
-                {cennik.znizka}
-              </span>
-              <p className="mt-4 text-xs italic leading-5 text-text-muted">
-                {cennik.uwaga}
-              </p>
-              <p className="mt-1 text-xs italic leading-5 text-text-muted">
-                {cennik.uwagaPlacowki}
-              </p>
-            </div>
-          </div>
+          <KosztyKarta opis={cennik.opis} className="mx-auto mt-12 max-w-2xl" />
         </div>
         <WaveDivider fill="var(--color-surface)" />
       </section>
@@ -300,6 +245,13 @@ export default function OfertaPrzedszkole() {
           </h2>
           <div className="mx-auto mt-12 max-w-3xl">
             <FaqAkordeon pytania={faq.lista} />
+            <Link
+              href="/faq"
+              className="mt-8 inline-flex items-center gap-2 text-sm font-bold text-primary-dark transition-all hover:gap-3"
+            >
+              {ui.przyciski.wszystkiePytania}
+              <IconArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
         <WaveDivider fill="var(--color-secondary)" />

@@ -1,3 +1,4 @@
+import MapaGoogle from "@/components/MapaGoogle";
 import { IconMap } from "@/components/icons";
 import { DO_UZUPELNIENIA, type Placowka, ui } from "@/data/tresci";
 
@@ -30,12 +31,6 @@ export default function MapaPlacowki({
 
   const { lat, lng } = placowka.geo;
   return (
-    <iframe
-      title={`${ui.mapa.dojazd} — ${placowka.nazwa}`}
-      src={`https://www.google.com/maps?q=${lat},${lng}&hl=pl&z=16&output=embed`}
-      loading="lazy"
-      referrerPolicy="no-referrer-when-downgrade"
-      className={`border-0 ${className}`}
-    />
+    <MapaGoogle lat={lat} lng={lng} zoom={16} tytul={`${ui.mapa.dojazd} — ${placowka.nazwa}`} className={className} />
   );
 }

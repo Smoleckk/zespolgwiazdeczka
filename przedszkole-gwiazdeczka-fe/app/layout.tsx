@@ -1,21 +1,25 @@
 import type { Metadata } from "next";
-import { Nunito_Sans, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SITE_URL, indeksowanieWlaczone } from "@/lib/site";
 import { seo } from "@/data/tresci";
 
-const nunitoSans = Nunito_Sans({
+// Fonty trzymamy lokalnie (app/fonts), bez pobierania z Google przy starcie.
+// Wycięte do znaków łacińskich z polskimi literami.
+const nunitoSans = localFont({
+  src: "./fonts/nunito-sans.woff2",
   variable: "--font-nunito-sans",
-  subsets: ["latin", "latin-ext"],
-  weight: ["700", "800"],
+  weight: "700 800",
+  display: "swap",
 });
 
-const jakartaSans = Plus_Jakarta_Sans({
+const jakartaSans = localFont({
+  src: "./fonts/plus-jakarta-sans.woff2",
   variable: "--font-jakarta",
-  subsets: ["latin", "latin-ext"],
-  weight: ["400", "600"],
+  weight: "200 800",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -25,6 +29,14 @@ export const metadata: Metadata = {
     template: seo.layout.tytulSzablon,
   },
   description: seo.layout.opis,
+  openGraph: {
+    type: "website",
+    locale: "pl_PL",
+    siteName: seo.organizacja.nazwa,
+    title: seo.layout.tytulDomyslny,
+    description: seo.layout.ogOpis,
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: seo.layout.ogAlt }],
+  },
   // Druga warstwa blokady obok robots.txt — łapie crawlery wchodzące z linku.
   ...(indeksowanieWlaczone ? {} : { robots: { index: false, follow: false } }),
 };

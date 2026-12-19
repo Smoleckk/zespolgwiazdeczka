@@ -296,6 +296,43 @@ PAGE STRUCTURE, top to bottom:
 5. Same full-width navy CTA band as the landing page.
 ```
 
+## Prompt 10 — Pliki do pobrania
+
+```
+Design a desktop "Downloads / documents" page for the "Gwiazdeczka"
+kindergarten website — a single place where parents find and download
+forms, regulations and consent documents. Same site as the landing page.
+
+[wklej blok STYL]
+
+Header and footer identical to the landing page.
+
+PAGE STRUCTURE, top to bottom:
+1. Compact hero: breadcrumb "Strona główna / Pliki do pobrania", heading
+   "Pliki do pobrania", intro "Pobierz, wydrukuj i przynieś do placówki
+   albo odeślij mailem.", plus a small helper line with a phone number:
+   "Nie możesz czegoś otworzyć? Zadzwoń: 600 000 000".
+2. Section "Najczęściej pobierane": 3 highlighted cards in one row, each
+   with a large PDF file icon, document name, one-sentence description and
+   an amber button "Pobierz PDF" — "Karta zgłoszenia dziecka",
+   "Regulamin przedszkola", "Upoważnienie do odbioru dziecka".
+3. Section "Wszystkie dokumenty": vertically stacked groups, each group a
+   card with a heading and a list of file rows. Groups: "Rekrutacja
+   i zapisy", "Regulaminy", "Zgody i oświadczenia", "Wyżywienie", "Opłaty",
+   "RODO" (2–5 rows each).
+   Each file row (this is the key repeating element, design it carefully):
+   small colored PDF/DOC icon on the left; document name in bold; one line
+   of grey description underneath; on the right a small grey metadata line
+   "PDF · 240 kB · aktualizacja: 03.2026" and an amber outline button
+   "Pobierz". Rows separated by thin dividers, hover state highlights the
+   whole row.
+4. Optional filter row above the groups (pill-style tabs): "Wszystkie"
+   (active), "Kraśnik", "Kraśnik Fabryczny", "Janów Lubelski", "Wierzbica"
+   — for documents that differ between locations.
+5. Full-width navy CTA band: "Nie wiesz, który dokument wypełnić?" with a
+   phone number and amber button "Zadzwoń do nas".
+```
+
 ---
 
 ## Po wygenerowaniu
@@ -305,4 +342,4 @@ PAGE STRUCTURE, top to bottom:
   żeby kolejne ekrany były spójne.
 - Zrzuty i decyzje → `docs/makiety/` (patrz README tam).
 - Uwaga: liczby (500+ wychowanków, ceny, adresy, telefony) w promptach są
-  **przykładowe, tylko do makiet** — prawdziwe dane wg `05-materialy-checklist.md`.
+  **przykładowe, tylko do makiet** — prawdziwe dane wg `docs/*.xlsx`.

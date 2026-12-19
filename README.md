@@ -14,11 +14,9 @@ Kod aplikacji powstanie dopiero po zatwierdzeniu dokumentacji i widoków.
 
 ```
 docs/
-  01-plan-pracy.md            # podział prac na fazy, kolejność działań
   02-architektura-strony.md   # mapa strony (sitemap) + przegląd wszystkich podstron
   03-seo.md                   # strategia SEO: słowa kluczowe, SEO lokalne, techniczne
   04-design-brief.md          # brief pod makiety w Figmie: styl, komponenty, tokeny
-  05-materialy-checklist.md   # lista materiałów do zebrania od przedszkola
   06-stitch-prompty.md        # gotowe prompty do generowania widoków w Stitch
   makiety/                    # wygenerowane widoki + ZATWIERDZONE.md (finalne kolory/fonty)
   strony/                     # szczegółowa specyfikacja każdej podstrony (sekcja po sekcji)
@@ -39,7 +37,7 @@ CLAUDE.md                     # konwencje projektu dla Claude Code
 ## Workflow
 
 1. **Dokumentacja** (ten etap) — przejrzyj i popraw specyfikacje w `docs/strony/`.
-2. **Materiały** — zbierz treści wg `docs/05-materialy-checklist.md` i uzupełnij
+2. **Materiały** — zbierz treści wg `docs/*.xlsx` i uzupełnij
    wszystkie pola `[DO UZUPEŁNIENIA]` w specyfikacjach.
 3. **Makiety** — wygeneruj widoki w Stitch promptami z `docs/06-stitch-prompty.md`
    (strona główna, podstrona placówki, oferta), ewentualnie dopracuj w Figmie.

@@ -54,8 +54,12 @@ JSON-LD na podstronach placówek — typ `Preschool` (dziedziczy z `LocalBusines
 }
 ```
 
-Dodatkowo: `Organization` na stronie głównej, `FAQPage` na stronach z sekcją FAQ,
-`BreadcrumbList` na podstronach.
+Dodatkowo: `Organization` na stronie głównej i `BreadcrumbList` na podstronach.
+
+`FAQPage` **tylko na `/faq`** — Google zabrania oznaczania tego samego pytania
+i tej samej odpowiedzi pod wieloma adresami, a te same pytania pokazujemy też
+na `/rekrutacja` i stronach oferty. Tam sekcje FAQ zostają widoczne dla
+rodzica, ale bez znacznika (szczegóły: `strony/faq.md`).
 
 ## 4. SEO lokalne — poza stroną (kluczowe!)
 

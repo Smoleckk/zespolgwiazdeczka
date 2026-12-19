@@ -45,213 +45,6 @@
     "wartosc": "[DO UZUPEŁNIENIA]"
   },
   {
-    "klucz": "dane.cennikPrzedszkole.kartaPodtytul",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "kartaPodtytul",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "Opłaty obowiązujące w roku szkolnym 2025/2026"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.0.etykieta",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Etykieta (#1)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Czesne"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.0.kwota",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Kwota (#1)",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "850"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.0.jednostka",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Jednostka (#1)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "zł/mies."
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.1.etykieta",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Etykieta (#2)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Wpisowe"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.1.kwota",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Kwota (#2)",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "200"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.1.jednostka",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Jednostka (#2)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "zł"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.2.etykieta",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Etykieta (#3)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Wyżywienie"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.2.kwota",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Kwota (#3)",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "15"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.pozycje.2.jednostka",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Jednostka (#3)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "zł/dzień"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.znizka",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Zniżka",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "Zniżka 10% na rodzeństwo"
-  },
-  {
-    "klucz": "dane.cennikPrzedszkole.uwaga",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikPrzedszkole",
-    "etykieta": "Uwaga",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "Wpisowe jest opłatą jednorazową i bezzwrotną."
-  },
-  {
-    "klucz": "dane.cennikZlobek.kartaPodtytul",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "kartaPodtytul",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "Opłaty obowiązujące w roku 2025/2026"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.0.etykieta",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Etykieta (#1)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Czesne"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.0.kwota",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Kwota (#1)",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "900"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.0.jednostka",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Jednostka (#1)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "zł/mies."
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.1.etykieta",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Etykieta (#2)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Wpisowe"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.1.kwota",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Kwota (#2)",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "300"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.1.jednostka",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Jednostka (#2)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "zł"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.2.etykieta",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Etykieta (#3)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Wyżywienie"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.2.kwota",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Kwota (#3)",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "14"
-  },
-  {
-    "klucz": "dane.cennikZlobek.pozycje.2.jednostka",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Jednostka (#3)",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "zł/dzień"
-  },
-  {
-    "klucz": "dane.cennikZlobek.uwaga",
-    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
-    "grupa": "cennikZlobek",
-    "etykieta": "Uwaga",
-    "status": "PRZYKŁADOWE (do potwierdzenia)",
-    "typ": "string",
-    "wartosc": "Wpisowe jest opłatą jednorazową i bezzwrotną. Stawki są takie same we wszystkich placówkach ze żłobkiem."
-  },
-  {
     "klucz": "dane.daneFirmy.nazwa",
     "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
     "grupa": "daneFirmy",
@@ -294,7 +87,7 @@
     "etykieta": "Opis",
     "status": "PRZYKŁADOWE (do potwierdzenia)",
     "typ": "string",
-    "wartosc": "Czesne w żłobku możesz obniżyć, korzystając z rządowych programów wsparcia rodziców."
+    "wartosc": "Pobyt dziecka w naszym żłobku może zostać sfinansowany z programu państwowego „Aktywnie w żłobku” (ZUS) — w części albo w całości. Wyżywienie opłacasz osobno."
   },
   {
     "klucz": "dane.dofinansowania.lista.0",
@@ -303,7 +96,7 @@
     "etykieta": "lista #1",
     "status": "PRZYKŁADOWE (do potwierdzenia)",
     "typ": "string",
-    "wartosc": "800 zł dofinansowania z ZUS (tzw. „żłobkowe”) w ramach programu „Aktywny Rodzic”"
+    "wartosc": "Program „Aktywnie w żłobku” obniża opłatę za pobyt dziecka w żłobku."
   },
   {
     "klucz": "dane.dofinansowania.lista.1",
@@ -312,7 +105,7 @@
     "etykieta": "lista #2",
     "status": "PRZYKŁADOWE (do potwierdzenia)",
     "typ": "string",
-    "wartosc": "Dofinansowanie z budżetu gminy do pobytu dziecka w żłobku niepublicznym"
+    "wartosc": "Pieniądze trafiają bezpośrednio do żłobka — nie musisz ich nikomu przekazywać."
   },
   {
     "klucz": "dane.dyzurTelefoniczny",
@@ -456,7 +249,7 @@
     "etykieta": "Odpowiedź (FAQ) (#2)",
     "status": "PRZYKŁADOWE (do potwierdzenia)",
     "typ": "string",
-    "wartosc": "Tak — na drugie i każde kolejne dziecko z tej samej rodziny obowiązuje zniżka 10% na czesne."
+    "wartosc": "Tak, dla rodzeństwa mamy zniżkę. Szczegóły podamy przez telefon."
   },
   {
     "klucz": "dane.faqRekrutacja.2.pytanie",
@@ -492,7 +285,7 @@
     "etykieta": "Odpowiedź (FAQ) (#4)",
     "status": "PRZYKŁADOWE (do potwierdzenia)",
     "typ": "string",
-    "wartosc": "Nasz żłobek jest wpisany do rejestru żłobków i klubów dziecięcych, dzięki czemu możesz ubiegać się o dofinansowanie z programu „Aktywny rodzic”. Pomożemy Ci skompletować dokumenty."
+    "wartosc": "Tak. Nasz żłobek jest wpisany do rejestru żłobków, więc możesz skorzystać z programu „Aktywnie w żłobku” (ZUS), który obniża opłatę za pobyt dziecka. Pomożemy Ci przygotować wniosek."
   },
   {
     "klucz": "dane.faqZlobek.0.pytanie",
@@ -708,7 +501,7 @@
     "etykieta": "krokiRekrutacji #1",
     "status": "PRZYKŁADOWE (do potwierdzenia)",
     "typ": "string",
-    "wartosc": "Wyślij formularz lub zadzwoń"
+    "wartosc": "Zadzwoń lub napisz do nas"
   },
   {
     "klucz": "dane.krokiRekrutacji.1",
@@ -912,9 +705,9 @@
     "klucz": "dane.placowki.0.geo",
     "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
     "grupa": "placowki",
-    "etykieta": "geo (#1)",
-    "status": "GOTOWE",
-    "typ": "null",
+    "etykieta": "Współrzędne mapy (#1) — „szerokość,długość”",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
     "wartosc": ""
   },
   {
@@ -1092,9 +885,9 @@
     "klucz": "dane.placowki.1.geo",
     "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
     "grupa": "placowki",
-    "etykieta": "geo (#2)",
-    "status": "GOTOWE",
-    "typ": "null",
+    "etykieta": "Współrzędne mapy (#2) — „szerokość,długość”",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
     "wartosc": ""
   },
   {
@@ -1272,9 +1065,9 @@
     "klucz": "dane.placowki.2.geo",
     "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
     "grupa": "placowki",
-    "etykieta": "geo (#3)",
-    "status": "GOTOWE",
-    "typ": "null",
+    "etykieta": "Współrzędne mapy (#3) — „szerokość,długość”",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
     "wartosc": ""
   },
   {
@@ -1452,9 +1245,9 @@
     "klucz": "dane.placowki.3.geo",
     "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
     "grupa": "placowki",
-    "etykieta": "geo (#4)",
-    "status": "GOTOWE",
-    "typ": "null",
+    "etykieta": "Współrzędne mapy (#4) — „szerokość,długość”",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
     "wartosc": ""
   },
   {
@@ -3849,25 +3642,7 @@
     "etykieta": "Nagłówek sekcji",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Cennik"
-  },
-  {
-    "klucz": "tresci.ofertaPrzedszkole.cennik.kartaTytul",
-    "sekcja": "3. TEKSTY STRON",
-    "grupa": "ofertaPrzedszkole",
-    "etykieta": "kartaTytul",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Przedszkole Gwiazdeczka"
-  },
-  {
-    "klucz": "tresci.ofertaPrzedszkole.cennik.uwagaPlacowki",
-    "sekcja": "3. TEKSTY STRON",
-    "grupa": "ofertaPrzedszkole",
-    "etykieta": "uwagaPlacowki",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Stawki są takie same we wszystkich czterech placówkach."
+    "wartosc": "Ile to kosztuje?"
   },
   {
     "klucz": "tresci.ofertaPrzedszkole.faq.naglowek",
@@ -4137,7 +3912,7 @@
     "etykieta": "Nagłówek sekcji",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Cennik"
+    "wartosc": "Ile to kosztuje?"
   },
   {
     "klucz": "tresci.ofertaZlobek.cennik.opis",
@@ -4146,16 +3921,7 @@
     "etykieta": "Opis",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Przejrzyste zasady — bez ukrytych kosztów."
-  },
-  {
-    "klucz": "tresci.ofertaZlobek.cennik.kartaTytul",
-    "sekcja": "3. TEKSTY STRON",
-    "grupa": "ofertaZlobek",
-    "etykieta": "kartaTytul",
-    "status": "GOTOWE",
-    "typ": "string",
-    "wartosc": "Żłobek Gwiazdeczka"
+    "wartosc": "Opłaty i wolne miejsca podajemy przez telefon — wtedy masz pewność, że informacja jest aktualna."
   },
   {
     "klucz": "tresci.ofertaZlobek.cennik.dofinansowania.naglowek",
@@ -4164,7 +3930,7 @@
     "etykieta": "Nagłówek sekcji",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Dofinansowania"
+    "wartosc": "Dofinansowanie do żłobka"
   },
   {
     "klucz": "tresci.ofertaZlobek.cennik.dofinansowania.uwaga",
@@ -4173,7 +3939,7 @@
     "etykieta": "Uwaga",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Pomożemy Ci skompletować dokumenty — powiedz o tym przy zapisie, a przeprowadzimy Cię przez wniosek krok po kroku."
+    "wartosc": "Wniosek składasz online w ZUS. Powiedz nam o tym przy zapisie — pomożemy Ci go przygotować krok po kroku."
   },
   {
     "klucz": "tresci.ofertaZlobek.cennik.dofinansowania.cta",
@@ -4533,7 +4299,7 @@
     "etykieta": "Akapit #1",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Za pośrednictwem formularzy na stronie zbieramy wyłącznie dane, które sam nam podasz: imię i nazwisko, numer telefonu, adres e-mail, wybraną placówkę oraz treść wiadomości (w formularzu rekrutacyjnym dodatkowo rodzaj placówki i orientacyjny wiek dziecka)."
+    "wartosc": "Strona nie ma formularzy. Przetwarzamy tylko dane, które sam nam przekażesz, dzwoniąc, pisząc e-mail albo wiadomość na Facebooku: zwykle imię i nazwisko, numer telefonu, adres e-mail i treść wiadomości."
   },
   {
     "klucz": "tresci.politykaPrywatnosci.sekcje.1.akapity.1",
@@ -4542,7 +4308,7 @@
     "etykieta": "Akapit #2",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Nie zbieramy danych dziecka poza tym, co dobrowolnie wpiszesz w treści wiadomości. Prosimy, żeby nie podawać w formularzu danych szczególnych kategorii (np. informacji o zdrowiu) — te omówimy bezpośrednio przy zapisie."
+    "wartosc": "Prosimy, żeby w pierwszej wiadomości nie podawać danych szczególnych kategorii (np. informacji o zdrowiu dziecka) — omówimy je bezpośrednio przy zapisie."
   },
   {
     "klucz": "tresci.politykaPrywatnosci.sekcje.2.naglowek",
@@ -4560,7 +4326,7 @@
     "etykieta": "Akapit #1",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Twoje dane przetwarzamy wyłącznie po to, żeby odpowiedzieć na Twoje zapytanie lub obsłużyć zgłoszenie rekrutacyjne."
+    "wartosc": "Twoje dane przetwarzamy wyłącznie po to, żeby odpowiedzieć na Twoje pytanie lub umówić wizytę i zapis dziecka."
   },
   {
     "klucz": "tresci.politykaPrywatnosci.sekcje.2.akapity.1",
@@ -4569,7 +4335,7 @@
     "etykieta": "Akapit #2",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Podstawą prawną jest Twoja zgoda (art. 6 ust. 1 lit. a RODO) oraz — na etapie ustalania warunków zapisu dziecka — działania podejmowane na Twoje żądanie przed zawarciem umowy (art. 6 ust. 1 lit. b RODO)."
+    "wartosc": "Podstawą prawną jest nasz prawnie uzasadniony interes w odpowiedzi na Twoją wiadomość (art. 6 ust. 1 lit. f RODO) oraz — na etapie ustalania warunków zapisu dziecka — działania podejmowane na Twoje żądanie przed zawarciem umowy (art. 6 ust. 1 lit. b RODO)."
   },
   {
     "klucz": "tresci.politykaPrywatnosci.sekcje.3.naglowek",
@@ -4587,7 +4353,7 @@
     "etykieta": "Akapit #1",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Dane ze zgłoszeń przechowujemy przez okres {administrator.okresPrzechowywania} — czas przechowywania zgłoszeń do ustalenia z administratorem, a następnie je usuwamy, chyba że dojdzie do zawarcia umowy."
+    "wartosc": "Korespondencję przechowujemy przez okres {administrator.okresPrzechowywania}, a następnie ją usuwamy, chyba że dojdzie do zawarcia umowy."
   },
   {
     "klucz": "tresci.politykaPrywatnosci.sekcje.4.naglowek",
@@ -4605,7 +4371,7 @@
     "etykieta": "Akapit #1",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Wiadomości z formularza trafiają na naszą skrzynkę e-mail. W procesie wysyłki korzystamy z usługi Resend (Resend, Inc.) jako dostawcy poczty transakcyjnej oraz z hostingu Vercel Inc. — podmioty te przetwarzają dane wyłącznie w naszym imieniu."
+    "wartosc": "Wiadomości e-mail obsługuje nasz dostawca poczty, a stronę — dostawca hostingu (Cloudflare). Podmioty te przetwarzają dane wyłącznie w naszym imieniu."
   },
   {
     "klucz": "tresci.politykaPrywatnosci.sekcje.4.akapity.1",
@@ -4668,7 +4434,7 @@
     "etykieta": "Akapit #1",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Strona używa wyłącznie plików niezbędnych do jej działania. Jeżeli zostanie na niej uruchomiona analityka lub mapy zewnętrznego dostawcy, uzupełnimy tę sekcję o szczegóły: {administrator.cookies}."
+    "wartosc": "Sama strona nie zapisuje plików cookies do analityki ani reklam. Na stronach z mapami możemy wyświetlić Mapy Google — dopiero po Twojej zgodzie, bo Google zapisuje wtedy własne pliki cookies. Zgodę zapamiętujemy w Twojej przeglądarce i możesz ją zmienić w każdej chwili przyciskiem „Ustawienia cookies” w stopce."
   },
   {
     "klucz": "tresci.rekrutacja.hero.tytul",
@@ -4695,7 +4461,7 @@
     "etykieta": "Przycisk (CTA)",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Wypełnij formularz"
+    "wartosc": "Zadzwoń lub napisz"
   },
   {
     "klucz": "tresci.rekrutacja.kroki.naglowek",
@@ -4884,7 +4650,7 @@
     "etykieta": "Nagłówek sekcji",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Wolisz porozmawiać?"
+    "wartosc": "Wolisz zadzwonić do konkretnej placówki?"
   },
   {
     "klucz": "tresci.rekrutacja.kontaktBezposredni.opis",
@@ -4974,7 +4740,7 @@
     "etykieta": "Etykieta (#1)",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Od 2016 roku"
+    "wartosc": "Działamy od"
   },
   {
     "klucz": "tresci.stronaGlowna.paskZaufania.1.etykieta",
@@ -5298,7 +5064,7 @@
     "etykieta": "Tytuł SEO (meta title)",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Galeria — Przedszkole i Żłobek Gwiazdeczka"
+    "wartosc": "Galeria"
   },
   {
     "klucz": "tresci.seo.galeria.opis",
@@ -5316,7 +5082,7 @@
     "etykieta": "Tytuł SEO (meta title)",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Kontakt — Przedszkole i Żłobek Gwiazdeczka | Kraśnik, Janów Lubelski, Wierzbica"
+    "wartosc": "Kontakt — Kraśnik, Janów Lubelski, Wierzbica"
   },
   {
     "klucz": "tresci.seo.kontakt.opis",
@@ -5424,7 +5190,7 @@
     "etykieta": "Tytuł SEO (meta title)",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Polityka prywatności — Przedszkole i Żłobek Gwiazdeczka"
+    "wartosc": "Polityka prywatności"
   },
   {
     "klucz": "tresci.seo.politykaPrywatnosci.opis",
@@ -5433,7 +5199,7 @@
     "etykieta": "Opis SEO (meta description)",
     "status": "GOTOWE",
     "typ": "string",
-    "wartosc": "Jak Gwiazdeczka przetwarza dane osobowe przesłane przez formularz kontaktowy i rekrutacyjny — cel, podstawa prawna, okres przechowywania i Twoje prawa."
+    "wartosc": "Jak Gwiazdeczka przetwarza dane osobowe osób, które dzwonią lub piszą do nas, i jakich plików cookies używa strona."
   },
   {
     "klucz": "tresci.seo.rekrutacja.tytul",
@@ -5560,6 +5326,15 @@
     "status": "GOTOWE",
     "typ": "string",
     "wartosc": "Wszystkie placówki"
+  },
+  {
+    "klucz": "tresci.ui.nawigacja.grupaDlaRodzicow",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "grupaDlaRodzicow",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dla rodziców"
   },
   {
     "klucz": "tresci.ui.linki.oNas",
@@ -5812,5 +5587,1931 @@
     "status": "GOTOWE",
     "typ": "string",
     "wartosc": "O nas"
+  },
+  {
+    "klucz": "dane.pliki.0.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Karta zgłoszenia dziecka — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "karta-zgloszenia-dziecka"
+  },
+  {
+    "klucz": "dane.pliki.0.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Karta zgłoszenia dziecka — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Karta zgłoszenia dziecka"
+  },
+  {
+    "klucz": "dane.pliki.0.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Karta zgłoszenia dziecka — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wypełnij, jeśli zapisujesz dziecko na nowy rok."
+  },
+  {
+    "klucz": "dane.pliki.0.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Karta zgłoszenia dziecka — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "rekrutacja"
+  },
+  {
+    "klucz": "dane.pliki.0.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Karta zgłoszenia dziecka — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "karta-zgloszenia-dziecka.pdf"
+  },
+  {
+    "klucz": "dane.pliki.0.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Karta zgłoszenia dziecka — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.1.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Wzór umowy — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "wzor-umowy"
+  },
+  {
+    "klucz": "dane.pliki.1.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Wzór umowy — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wzór umowy"
+  },
+  {
+    "klucz": "dane.pliki.1.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Wzór umowy — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Przeczytaj zapisy umowy, zanim podpiszesz ją w placówce."
+  },
+  {
+    "klucz": "dane.pliki.1.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Wzór umowy — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "rekrutacja"
+  },
+  {
+    "klucz": "dane.pliki.1.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Wzór umowy — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "wzor-umowy.pdf"
+  },
+  {
+    "klucz": "dane.pliki.1.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Wzór umowy — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.2.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Lista dokumentów potrzebnych przy zapisie — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "lista-dokumentow-przy-zapisie"
+  },
+  {
+    "klucz": "dane.pliki.2.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Lista dokumentów potrzebnych przy zapisie — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Lista dokumentów potrzebnych przy zapisie"
+  },
+  {
+    "klucz": "dane.pliki.2.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Lista dokumentów potrzebnych przy zapisie — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Sprawdź, co przygotować, żeby załatwić zapis w jednej wizycie."
+  },
+  {
+    "klucz": "dane.pliki.2.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Lista dokumentów potrzebnych przy zapisie — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "rekrutacja"
+  },
+  {
+    "klucz": "dane.pliki.2.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Lista dokumentów potrzebnych przy zapisie — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "lista-dokumentow-przy-zapisie.pdf"
+  },
+  {
+    "klucz": "dane.pliki.2.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Lista dokumentów potrzebnych przy zapisie — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.3.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin przedszkola — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulamin-przedszkola"
+  },
+  {
+    "klucz": "dane.pliki.3.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin przedszkola — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Regulamin przedszkola"
+  },
+  {
+    "klucz": "dane.pliki.3.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin przedszkola — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zasady funkcjonowania przedszkola oraz prawa i obowiązki rodziców."
+  },
+  {
+    "klucz": "dane.pliki.3.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin przedszkola — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulaminy"
+  },
+  {
+    "klucz": "dane.pliki.3.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin przedszkola — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulamin-przedszkola.pdf"
+  },
+  {
+    "klucz": "dane.pliki.3.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin przedszkola — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.4.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin żłobka — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulamin-zlobka"
+  },
+  {
+    "klucz": "dane.pliki.4.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin żłobka — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Regulamin żłobka"
+  },
+  {
+    "klucz": "dane.pliki.4.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin żłobka — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Organizacja opieki nad dziećmi do 3 lat — rytm dnia, opłaty, nieobecności."
+  },
+  {
+    "klucz": "dane.pliki.4.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin żłobka — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulaminy"
+  },
+  {
+    "klucz": "dane.pliki.4.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin żłobka — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulamin-zlobka.pdf"
+  },
+  {
+    "klucz": "dane.pliki.4.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Regulamin żłobka — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.5.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Statut placówki — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "statut"
+  },
+  {
+    "klucz": "dane.pliki.5.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Statut placówki — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Statut placówki"
+  },
+  {
+    "klucz": "dane.pliki.5.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Statut placówki — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Najważniejszy dokument określający cele i zadania Gwiazdeczki."
+  },
+  {
+    "klucz": "dane.pliki.5.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Statut placówki — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulaminy"
+  },
+  {
+    "klucz": "dane.pliki.5.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Statut placówki — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "statut.pdf"
+  },
+  {
+    "klucz": "dane.pliki.5.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Statut placówki — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.6.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura przyprowadzania i odbierania dzieci — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "procedura-przyprowadzania-i-odbierania"
+  },
+  {
+    "klucz": "dane.pliki.6.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura przyprowadzania i odbierania dzieci — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Procedura przyprowadzania i odbierania dzieci"
+  },
+  {
+    "klucz": "dane.pliki.6.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura przyprowadzania i odbierania dzieci — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Kto i na jakich zasadach może przyprowadzić oraz odebrać dziecko."
+  },
+  {
+    "klucz": "dane.pliki.6.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura przyprowadzania i odbierania dzieci — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulaminy"
+  },
+  {
+    "klucz": "dane.pliki.6.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura przyprowadzania i odbierania dzieci — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "procedura-przyprowadzania-i-odbierania.pdf"
+  },
+  {
+    "klucz": "dane.pliki.6.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura przyprowadzania i odbierania dzieci — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.7.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura postępowania w razie choroby — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "procedura-w-razie-choroby"
+  },
+  {
+    "klucz": "dane.pliki.7.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura postępowania w razie choroby — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Procedura postępowania w razie choroby"
+  },
+  {
+    "klucz": "dane.pliki.7.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura postępowania w razie choroby — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Co robimy, gdy dziecko zachoruje w ciągu dnia, i kiedy może wrócić do grupy."
+  },
+  {
+    "klucz": "dane.pliki.7.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura postępowania w razie choroby — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "regulaminy"
+  },
+  {
+    "klucz": "dane.pliki.7.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura postępowania w razie choroby — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "procedura-w-razie-choroby.pdf"
+  },
+  {
+    "klucz": "dane.pliki.7.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Procedura postępowania w razie choroby — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.8.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Upoważnienie do odbioru dziecka — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "upowaznienie-do-odbioru-dziecka"
+  },
+  {
+    "klucz": "dane.pliki.8.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Upoważnienie do odbioru dziecka — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Upoważnienie do odbioru dziecka"
+  },
+  {
+    "klucz": "dane.pliki.8.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Upoważnienie do odbioru dziecka — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wypełnij dla każdej osoby, która może odbierać Twoje dziecko."
+  },
+  {
+    "klucz": "dane.pliki.8.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Upoważnienie do odbioru dziecka — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgody"
+  },
+  {
+    "klucz": "dane.pliki.8.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Upoważnienie do odbioru dziecka — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "upowaznienie-do-odbioru-dziecka.pdf"
+  },
+  {
+    "klucz": "dane.pliki.8.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Upoważnienie do odbioru dziecka — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.9.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na publikację zdjęć — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgoda-na-publikacje-zdjec"
+  },
+  {
+    "klucz": "dane.pliki.9.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na publikację zdjęć — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zgoda na publikację zdjęć"
+  },
+  {
+    "klucz": "dane.pliki.9.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na publikację zdjęć — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Ty decydujesz, czy zdjęcia dziecka mogą trafić na stronę i profile Gwiazdeczki."
+  },
+  {
+    "klucz": "dane.pliki.9.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na publikację zdjęć — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgody"
+  },
+  {
+    "klucz": "dane.pliki.9.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na publikację zdjęć — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgoda-na-publikacje-zdjec.pdf"
+  },
+  {
+    "klucz": "dane.pliki.9.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na publikację zdjęć — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.10.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na wycieczki i wyjścia — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgoda-na-wycieczki"
+  },
+  {
+    "klucz": "dane.pliki.10.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na wycieczki i wyjścia — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zgoda na wycieczki i wyjścia"
+  },
+  {
+    "klucz": "dane.pliki.10.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na wycieczki i wyjścia — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Jedna zgoda na spacery, wyjścia i wycieczki w całym roku."
+  },
+  {
+    "klucz": "dane.pliki.10.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na wycieczki i wyjścia — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgody"
+  },
+  {
+    "klucz": "dane.pliki.10.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na wycieczki i wyjścia — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgoda-na-wycieczki.pdf"
+  },
+  {
+    "klucz": "dane.pliki.10.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na wycieczki i wyjścia — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.11.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Oświadczenie o stanie zdrowia dziecka — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "oswiadczenie-o-stanie-zdrowia"
+  },
+  {
+    "klucz": "dane.pliki.11.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Oświadczenie o stanie zdrowia dziecka — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Oświadczenie o stanie zdrowia dziecka"
+  },
+  {
+    "klucz": "dane.pliki.11.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Oświadczenie o stanie zdrowia dziecka — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Alergie, dieta i choroby przewlekłe — informacje, których potrzebuje kadra."
+  },
+  {
+    "klucz": "dane.pliki.11.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Oświadczenie o stanie zdrowia dziecka — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgody"
+  },
+  {
+    "klucz": "dane.pliki.11.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Oświadczenie o stanie zdrowia dziecka — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "oswiadczenie-o-stanie-zdrowia.pdf"
+  },
+  {
+    "klucz": "dane.pliki.11.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Oświadczenie o stanie zdrowia dziecka — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.12.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na podanie leków — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgoda-na-podanie-lekow"
+  },
+  {
+    "klucz": "dane.pliki.12.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na podanie leków — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zgoda na podanie leków"
+  },
+  {
+    "klucz": "dane.pliki.12.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na podanie leków — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wypełnij, jeśli dziecko przyjmuje leki w godzinach pobytu w placówce."
+  },
+  {
+    "klucz": "dane.pliki.12.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na podanie leków — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgody"
+  },
+  {
+    "klucz": "dane.pliki.12.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na podanie leków — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zgoda-na-podanie-lekow.pdf"
+  },
+  {
+    "klucz": "dane.pliki.12.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zgoda na podanie leków — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "dane.pliki.13.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Jadłospis — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "jadlospis"
+  },
+  {
+    "klucz": "dane.pliki.13.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Jadłospis — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Jadłospis"
+  },
+  {
+    "klucz": "dane.pliki.13.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Jadłospis — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Aktualne menu na najbliższe tygodnie."
+  },
+  {
+    "klucz": "dane.pliki.13.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Jadłospis — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "wyzywienie"
+  },
+  {
+    "klucz": "dane.pliki.13.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Jadłospis — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "jadlospis.pdf"
+  },
+  {
+    "klucz": "dane.pliki.13.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Jadłospis — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "07.2026"
+  },
+  {
+    "klucz": "dane.pliki.14.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o alergenach — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "informacja-o-alergenach"
+  },
+  {
+    "klucz": "dane.pliki.14.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o alergenach — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Informacja o alergenach"
+  },
+  {
+    "klucz": "dane.pliki.14.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o alergenach — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wykaz alergenów w posiłkach, które podajemy dzieciom."
+  },
+  {
+    "klucz": "dane.pliki.14.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o alergenach — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "wyzywienie"
+  },
+  {
+    "klucz": "dane.pliki.14.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o alergenach — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "informacja-o-alergenach.pdf"
+  },
+  {
+    "klucz": "dane.pliki.14.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o alergenach — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "07.2026"
+  },
+  {
+    "klucz": "dane.pliki.15.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady odliczania posiłków przy nieobecności — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zasady-odliczania-posilkow"
+  },
+  {
+    "klucz": "dane.pliki.15.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady odliczania posiłków przy nieobecności — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zasady odliczania posiłków przy nieobecności"
+  },
+  {
+    "klucz": "dane.pliki.15.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady odliczania posiłków przy nieobecności — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Do której godziny zgłosić nieobecność, żeby odliczyć stawkę żywieniową."
+  },
+  {
+    "klucz": "dane.pliki.15.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady odliczania posiłków przy nieobecności — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "wyzywienie"
+  },
+  {
+    "klucz": "dane.pliki.15.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady odliczania posiłków przy nieobecności — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "zasady-odliczania-posilkow.pdf"
+  },
+  {
+    "klucz": "dane.pliki.15.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady odliczania posiłków przy nieobecności — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.16.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Cennik — identyfikator (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "standardy-ochrony-maloletnich"
+  },
+  {
+    "klucz": "dane.pliki.16.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Cennik — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Standardy ochrony małoletnich"
+  },
+  {
+    "klucz": "dane.pliki.16.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Cennik — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zasady, dzięki którym dzieci są u nas bezpieczne — wersja pełna i skrócona dla dzieci."
+  },
+  {
+    "klucz": "dane.pliki.16.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Cennik — grupa na stronie",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "rodo"
+  },
+  {
+    "klucz": "dane.pliki.16.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Cennik — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "standardy-ochrony-maloletnich.pdf"
+  },
+  {
+    "klucz": "dane.pliki.16.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Cennik — data aktualizacji (MM.RRRR)",
+    "status": "DO UZUPEŁNIENIA",
+    "typ": "string",
+    "wartosc": "[DO UZUPEŁNIENIA]"
+  },
+  {
+    "klucz": "dane.pliki.17.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o dofinansowaniu żłobkowym — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "dofinansowanie-zlobkowe"
+  },
+  {
+    "klucz": "dane.pliki.17.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o dofinansowaniu żłobkowym — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Informacja o dofinansowaniu żłobkowym"
+  },
+  {
+    "klucz": "dane.pliki.17.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o dofinansowaniu żłobkowym — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Jak skorzystać z dofinansowania i jakie dokumenty złożyć."
+  },
+  {
+    "klucz": "dane.pliki.17.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o dofinansowaniu żłobkowym — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "oplaty"
+  },
+  {
+    "klucz": "dane.pliki.17.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o dofinansowaniu żłobkowym — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "dofinansowanie-zlobkowe.pdf"
+  },
+  {
+    "klucz": "dane.pliki.17.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o dofinansowaniu żłobkowym — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.18.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady zniżki na rodzeństwo — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "znizka-na-rodzenstwo"
+  },
+  {
+    "klucz": "dane.pliki.18.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady zniżki na rodzeństwo — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zasady zniżki na rodzeństwo"
+  },
+  {
+    "klucz": "dane.pliki.18.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady zniżki na rodzeństwo — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Ile wynosi zniżka i od kiedy ją naliczamy."
+  },
+  {
+    "klucz": "dane.pliki.18.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady zniżki na rodzeństwo — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "oplaty"
+  },
+  {
+    "klucz": "dane.pliki.18.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady zniżki na rodzeństwo — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "znizka-na-rodzenstwo.pdf"
+  },
+  {
+    "klucz": "dane.pliki.18.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Zasady zniżki na rodzeństwo — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "09.2025"
+  },
+  {
+    "klucz": "dane.pliki.19.id",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o przetwarzaniu danych — identyfikator (nie edytuj)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "informacja-o-przetwarzaniu-danych"
+  },
+  {
+    "klucz": "dane.pliki.19.nazwa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o przetwarzaniu danych — nazwa dokumentu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Informacja o przetwarzaniu danych"
+  },
+  {
+    "klucz": "dane.pliki.19.opis",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o przetwarzaniu danych — opis (1 zdanie)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Kto przetwarza dane Twojego dziecka, w jakim celu i jak długo je przechowujemy."
+  },
+  {
+    "klucz": "dane.pliki.19.grupa",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o przetwarzaniu danych — grupa na stronie",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "rodo"
+  },
+  {
+    "klucz": "dane.pliki.19.plik",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o przetwarzaniu danych — nazwa pliku w public/pliki/",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "informacja-o-przetwarzaniu-danych.pdf"
+  },
+  {
+    "klucz": "dane.pliki.19.aktualizacja",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "pliki",
+    "etykieta": "Informacja o przetwarzaniu danych — data aktualizacji (MM.RRRR)",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "03.2026"
+  },
+  {
+    "klucz": "tresci.pliki.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.pliki.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pliki do pobrania"
+  },
+  {
+    "klucz": "tresci.pliki.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Hero: H1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pliki do pobrania"
+  },
+  {
+    "klucz": "tresci.pliki.hero.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Hero: zdanie wprowadzenia",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Tu znajdziesz wszystkie dokumenty — pobierz, wydrukuj i przynieś do placówki albo odeślij mailem."
+  },
+  {
+    "klucz": "tresci.pliki.hero.pomoc",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Hero: informacja pomocnicza (przed telefonem)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wszystkie pliki są w formacie PDF. Nie możesz czegoś otworzyć albo brakuje dokumentu? Zadzwoń:"
+  },
+  {
+    "klucz": "tresci.pliki.wyroznione.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Najczęściej pobierane: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Najczęściej pobierane"
+  },
+  {
+    "klucz": "tresci.pliki.wyroznione.lista.0.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Kafel 1: który dokument (id z sekcji FAKTY)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "karta-zgloszenia-dziecka"
+  },
+  {
+    "klucz": "tresci.pliki.wyroznione.lista.0.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Kafel 1: do czego to jest",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Główny dokument, od którego zaczynasz zapis dziecka do przedszkola albo żłobka."
+  },
+  {
+    "klucz": "tresci.pliki.wyroznione.lista.1.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Kafel 2: który dokument (id z sekcji FAKTY)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "regulamin-przedszkola"
+  },
+  {
+    "klucz": "tresci.pliki.wyroznione.lista.1.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Kafel 2: do czego to jest",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zasady funkcjonowania placówki oraz prawa i obowiązki rodziców i dzieci."
+  },
+  {
+    "klucz": "tresci.pliki.wyroznione.lista.2.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Kafel 3: który dokument (id z sekcji FAKTY)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "upowaznienie-do-odbioru-dziecka"
+  },
+  {
+    "klucz": "tresci.pliki.wyroznione.lista.2.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Kafel 3: do czego to jest",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wzór upoważnienia dla babci, dziadka czy niani, którzy odbierają dziecko."
+  },
+  {
+    "klucz": "tresci.pliki.lista.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Wszystkie dokumenty: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wszystkie dokumenty"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.0.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 1: identyfikator (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "rekrutacja"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.0.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 1: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Rekrutacja i zapisy"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.1.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 2: identyfikator (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "regulaminy"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.1.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 2: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Regulaminy"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.2.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 3: identyfikator (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "zgody"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.2.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 3: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zgody i oświadczenia"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.3.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 4: identyfikator (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "wyzywienie"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.3.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 4: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wyżywienie"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.4.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 5: identyfikator (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "oplaty"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.4.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 5: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Opłaty"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.5.id",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 6: identyfikator (nie edytuj)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "rodo"
+  },
+  {
+    "klucz": "tresci.pliki.grupy.5.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "Grupa 6: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "RODO i bezpieczeństwo dzieci"
+  },
+  {
+    "klucz": "tresci.pliki.linkPolityki.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "RODO: opis linku do polityki prywatności",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pełna informacja o danych zbieranych przez stronę i o plikach cookies — czytasz ją na stronie, nie pobierasz."
+  },
+  {
+    "klucz": "tresci.pliki.cta.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "CTA: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie wiesz, który dokument wypełnić?"
+  },
+  {
+    "klucz": "tresci.pliki.cta.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "pliki",
+    "etykieta": "CTA: opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zadzwoń, przeprowadzimy Cię krok po kroku."
+  },
+  {
+    "klucz": "tresci.rekrutacja.linkPlikow",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "rekrutacja",
+    "etykieta": "Link do plików: Wolisz papier?",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Wolisz papier? Pobierz kartę zgłoszenia"
+  },
+  {
+    "klucz": "tresci.kontakt.pliki.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Pliki do pobrania: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pliki do pobrania"
+  },
+  {
+    "klucz": "tresci.kontakt.pliki.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Pliki do pobrania: opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Karta zgłoszenia, regulaminy, upoważnienia i zgody — wszystkie dokumenty w jednym miejscu."
+  },
+  {
+    "klucz": "tresci.kontakt.pliki.link",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "kontakt",
+    "etykieta": "Pliki do pobrania: etykieta linku",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przejdź do plików"
+  },
+  {
+    "klucz": "tresci.placowkaStrona.linkPlikow",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "placowkaStrona",
+    "etykieta": "Link do plików przy zapisach",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Dokumenty do zapisu (PDF)"
+  },
+  {
+    "klucz": "tresci.seo.pliki.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pliki do pobrania"
+  },
+  {
+    "klucz": "tresci.seo.pliki.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Karta zgłoszenia dziecka, regulaminy, upoważnienia i zgody — wszystkie dokumenty Gwiazdeczki do pobrania w jednym miejscu (PDF)."
+  },
+  {
+    "klucz": "tresci.ui.linki.pliki",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "pliki",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pliki do pobrania"
+  },
+  {
+    "klucz": "tresci.ui.pliki.pobierz",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Przycisk pobierania",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pobierz"
+  },
+  {
+    "klucz": "tresci.ui.pliki.pobierzTyp",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Przycisk pobierania z typem pliku (token {typ})",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pobierz {typ}"
+  },
+  {
+    "klucz": "tresci.ui.pliki.pobierzAria",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Etykieta dla czytnika ekranu (tokeny {nazwa} {typ} {rozmiar})",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pobierz: {nazwa} ({typ}, {rozmiar})"
+  },
+  {
+    "klucz": "tresci.ui.pliki.aktualizacja",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Data aktualizacji dokumentu (token {data})",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "aktualizacja: {data}"
+  },
+  {
+    "klucz": "tresci.faq.okruszki.start",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Okruszek: start",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Strona główna"
+  },
+  {
+    "klucz": "tresci.faq.okruszki.biezaca",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Okruszek: bieżąca",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pytania i odpowiedzi"
+  },
+  {
+    "klucz": "tresci.faq.hero.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Hero: H1",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pytania i odpowiedzi"
+  },
+  {
+    "klucz": "tresci.faq.hero.podtytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Hero: zdanie wprowadzenia",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zebraliśmy w jednym miejscu wszystko, o co rodzice pytają nas najczęściej — od zapisów i opłat po wyprawkę, adaptację i nieobecności."
+  },
+  {
+    "klucz": "tresci.faq.hero.pomoc",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Hero: informacja pomocnicza (przed telefonem)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie ma tu Twojego pytania? Zadzwoń — odpowiemy od ręki:"
+  },
+  {
+    "klucz": "tresci.faq.spis.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Spis sekcji: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przejdź do sekcji"
+  },
+  {
+    "klucz": "tresci.faq.spis.liczba",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Spis sekcji: liczba pytań (token {liczba})",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "pytań: {liczba}"
+  },
+  {
+    "klucz": "tresci.faq.grupy.0.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 1: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zapisy i rekrutacja"
+  },
+  {
+    "klucz": "tresci.faq.grupy.0.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 1: zdanie kontekstu",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ile kosztuje zapis, jakie są zniżki i czy można zobaczyć placówkę przed decyzją."
+  },
+  {
+    "klucz": "tresci.faq.grupy.0.link",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 1: etykieta linku do strony tematycznej",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz, jak przebiega rekrutacja"
+  },
+  {
+    "klucz": "tresci.faq.grupy.1.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 2: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Przedszkole"
+  },
+  {
+    "klucz": "tresci.faq.grupy.1.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 2: zdanie kontekstu",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Adaptacja, wyprawka, odbiór dziecka, dyżur wakacyjny i rozliczanie nieobecności."
+  },
+  {
+    "klucz": "tresci.faq.grupy.1.link",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 2: etykieta linku do strony tematycznej",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz ofertę przedszkola"
+  },
+  {
+    "klucz": "tresci.faq.grupy.2.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 3: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Żłobek"
+  },
+  {
+    "klucz": "tresci.faq.grupy.2.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 3: zdanie kontekstu",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pierwsze dni maluszka, pieluchy, liczba dzieci na jedną opiekunkę i choroby."
+  },
+  {
+    "klucz": "tresci.faq.grupy.2.link",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Grupa 3: etykieta linku do strony tematycznej",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz ofertę żłobka"
+  },
+  {
+    "klucz": "tresci.faq.kontakt.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Blok kontaktowy: nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nadal masz pytanie?"
+  },
+  {
+    "klucz": "tresci.faq.kontakt.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "faq",
+    "etykieta": "Blok kontaktowy: opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zadzwoń albo napisz e-mail — odpowiadamy w dni robocze."
+  },
+  {
+    "klucz": "tresci.seo.faq.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Tytuł SEO (meta title)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pytania i odpowiedzi — przedszkole i żłobek"
+  },
+  {
+    "klucz": "tresci.seo.faq.opis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Opis SEO (meta description)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Odpowiadamy na najczęstsze pytania rodziców — zapisy, opłaty, wyprawka, adaptacja, nieobecności i dyżur wakacyjny w przedszkolach i żłobkach Gwiazdeczka."
+  },
+  {
+    "klucz": "tresci.ui.linki.faq",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "faq",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pytania i odpowiedzi"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.wszystkiePytania",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "wszystkiePytania",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zobacz wszystkie pytania i odpowiedzi"
+  },
+  {
+    "klucz": "tresci.ofertaPrzedszkole.cennik.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "ofertaPrzedszkole",
+    "etykieta": "Cennik — opis",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Opłaty i wolne miejsca podajemy przez telefon — wtedy masz pewność, że informacja jest aktualna."
+  },
+  {
+    "klucz": "dane.dofinansowania.lista.2",
+    "sekcja": "1. FAKTY — do potwierdzenia przez dyrekcję",
+    "grupa": "dofinansowania",
+    "etykieta": "Dofinansowanie — punkt 3",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Wniosek składasz online w ZUS — pomożemy Ci go przygotować."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.oferta.zlobek.dofinansowanie",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Żłobek — dopisek o dofinansowaniu",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Możliwe dofinansowanie z programu „Aktywnie w żłobku”"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.facebook.naglowek",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Facebook — nagłówek",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Obserwuj nas na bieżąco"
+  },
+  {
+    "klucz": "tresci.stronaGlowna.facebook.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Facebook — opis",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Aktualności, zdjęcia z życia placówek i informacje o wolnych miejscach publikujemy na Facebooku."
+  },
+  {
+    "klucz": "tresci.stronaGlowna.facebook.przycisk",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "stronaGlowna",
+    "etykieta": "Facebook — przycisk",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Zobacz nas na Facebooku"
+  },
+  {
+    "klucz": "tresci.ui.kontaktKarta.naglowek",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Karta kontaktu — nagłówek",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zadzwoń lub napisz"
+  },
+  {
+    "klucz": "tresci.ui.kontaktKarta.opis",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Karta kontaktu — opis",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Najszybciej złapiesz nas telefonicznie. Możesz też napisać e-mail albo wiadomość na Facebooku — odpowiadamy w dni robocze."
+  },
+  {
+    "klucz": "tresci.ui.przyciski.zadzwon",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Przycisk — zadzwoń",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zadzwoń"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.napiszEmail",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Przycisk — e-mail",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Napisz e-mail"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.facebook",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Przycisk — Facebook",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Napisz na Facebooku"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.zapytajTelefon",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Przycisk — zapytaj przez telefon",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zapytaj przez telefon"
+  },
+  {
+    "klucz": "tresci.ui.przyciski.aktualnosciFb",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Przycisk — aktualności na FB",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Aktualności na Facebooku"
+  },
+  {
+    "klucz": "tresci.ui.gornyPasek.telefon",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Górny pasek — etykieta telefonu",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Tel."
+  },
+  {
+    "klucz": "tresci.ui.social.facebookAria",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Ikona Facebooka — opis dla czytnika",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka na Facebooku"
+  },
+  {
+    "klucz": "tresci.ui.social.instagramAria",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Ikona Instagrama — opis dla czytnika",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka na Instagramie"
+  },
+  {
+    "klucz": "tresci.ui.stopka.obserwuj",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Stopka — obserwuj",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Obserwuj nas:"
+  },
+  {
+    "klucz": "tresci.ui.stopka.standardy",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Stopka — standardy ochrony",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Standardy ochrony małoletnich"
+  },
+  {
+    "klucz": "tresci.ui.stopka.cookies",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Stopka — ustawienia cookies",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ustawienia cookies"
+  },
+  {
+    "klucz": "tresci.ui.cookies.tekst",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Baner cookies — tekst",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Mapy Google na naszej stronie zapisują pliki cookies. Czy zgadzasz się na ich wyświetlanie?"
+  },
+  {
+    "klucz": "tresci.ui.cookies.akceptuj",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Baner cookies — akceptuj",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Akceptuję"
+  },
+  {
+    "klucz": "tresci.ui.cookies.odrzuc",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Baner cookies — odrzuć",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Odrzucam"
+  },
+  {
+    "klucz": "tresci.ui.cookies.wiecej",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Baner cookies — link",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Więcej informacji"
+  },
+  {
+    "klucz": "tresci.ui.cookies.aria",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Baner cookies — opis dla czytnika",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Zgoda na pliki cookies"
+  },
+  {
+    "klucz": "tresci.ui.mapa.bezZgody",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Mapa — brak zgody",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Mapa Google pojawi się po zgodzie na pliki cookies."
+  },
+  {
+    "klucz": "tresci.ui.mapa.otworz",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Mapa — otwórz w Google",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Otwórz w Mapach Google"
+  },
+  {
+    "klucz": "tresci.ui.mapa.pokaz",
+    "sekcja": "5. INTERFEJS",
+    "grupa": "ui",
+    "etykieta": "Mapa — pokaż (zgoda)",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Pokaż mapę"
+  },
+  {
+    "klucz": "tresci.nieZnaleziono.tytul",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "nieZnaleziono",
+    "etykieta": "404 — tytuł",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie ma takiej strony"
+  },
+  {
+    "klucz": "tresci.nieZnaleziono.opis",
+    "sekcja": "3. TEKSTY STRON",
+    "grupa": "nieZnaleziono",
+    "etykieta": "404 — opis",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Ta strona nie istnieje albo została przeniesiona. Zacznij od strony głównej albo zadzwoń — chętnie pomożemy."
+  },
+  {
+    "klucz": "tresci.seo.nieZnaleziono.tytul",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "404 — tytuł karty",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Nie ma takiej strony"
+  },
+  {
+    "klucz": "tresci.seo.layout.ogOpis",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Podgląd linku — opis",
+    "status": "PRZYKŁADOWE (do potwierdzenia)",
+    "typ": "string",
+    "wartosc": "Prywatne przedszkola i żłobki w Kraśniku, Janowie Lubelskim i Wierzbicy. Zadzwoń i umów wizytę."
+  },
+  {
+    "klucz": "tresci.seo.layout.ogAlt",
+    "sekcja": "4. SEO / meta stron",
+    "grupa": "seo",
+    "etykieta": "Podgląd linku — opis obrazka",
+    "status": "GOTOWE",
+    "typ": "string",
+    "wartosc": "Gwiazdeczka — przedszkola i żłobki"
   }
 ]

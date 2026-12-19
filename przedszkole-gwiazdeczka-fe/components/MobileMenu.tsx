@@ -2,7 +2,12 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { linkiOferta, linkiPlacowki, linkiProste } from "@/components/nav";
+import {
+  linkiDlaRodzicow,
+  linkiOferta,
+  linkiPlacowki,
+  linkiProste,
+} from "@/components/nav";
 import { ui } from "@/data/tresci";
 
 /** Menu hamburgerowe na mobile — jedyny interaktywny fragment nagłówka. */
@@ -46,7 +51,16 @@ export default function MobileMenu() {
         <nav
           id="menu-mobilne"
           aria-label={ui.nawigacja.ariaMobilna}
-          className="fixed inset-x-0 bottom-0 top-20 z-50 overflow-y-auto bg-bg-soft px-4 pb-8 pt-2"
+          /*
+           * Wysokość podana wprost, a nie przez `bottom-0`: nagłówek ma
+           * `backdrop-blur`, a to (jak `filter` i `transform`) czyni z niego
+           * blok zawierający dla potomków `position: fixed`. Przez `bottom-0`
+           * panel liczyłby wysokość od 80-pikselowego nagłówka, nie od okna,
+           * i rozwijał się na kilka pikseli. `top-20` = pod nagłówkiem
+           * przyklejonym do góry ekranu; `100dvh` uwzględnia pasek adresu
+           * przeglądarki mobilnej.
+           */
+          className="fixed inset-x-0 top-20 z-50 h-[calc(100dvh-5rem)] overflow-y-auto overscroll-contain bg-bg-soft px-4 pb-8 pt-2"
         >
           {linkiProste.przed.map((link) => (
             <Link key={link.href} href={link.href} onClick={zamknij} className={linkClass}>
@@ -73,6 +87,21 @@ export default function MobileMenu() {
 
           <div className="mt-2">
             {linkiProste.po.map((link) => (
+              <Link key={link.href} href={link.href} onClick={zamknij} className={linkClass}>
+                {link.label}
+              </Link>
+            ))}
+          </div>
+
+          <p className={naglowekGrupy}>{ui.nawigacja.grupaDlaRodzicow}</p>
+          {linkiDlaRodzicow.map((link) => (
+            <Link key={link.href} href={link.href} onClick={zamknij} className={linkClass}>
+              {link.label}
+            </Link>
+          ))}
+
+          <div className="mt-2">
+            {linkiProste.koniec.map((link) => (
               <Link key={link.href} href={link.href} onClick={zamknij} className={linkClass}>
                 {link.label}
               </Link>

@@ -8,7 +8,7 @@ Strona internetowa dla sieci 4 prywatnych przedszkoli/żłobków „Gwiazdeczka"
 **Faza 3 — budowa.** Dokumentacja i makiety zatwierdzone 2026-07-19
 (`docs/makiety/ZATWIERDZONE.md`). Kod aplikacji: `przedszkole-gwiazdeczka-fe/`
 (Next.js 16 + TS + Tailwind 4) — **przed pisaniem kodu przeczytaj tamtejszy
-`AGENTS.md`** (zmiany łamiące w tej wersji Next.js). Postęp faz: `docs/01-plan-pracy.md`.
+`AGENTS.md`** (zmiany łamiące w tej wersji Next.js). Postęp faz: `plan/1-co-dalej.md`.
 
 ## Skille projektu (workflow budowy)
 
@@ -19,7 +19,10 @@ Pełna instrukcja pracy (kolejność, rytm, komendy terminalowe): `docs/07-jak-p
 - `/weryfikuj [nazwa]` — audyt strony/serwisu względem speców, makiet i SEO; zapisuje raport do `docs/audyty/`
 - `/napraw-audyt [plik]` — naprawia w kodzie ustalenia z raportu `/weryfikuj`; resztę zostawia oznaczoną jako czekającą na decyzję
 - `/formularz` — formularz kontaktowy/zapisu (Resend + antyspam + RODO)
-- `/uzupelnij-dane` — wpisuje prawdziwe dane do Excela (sekcja FAKTY) i ustawia status GOTOWE
+- `/uzupelnij-dane` — zamienia odpowiedzi administracji z Excela na teksty strony i ustawia status GOTOWE
+- `/kampania [placówka]` — etapowy plan kampanii reklamowej (Meta Ads, Google Ads,
+  SEO lokalne, checklista Profilu Firmy w Google, kanały bezpłatne) z budżetami,
+  bramkami między etapami i właścicielami zadań; zapisuje do `plan/`
 
 ## Źródła prawdy
 
@@ -29,7 +32,7 @@ Pełna instrukcja pracy (kolejność, rytm, komendy terminalowe): `docs/07-jak-p
 - `docs/03-seo.md` — wymagania SEO (obowiązkowe przy każdej stronie)
 - `docs/04-design-brief.md` — styl, kolory, typografia, lista komponentów
 - **Wszystkie teksty serwisu żyją w Excelu**
-  `przedszkole-gwiazdeczka-fe/docs/tresci-aplikacji.xlsx` — jedyne źródło prawdy
+  `docs/tresci-aplikacji.xlsx` (główny `docs/`) — jedyne źródło prawdy
   dla treści (pełny opis pipeline'u: `przedszkole-gwiazdeczka-fe/docs/pipeline-tresci.md`).
   Fakty, których nie znamy (adresy, ceny, telefony), wypełniamy przykładowymi
   wartościami i oznaczamy w kolumnie **Status** = `PRZYKŁADOWE (do potwierdzenia)`,
@@ -37,7 +40,7 @@ Pełna instrukcja pracy (kolejność, rytm, komendy terminalowe): `docs/07-jak-p
   fakt musi mieć status `GOTOWE` (`/uzupelnij-dane` uzupełnia, `/weryfikuj` blokuje
   release, dopóki są niepotwierdzone). Status `DO UZUPEŁNIENIA` (widoczny na
   stronie placeholder `[DO UZUPEŁNIENIA]`) zostaje tam, gdzie nie ma sensownej
-  wartości przykładowej (np. współrzędne geo, dane administratora RODO).
+  wartości przykładowej (np. dane administratora RODO).
 
 ## Konwencje (obowiązują od fazy budowy)
 
@@ -46,8 +49,12 @@ Pełna instrukcja pracy (kolejność, rytm, komendy terminalowe): `docs/07-jak-p
 - **Cała treść serwisu (fakty + copy + SEO + interfejs) jest generowana z Excela**
   `docs/tresci-aplikacji.xlsx` — komponenty i strony NIGDY nie hardkodują tekstu
   w JSX. Pełny opis: `docs/pipeline-tresci.md`.
-  - **Źródło:** Excel, 5 sekcji — `1. FAKTY` (do potwierdzenia przez dyrekcję),
-    `2. TEKSTY OGÓLNE`, `3. TEKSTY STRON`, `4. SEO / meta stron`, `5. INTERFEJS`.
+  - **Źródło:** trzy pliki w głównym `docs/` o tym samym układzie: teksty
+    (`tresci-aplikacji`), zdjęcia (`zdjecia-do-zebrania`) i dokumenty
+    (`pliki-do-zebrania`). W tekstach zakładka = strona serwisu (każda placówka osobno),
+    plus `START` (instrukcja, postęp) i `Techniczne` (interfejs, SEO, komunikaty).
+    Strona czyta kolumnę `Tekst na stronie`; administracja wypełnia wyłącznie
+    `Odpowiedź administracji`. Odpowiedź „OK" = tekst potwierdzony (jak `GOTOWE`).
   - **Generacja:** `npm run tresci` (`scripts/zbuduj-tresci.mjs`) →
     `data/tresci.generated.json` (to czyta aplikacja). Odpala się też
     automatycznie w `prebuild`, więc build zawsze bierze teksty z Excela.

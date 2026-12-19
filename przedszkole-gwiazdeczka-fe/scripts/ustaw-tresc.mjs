@@ -1,14 +1,15 @@
-// Ustawia wartość (i status) tekstu w arkuszu docs/tresci-aplikacji.xlsx po KLUCZU.
-// Używa go /uzupelnij-dane do wpisywania prawdziwych faktów bez ręcznego klikania.
+// Ustawia wartość (i status) tekstu po KLUCZU w jednym z trzech plików z ../docs/
+// (tresci-aplikacji, zdjecia-do-zebrania, pliki-do-zebrania) — plik znajduje sam.
+// Zmienia kolumny „Tekst na stronie" i „Status"; odpowiedzi administracji nie rusza.
+// Używa go /uzupelnij-dane. Te pliki muszą być zamknięte w Excelu.
 //
 //   node scripts/ustaw-tresc.mjs "klucz=wartość" ["klucz2=wartość2" ...]
 //   node scripts/ustaw-tresc.mjs --status "PRZYKŁADOWE (do potwierdzenia)" "klucz=wartość"
 //
 // Domyślny status ustawianych faktów: GOTOWE (wpisujemy prawdziwą, potwierdzoną daną).
 // Po zapisie NIE regeneruje JSON-a — uruchom osobno: npm run tresci
-import ExcelJS from "exceljs";
+import { POLE_DOKUMENTU, POLE_ZDJECIA, STATUSY, wczytajArkusze, wiersze as czytajWiersze } from "./lib-arkusz.mjs";
 
-const PLIK = "docs/tresci-aplikacji.xlsx";
 const args = process.argv.slice(2);
 
 let status = "GOTOWE";
@@ -24,32 +25,29 @@ if (pary.length === 0) {
   process.exit(1);
 }
 
-const wb = new ExcelJS.Workbook();
-await wb.xlsx.readFile(PLIK);
-const ws = wb.getWorksheet("Treści");
-if (!ws) throw new Error('Brak arkusza „Treści"');
-
-// indeks: klucz → numer wiersza
-const wiersze = new Map();
-ws.eachRow((row, nr) => {
-  if (nr === 1) return;
-  const k = row.getCell(3).value;
-  if (k) wiersze.set(String(k).trim(), nr);
-});
-
-const zmienione = [];
-const brakujace = [];
-for (const [klucz, wartosc] of pary) {
-  const nr = wiersze.get(klucz);
-  if (!nr) { brakujace.push(klucz); continue; }
-  const row = ws.getRow(nr);
-  row.getCell(6).value = wartosc; // Wartość
-  const faktem = klucz.startsWith("dane.");
-  if (faktem) row.getCell(5).value = status; // Status tylko dla faktów
-  zmienione.push(`${klucz} = ${JSON.stringify(wartosc)}${faktem ? ` [${status}]` : ""}`);
+if (!STATUSY.includes(status)) {
+  console.error(`Nieznany status „${status}". Dozwolone: ${STATUSY.join(" | ")}`);
+  process.exit(1);
 }
 
-if (zmienione.length) await wb.xlsx.writeFile(PLIK);
+const arkusze = await wczytajArkusze();
+const wgKlucza = new Map(czytajWiersze(arkusze).filter((w) => w.klucz).map((w) => [w.klucz, w]));
+
+const zmienione = [];
+const zmienionePliki = new Set();
+const brakujace = [];
+for (const [klucz, wartosc] of pary) {
+  const w = wgKlucza.get(klucz);
+  if (!w) { brakujace.push(klucz); continue; }
+  w.komorkaTekstu.value = wartosc; // kolumna „Tekst na stronie"
+  zmienionePliki.add(w.plik);
+  const zPliku = POLE_ZDJECIA.test(klucz) || POLE_DOKUMENTU.test(klucz); // status wynika z pliku w public/
+  const zeStatusem = !zPliku && (klucz.startsWith("dane.") || !!w.pytanie);
+  if (zeStatusem) w.row.getCell(w.kol.status).value = status;
+  zmienione.push(`${klucz} = ${JSON.stringify(wartosc)}${zeStatusem ? ` [${status}]` : ""}`);
+}
+
+for (const { plik, wb } of arkusze) if (zmienionePliki.has(plik)) await wb.xlsx.writeFile(plik);
 
 console.log(`Zmieniono ${zmienione.length} wartości:`);
 for (const z of zmienione) console.log("  •", z);
